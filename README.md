@@ -167,6 +167,18 @@ Models’ Detection of Human Risky Health Behavior Content in Jirai  [[📝 Pape
 - (*Arxiv'26*) LongCounsel-8: A Benchmark Suite for Longitudinal Depression Tracking from Multi-Session Counseling Dialogues  [[📝 Paper](https://arxiv.org/abs/2609.03507)] [[🤗 Dataset](https://huggingface.co/datasets/hiddensev/LongCounsel-8)]
 
 </details>
+<details>
+<summary><strong>Update v1.10</strong></summary>
+
+- (*Arxiv'26*) Move by Move: Measuring and Steering How LLMs Conduct Psychotherapy [[📝 Paper](https://arxiv.org/abs/2608.21325)]
+
+- (*npj Digital Medicine'26*) PsychiatryBench: a multi-task benchmark for LLMs in psychiatry [[📝 Paper](https://www.nature.com/articles/s41746-026-02582-w)] [[🌐 Project](https://compumacy.com/benchmarks/psychiatrybench)]
+
+- (*Arxiv'26*) MindEval2: Clinically Grounded Patients and Rubrics for Evaluating Language Models in Mental Health Support [[📝 Paper](https://arxiv.org/abs/2610.22314)] [[💻 Code/Dataset](https://github.com/SWORDHealth/mind-eval)]
+
+- (*EMNLP Findings'26*) PATIENTACT: Theory-Grounded Mental Health Client Simulation [[📝 Paper](https://arxiv.org/abs/2608.12750)] [[💻 Code/Dataset](https://github.com/Sahandfer/PatientHub)]
+
+</details>
 
 
 ## 🔗 Quick Links
