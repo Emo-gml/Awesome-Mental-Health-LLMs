@@ -386,6 +386,8 @@ https://github.com/nobel-postech/mirror)]
 - (*EMNLP'25*) MIND: Towards Immersive Psychological Healing with Multi-Agent Inner Dialogue [[📝 Paper](https://aclanthology.org/2025.findings-emnlp.499/)] 
 - (*Arxiv'25*) Supporting Construction Worker Well-Being with a Multi-Agent Conversational AI System [[📝 Paper](https://arxiv.org/abs/2506.07997)] 
 ### 2.4 Ensuring Safety, Reliability, and Responsible Development
+- (*CHBR'26*) Digital technologies and artificial intelligence in eating disorders: A scoping review of prevention, screening, and treatment approaches [[📝 Paper](https://doi.org/10.1016/j.chbr.2026.100963)]
+- (*Appl. Sci.'24*) AI Chatbots for Mental Health: A Scoping Review of Effectiveness, Feasibility, and Applications [[📝 Paper](https://doi.org/10.3390/app14135889)]
 - (*EMNLP'25*) EmoAgent: Assessing and Safeguarding Human-AI Interaction for Mental Health Safety [[📝 Paper](https://aclanthology.org/2025.emnlp-main.594/)] 
 - (*Arxiv'25*) PsyLite Technical Report [[📝 Paper](https://arxiv.org/abs/2506.21536)] [[💻 Code](https://github.com/Jundifang/PsyLite)]
 - (*Arxiv'25*) RHealthTwin: Towards Responsible and Multimodal Digital Twins for Personalized Well-being [[📝 Paper](https://arxiv.org/abs/2506.08486)] [[💻 Code](https://github.com/turna1/ResponsibleHealthTwin-RHT-)]
