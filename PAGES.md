@@ -1,0 +1,33 @@
+# MindLit 心理健康大模型论文库
+
+网站采用 Vue 3 与 Vite，在浏览器中完成检索。构建生成的 `dist/index.html` 可以直接打开。浏览器本地保存收藏，离线副本不会自动更新。
+
+页面顶部可切换中文和英文。将网址末尾加上 `?lang=zh` 或 `?lang=en` 可以指定分享链接的语言。两种语言共用同一套论文和收藏，主题标签支持中英文检索，论文标题和摘要保持原文。
+
+## 在 GitHub 首次上线
+
+1. 在 [仓库 Pages 设置](https://github.com/Emo-gml/Awesome-Mental-Health-LLMs/settings/pages) 选择 **Build and deployment → Source → GitHub Actions**。检查仓库允许 Actions 运行，并允许这个工作流写入 gh-pages。
+2. 如果使用已准备好 main 和 gh-pages 两个分支的本地仓库，在有写权限的 Git 环境运行 `git push --atomic origin main gh-pages`。命令不强制覆盖远端。若使用源码包，请把源码合并至目标仓库 main 并保留隐藏目录 .github，工作流会在第一次运行时创建 gh-pages。受保护的 main 可通过拉取请求合并。
+3. 在 [Actions](https://github.com/Emo-gml/Awesome-Mental-Health-LLMs/actions) 检查 **MindLit daily library** 的 build 和 deploy。首次发布使用已有快照。手动点击 Run workflow 可立即检索新论文。上线后的默认地址为 https://emo-gml.github.io/Awesome-Mental-Health-LLMs/ 。
+
+## 数据和日常维护
+
+- README 中的更新区、论文列表和数据集表格会在每次构建时重新解析。编辑 README 并推送 main 后会重新部署。工作流不会自动改写 README。
+- 每天北京时间及新加坡时间 07:17 计划执行增量检索。GitHub 可能延迟任务，长期无活动的公开仓库可能需要在 Actions 中重新启用计划。手动执行同一工作流也能补抓。
+- 使用 [Europe PMC](https://europepmc.org/RestfulWebService) 检索 PubMed 记录，同时使用 [arXiv API](https://info.arxiv.org/help/api/index.html)。首次快照覆盖近 30 天候选。之后从各源上次同步日期往前多查 7 天，按链接保存结果，按规范化标题合并同名记录。基于关键词筛选，可能有遗漏或误收。数据源及纳入规则在 scripts/feeds.py 中，主题规则在 scripts/library.py 中。
+- data/seed.json 保存首批候选，data/arxiv.json 和 data/aclanthology.json 是从原始论文页面提取的仓库文献元数据快照。仅有年份或年月时按已有精度显示。若标题和原链接疑似不符，页面使用“查找原文”按标题检索。摘要及论文权利归原作者或出版方。
+- main 保存源码及工作流，gh-pages 保存静态网站及 feed.json 增量记录。Pages 由同一次工作流直接部署 dist。单个来源不可用时复用历史数据，两个来源同时失败时停止该次同步并保留已发布版本。
+
+## 本地开发
+
+需要 Node.js 22.12+ 和 Python 3.9+，Python 仅使用标准库。
+
+```sh
+npm ci
+npm test
+npm run dev
+```
+
+- `npm run sync` 联网更新本地 feed.json。
+- `npm run build` 读取 feed.json，首次运行回退到 data/seed.json。生成单文件静态站。
+- `npm test` 运行数据解析、检索、排序、增量更新和故障恢复测试。
