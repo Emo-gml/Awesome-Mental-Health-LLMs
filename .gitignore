@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.DS_Store
+__pycache__/
+src/library.json
+feed.json
+.ruff_cache/
