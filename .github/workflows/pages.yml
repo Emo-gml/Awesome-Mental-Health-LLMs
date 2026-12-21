@@ -63,7 +63,7 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add index.html feed.json .nojekyll
           if ! git diff --cached --quiet; then
-            git commit -m "Publish MindLit $(date -u +%F)"
+            git commit -m "Update website"
             git -C "$GITHUB_WORKSPACE" push origin "$(git rev-parse HEAD):refs/heads/gh-pages"
           fi
       - uses: actions/upload-pages-artifact@v5

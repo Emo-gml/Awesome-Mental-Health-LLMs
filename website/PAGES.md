@@ -14,6 +14,8 @@
 
 ## 数据和日常维护
 
+提交标题统一使用简短英文。网站用 `Update website`，论文清单用 `Update papers`，说明文档用 `Update README`。
+
 - 根目录 README 中的更新区、论文列表和数据集表格会在每次构建时重新解析。编辑 README 并推送 main 后会重新部署。工作流不会自动改写 README。
 - 每天北京时间及新加坡时间 07:17 计划执行增量检索。GitHub 可能延迟任务，长期无活动的公开仓库可能需要在 Actions 中重新启用计划。手动执行同一工作流也能补抓。
 - 使用 [Europe PMC](https://europepmc.org/RestfulWebService) 检索 PubMed 记录，同时使用 [arXiv API](https://info.arxiv.org/help/api/index.html)。首次快照覆盖近 30 天候选。之后从各源上次同步日期往前多查 7 天，按链接保存结果，按规范化标题合并同名记录。基于关键词筛选，可能有遗漏或误收。数据源及纳入规则在 scripts/feeds.py 中，主题规则在 scripts/library.py 中。

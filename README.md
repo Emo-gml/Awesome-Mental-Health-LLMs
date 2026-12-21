@@ -27,7 +27,7 @@ to support the Awesome-Mental-Health-LLMs project ✨
 <br>
 <em></em>
 
-</div
+</div>
 
 ---
 ## 💙 From Pattern Recognizers to Personalized Companions: A Survey of Large Language Models in Mental Health
