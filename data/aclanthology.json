@@ -1,0 +1,820 @@
+{
+ "https://aclanthology.org/2024.emnlp-main.264": {
+  "date": "2024-11",
+  "authors": [
+   "Huachuan Qiu",
+   "Lizhi Ma",
+   "Zhenzhong Lan"
+  ],
+  "abstract": "As awareness of mental health issues grows, online counseling support services are becoming increasingly prevalent worldwide. Detecting whether users express suicidal ideation in text-based counseling services is crucial for identifying and prioritizing at-risk individuals. However, the lack of domain-specific systems to facilitate fine-grained suicide detection and corresponding risk assessment in online counseling poses a significant challenge for automated crisis intervention aimed at suicide prevention. In this paper, we propose PsyGUARD, an automated system for detecting suicide ideation and assessing risk in psychological counseling. To achieve this, we first develop a detailed taxonomy for detecting suicide ideation based on foundational theories. We then curate a large-scale, high-quality dataset called PsySUICIDE for suicide detection. To evaluate the capabilities of automated systems in fine-grained suicide detection, we establish a range of baselines. Subsequently, to assist automated services in providing safe, helpful, and tailored responses for further assessment, we propose to build a suite of risk assessment frameworks. Our study not only provides an insightful analysis of the effectiveness of automated risk assessment systems based on fine-grained suicide detection but also highlights their potential to improve mental health services on online counseling platforms. Code, data, and models are available at https://github.com/qiuhuachuan/PsyGUARD.",
+  "title": "PsyGUARD: An Automated System for Suicide Detection and Risk Assessment in Psychological Counseling"
+ },
+ "https://aclanthology.org/2024.clpsych-1.20": {
+  "date": "2024-03",
+  "authors": [
+   "Loitongbam Gyanendro Singh",
+   "Junyu Mao",
+   "Rudra Mutalik",
+   "Stuart E. Middleton"
+  ],
+  "abstract": "This paper explores the use of Large Language Models (LLMs) in analyzing social media content for mental health monitoring, specifically focusing on detecting and summarizing evidence of suicidal ideation. We utilized LLMs Mixtral7bx8 and Tulu-2-DPO-70B, applying diverse prompting strategies for effective content extraction and summarization. Our methodology included detailed analysis through Few-shot and Zero-shot learning, evaluating the ability of Chain-of-Thought and Direct prompting strategies. The study achieved notable success in the CLPsych 2024 shared task (ranked top for the evidence extraction task and second for the summarization task), demonstrating the potential of LLMs in mental health interventions and setting a precedent for future research in digital mental health monitoring.",
+  "title": "Extracting and Summarizing Evidence of Suicidal Ideation in Social Media Contents Using Large Language Models"
+ },
+ "https://aclanthology.org/2025.iwsds-1.21": {
+  "date": "2025-05",
+  "authors": [
+   "Pablo Ascorbe",
+   "María S. Campos",
+   "César Domínguez",
+   "Jónathan Heras",
+   "Magdalena Pérez",
+   "Ana Rosa Terroba-Reinares"
+  ],
+  "abstract": "Suicide has been identified by the World Health Organization as one of the most serious health problems that can affect people. Among the interventions that have been proposed to help people suffering from this problem and their relatives, the dissemination of accurate information is crucial. To achieve this goal, we have developed PrevenIA, a chatbot that provides reliable information on suicide prevention. The chatbot consists of a Retrieval Augmented Module for answering users’ queries based on a curated list of documents. In addition, it includes several models to avoid undesirable behaviours. The system has been validated by specialists and is currently being evaluated by different populations. Thanks to this project, reliable information on suicide will be disseminated in an easy and understandable form.",
+  "title": "A Chatbot for Providing Suicide Prevention Information in Spanish"
+ },
+ "https://aclanthology.org/2025.clpsych-1.23": {
+  "date": "2025-05",
+  "authors": [
+   "Anson Antony",
+   "Annika Schoene"
+  ],
+  "abstract": "This paper presents our approach to the CLPsych 2025 (Tseriotou et al., 2025) shared task, where our proposed system implements a comprehensive solution using In-Context Learning (ICL) with vector similarity to retrieve relevant examples that guide Large Language Models (LLMs) without specific fine-tuning. We leverage ICL to analyze self-states and mental health indicators across three tasks. We developed a pipeline architecture using Ollama, where we are running Llama 3.3 70B locally and specialized vector databases for post- and timeline-level examples. We experimented with different numbers of retrieved examples (k=5 and k=10) to optimize performance. Our results demonstrate the effectiveness of ICL for clinical assessment tasks, particularly when dealing with limited training data in sensitive domains. The system shows strong performance across all tasks, with particular strength in capturing self-state dynamics.",
+  "title": "Retrieval-Enhanced Mental Health Assessment: Capturing Self-State Dynamics from Social Media Using In-Context Learning"
+ },
+ "https://aclanthology.org/2024.clpsych-1.26": {
+  "date": "2024-03",
+  "authors": [
+   "Ahmet Yavuz Uluslu",
+   "Andrianos Michail",
+   "Simon Clematide"
+  ],
+  "abstract": "This paper presents our contribution to the CLPsych 2024 shared task, focusing on the use of open-source large language models (LLMs) for suicide risk assessment through the analysis of social media posts. We achieved first place (out of 15 participating teams) in the task of providing summarized evidence of a user’s suicide risk. Our approach is based on Retrieval Augmented Generation (RAG), where we retrieve the top-k (k=5) posts with the highest emotional charge and provide the level of three different negative emotions (sadness, fear, anger) for each post during the generation phase.",
+  "title": "Utilizing Large Language Models to Identify Evidence of Suicidality Risk through Analysis of Emotionally Charged Posts"
+ },
+ "https://aclanthology.org/2024.naacl-long.452": {
+  "date": "2024-06",
+  "authors": [
+   "Zhuang Chen",
+   "Jiawen Deng",
+   "Jinfeng Zhou",
+   "Jincenzi Wu",
+   "Tieyun Qian",
+   "Minlie Huang"
+  ],
+  "abstract": "Depression is a widespread mental health disorder affecting millions globally. Clinical interviews are the gold standard for assessing depression, but they heavily rely on scarce professional clinicians, highlighting the need for automated detection systems. However, existing methods only capture part of the relevant elements in clinical interviews, unable to incorporate all depressive cues. Moreover, the scarcity of participant data, due to privacy concerns and collection challenges, intrinsically constrains interview modeling. To address these limitations, in this paper, we propose a structural element graph (SEGA), which transforms the clinical interview into an expertise-inspired directed acyclic graph for comprehensive modeling. Additionally, we further empower SEGA by devising novel principle-guided data augmentation with large language models (LLMs) to supplement high-quality synthetic data and enable graph contrastive learning. Extensive evaluations on two real-world clinical datasets, in both English and Chinese, show that SEGA significantly outperforms baseline methods and powerful LLMs like GPT-3.5 and GPT-4.",
+  "title": "Depression Detection in Clinical Interviews with LLM-Empowered Structural Element Graph"
+ },
+ "https://aclanthology.org/2025.coling-main.599": {
+  "date": "2025-01",
+  "authors": [
+   "Zhouan Zhu",
+   "Shangfei Wang",
+   "Yuxin Wang",
+   "Jiaqiang Wu"
+  ],
+  "abstract": "Current work of mental health support primarily utilizes unimodal textual data and often fails to understand and respond to users’ emotional states comprehensively. In this study, we introduce a novel framework that enhances Large Language Model (LLM) performance in mental health dialogue systems by integrating multimodal inputs. Our framework uses visual language models to analyze facial expressions and body movements, then combines these visual elements with dialogue context and counseling strategies. This approach allows LLMs to generate more nuanced and supportive responses. The framework comprises four components: in-context learning via computation of semantic similarity; extraction of facial expression descriptions through visual modality data; integration of external knowledge from a knowledge base; and delivery of strategic guidance through a strategy selection module. Both automatic and human evaluations confirm that our approach outperforms existing models, delivering more empathetic, coherent, and contextually relevant mental health support responses.",
+  "title": "Integrating Visual Modalities with Large Language Models for Mental Health Support"
+ },
+ "https://aclanthology.org/2025.emnlp-main.751": {
+  "date": "2025-11",
+  "authors": [
+   "Subin Kim",
+   "Hoonrae Kim",
+   "Jihyun Lee",
+   "Yejin Jeon",
+   "Gary Geunbae Lee"
+  ],
+  "abstract": "Recent studies have explored the use of large language models (LLMs) in psychotherapy; however, text-based cognitive behavioral therapy (CBT) models often struggle with client resistance, which can weaken therapeutic alliance. To address this, we propose a multimodal approach that incorporates nonverbal cues, which allows the AI therapist to better align its responses with the client’s negative emotional state.Specifically, we introduce a new synthetic dataset, Mirror (Multimodal Interactive Rolling with Resistance), which is a novel synthetic dataset that pairs each client’s statements with corresponding facial images. Using this dataset, we train baseline vision language models (VLMs) so that they can analyze facial cues, infer emotions, and generate empathetic responses to effectively manage client resistance.These models are then evaluated in terms of both their counseling skills as a therapist, and the strength of therapeutic alliance in the presence of client resistance. Our results demonstrate that Mirror significantly enhances the AI therapist’s ability to handle resistance, which outperforms existing text-based CBT approaches.Human expert evaluations further confirm the effectiveness of our approach in managing client resistance and fostering therapeutic alliance.",
+  "title": "MIRROR: Multimodal Cognitive Reframing Therapy for Rolling with Resistance"
+ },
+ "https://aclanthology.org/2025.findings-acl.1192": {
+  "date": "2025-07",
+  "authors": [
+   "Ming Wang",
+   "Peidong Wang",
+   "Lin Wu",
+   "Xiaocui Yang",
+   "Daling Wang",
+   "Shi Feng",
+   "Yuxin Chen",
+   "Bixuan Wang",
+   "Yifei Zhang"
+  ],
+  "abstract": "Constrained by the cost and ethical concerns of involving real seekers in AI-driven mental health, researchers develop LLM-based conversational agents (CAs) with tailored configurations, such as profiles, symptoms, and scenarios, to simulate seekers. While these efforts advance AI in mental health, achieving more realistic seeker simulation remains hindered by two key challenges: dynamic evolution and multi-session memory. Seekers’ mental states often fluctuate during counseling, which typically spans multiple sessions. To address this, we propose AnnaAgent, an emotional and cognitive dynamic agent system equipped with tertiary memory. AnnaAgent incorporates an emotion modulator and a complaint elicitor trained on real counseling dialogues, enabling dynamic control of the simulator’s configurations. Additionally, its tertiary memory mechanism effectively integrates short-term and long-term memory across sessions. Evaluation results, both automated and manual, demonstrate that AnnaAgent achieves more realistic seeker simulation in psychological counseling compared to existing baselines. The ethically reviewed and screened code can be found on https://github.com/sci-m-wang/AnnaAgent.",
+  "title": "AnnaAgent: Dynamic Evolution Agent System with Multi-Session Memory for Realistic Seeker Simulation"
+ },
+ "https://aclanthology.org/2025.acl-demo.40": {
+  "date": "2025-07",
+  "authors": [
+   "Zheyong Xie",
+   "Shaosheng Cao",
+   "Zuozhu Liu",
+   "Zheyu Ye",
+   "Zihan Niu",
+   "Chonggang Lu",
+   "Tong Xu",
+   "Enhong Chen",
+   "Zhe Xu",
+   "Yao Hu",
+   "Wei Lu"
+  ],
+  "abstract": "The rapid advancement of large language models (LLMs) has unlocked transformative potential for role-playing emotional companion products, enabling systems that support emotional well-being, educational development, and therapeutic applications. However, existing approaches often lack sustained personalization and contextual adaptability, limiting their effectiveness in real-world settings. In this paper, we introduce iPET, an LLM-powered virtual pet agent designed to enhance user engagement through rich, dynamic pet behaviors and interactions tailored to individual preferences. iPET comprises three core components: a dialogue module that instantiates virtual pet agents for emotionally interactive conversations; a memory module that stores and synthesizes records of both agent and user experiences; and a world simulation module that generates diverse, preference-driven pet behaviors guided by high-level reflections. Deployed for over 200 days in a real-world, non-commercial product, iPET has served millions of users – providing emotional support to psychologically distressed individuals and demonstrating its effectiveness in practical applications.",
+  "title": "iPET: An Interactive Emotional Companion Dialogue System with LLM-Powered Virtual Pet World Simulation"
+ },
+ "https://aclanthology.org/2024.findings-emnlp.832": {
+  "date": "2024-11",
+  "authors": [
+   "Suyeon Lee",
+   "Sunghwan Mac Kim",
+   "Minju Kim",
+   "Dongjin Kang",
+   "Dongil Yang",
+   "Harim Kim",
+   "Minseok Kang",
+   "Dayi Jung",
+   "Min Hee Kim",
+   "Seungbeen Lee",
+   "Kyong-Mee Chung",
+   "Youngjae Yu",
+   "Dongha Lee",
+   "Jinyoung Yeo"
+  ],
+  "abstract": "Recently, the demand for psychological counseling has significantly increased as more individuals express concerns about their mental health. This surge has accelerated efforts to improve the accessibility of counseling by using large language models (LLMs) as counselors. To ensure client privacy, training open-source LLMs faces a key challenge: the absence of realistic counseling datasets. To address this, we introduce Cactus, a multi-turn dialogue dataset that emulates real-life interactions using the goal-oriented and structured approach of Cognitive Behavioral Therapy (CBT).We create a diverse and realistic dataset by designing clients with varied, specific personas, and having counselors systematically apply CBT techniques in their interactions. To assess the quality of our data, we benchmark against established psychological criteria used to evaluate real counseling sessions, ensuring alignment with expert evaluations.Experimental results demonstrate that Camel, a model trained with Cactus, outperforms other models in counseling skills, highlighting its effectiveness and potential as a counseling agent.We make our data, model, and code publicly available.",
+  "title": "Cactus: Towards Psychological Counseling Conversations using Cognitive Behavioral Theory"
+ },
+ "https://aclanthology.org/2025.naacl-long.541": {
+  "date": "2025-04",
+  "authors": [
+   "Hyunjong Kim",
+   "Suyeon Lee",
+   "Yeongjae Cho",
+   "Eunseo Ryu",
+   "Yohan Jo",
+   "Suran Seong",
+   "Sungzoon Cho"
+  ],
+  "abstract": "The increasing demand for mental health services has led to the rise of AI-driven mental health chatbots, though challenges related to privacy, data collection, and expertise persist. Motivational Interviewing (MI) is gaining attention as a theoretical basis for boosting expertise in the development of these chatbots. However, existing datasets are showing limitations for training chatbots, leading to a substantial demand for publicly available resources in the field of MI and psychotherapy. These challenges are even more pronounced in non-English languages, where they receive less attention. In this paper, we propose a novel framework that simulates MI sessions enriched with the expertise of professional therapists. We train an MI forecaster model that mimics the behavioral choices of professional therapists and employ Large Language Models (LLMs) to generate utterances through prompt engineering. Then, we present KMI, the first synthetic dataset theoretically grounded in MI, containing 1,000 high-quality Korean Motivational Interviewing dialogues. Through an extensive expert evaluation of the generated dataset and the dialogue model trained on it, we demonstrate the quality, expertise, and practicality of KMI. We also introduce novel metrics derived from MI theory in order to evaluate dialogues from the perspective of MI.",
+  "title": "KMI: A Dataset of Korean Motivational Interviewing Dialogues for Psychotherapy"
+ },
+ "https://aclanthology.org/2025.emnlp-main.1245": {
+  "date": "2025-11",
+  "authors": [
+   "Yi Feng",
+   "Jiaqi Wang",
+   "Wenxuan Zhang",
+   "Zhuang Chen",
+   "Shen Yutong",
+   "Xiyao Xiao",
+   "Minlie Huang",
+   "Liping Jing (景丽萍)",
+   "Jian Yu (于剑)"
+  ],
+  "abstract": "Recent progress in large language models (LLMs) has opened new possibilities for mental health support, yet current approaches lack realism in simulating specialized psychotherapy and fail to capture therapeutic progression over time. Narrative therapy, which helps individuals transform problematic life stories into empowering alternatives, remains underutilized due to limited access and social stigma. We address these limitations through a comprehensive framework with two core components. First, INT (Interactive Narrative Therapist) simulates expert narrative therapists by planning therapeutic stages, guiding reflection levels, and generating contextually appropriate responses through retrieval-augmentation. Second, IMA (Innovative Moment Assessment) provides a therapy-centric evaluation method that quantifies effectiveness by tracking “Innovative Moments” (IMs), critical narrative shifts in client speech signaling therapy progress. Experimental results on 260 simulated clients and 230 human participants reveal that INT consistently outperforms standard methods in therapeutic quality and depth. We further demonstrate the effectiveness of INT in synthesizing high-quality support conversations to facilitate social applications.",
+  "title": "Reframe Your Life Story: Interactive Narrative Therapist and Innovative Moment Assessment with Large Language Models"
+ },
+ "https://aclanthology.org/2025.findings-acl.1278": {
+  "date": "2025-07",
+  "authors": [
+   "Guanqun Bi",
+   "Zhuang Chen",
+   "Zhoufu Liu",
+   "Hongkai Wang",
+   "Xiyao Xiao",
+   "Yuqiang Xie",
+   "Wen Zhang",
+   "Yongkang Huang",
+   "Yuxuan Chen",
+   "Libiao Peng",
+   "Minlie Huang"
+  ],
+  "abstract": "Automating structured clinical interviews could revolutionize mental healthcare accessibility, yet existing large language models (LLMs) approaches fail to align with psychiatric diagnostic protocols. We present MAGI, the first framework that transforms the gold-standard Mini International Neuropsychiatric Interview (MINI) into automatic computational workflows through coordinated multi-agent collaboration. MAGI dynamically navigates clinical logic via four specialized agents: 1) an interview tree guided navigation agent adhering to the MINI’s branching structure, 2) an adaptive question agent blending diagnostic probing, explaining, and empathy, 3) a judgment agent validating whether the response from participants meet the node, and 4) a diagnosis Agent generating Psychometric Chain-of- Thought (PsyCoT) traces that explicitly map symptoms to clinical criteria. Experimental results on 1,002 real-world participants covering depression, generalized anxiety, social anxiety and suicide shows that MAGI advances LLM- assisted mental health assessment by combining clinical rigor, conversational adaptability, and explainable reasoning.",
+  "title": "MAGI: Multi-Agent Guided Interview for Psychiatric Assessment"
+ },
+ "https://aclanthology.org/2024.clinicalnlp-1.25": {
+  "date": "2024-06",
+  "authors": [
+   "Sehee Lim",
+   "Yejin Kim",
+   "Chi-Hyun Choi",
+   "Jy-Yong Sohn",
+   "Byung-Hoon Kim"
+  ],
+  "abstract": "Improving the accessibility of psychotherapy with the aid of Large Language Models (LLMs) is garnering a significant attention in recent years. Recognizing cognitive distortions from the interviewee’s utterances can be an essential part of psychotherapy, especially for cognitive behavioral therapy. In this paper, we propose ERD, which improves LLM-based cognitive distortion classification performance with the aid of additional modules of (1) extracting the parts related to cognitive distortion, and (2) debating the reasoning steps by multiple agents. Our experimental results on a public dataset show that ERD improves the multi-class F1 score as well as binary specificity score. Regarding the latter score, it turns out that our method is effective in debiasing the baseline method which has high false positive rate, especially when the summary of multi-agent debate is provided to LLMs.",
+  "title": "ERD: A Framework for Improving LLM Reasoning for Cognitive Distortion Classification"
+ },
+ "https://aclanthology.org/2025.clpsych-1.2": {
+  "date": "2025-05",
+  "authors": [
+   "Sayed Hossain",
+   "Simon Ostermann",
+   "Patrick Gebhard",
+   "Cord Benecke",
+   "Josef van Genabith",
+   "Philipp Müller"
+  ],
+  "abstract": "Psychodynamic conflicts are persistent, often unconscious themes that shape a person’s behaviour and experiences. Accurate diagnosis of psychodynamic conflicts is crucial for effective patient treatment and is commonly done via long, manually scored semi-structured interviews. Existing automated solutions for psychiatric diagnosis tend to focus on the recognition of broad disorder categories such as depression, and it is unclear to what extent psychodynamic conflicts which even the patient themselves may not have conscious access to could be automatically recognised from conversation. In this paper, we propose AutoPsyC, the first method for recognising the presence and significance of psychodynamic conflicts from full-length Operationalized Psychodynamic Diagnostics (OPD) interviews using Large Language Models (LLMs). Our approach combines recent advances in parameter-efficient fine-tuning and Retrieval-Augmented Generation (RAG) with a summarisation strategy to effectively process entire 90 minute long conversations. In evaluations on a dataset of 141 diagnostic interviews we show that AutoPsyC consistently outperforms all baselines and ablation conditions on the recognition of four highly relevant psychodynamic conflicts.",
+  "title": "AutoPsyC: Automatic Recognition of Psychodynamic Conflicts from Semi-structured Interviews with Large Language Models"
+ },
+ "https://aclanthology.org/2025.findings-emnlp.499": {
+  "date": "2025-11",
+  "authors": [
+   "Yujia Chen",
+   "Changsong Li",
+   "Yiming Wang",
+   "Tianjie Ju",
+   "Qingqing Xiao",
+   "Nan Zhang",
+   "Zifan Kong",
+   "Peng Wang",
+   "Binyu Yan"
+  ],
+  "abstract": "Mental health issues are worsening in today’s competitive society, such as depression and anxiety. Traditional healings like counseling and chatbots fail to engage effectively, they often provide generic responses lacking emotional depth. Although large language models (LLMs) have the potential to create more human-like interactions, they still struggle to capture subtle emotions. This requires LLMs to be equipped with human-like adaptability and warmth. To fill this gap, we propose the MIND (Multi-agent INner Dialogue), a novel paradigm that provides more immersive psychological healing environments. Considering the strong generative and role-playing ability of LLM agents, we predefine an interactive healing framework and assign LLM agents different roles within the framework to engage in interactive inner dialogues with users, thereby providing an immersive healing experience. We conduct extensive human experiments in various real-world healing dimensions, and find that MIND provides a more user-friendly experience than traditional paradigms. This demonstrates that MIND effectively leverages the significant potential of LLMs in psychological healing.",
+  "title": "MIND: Towards Immersive Psychological Healing with Multi-Agent Inner Dialogue"
+ },
+ "https://aclanthology.org/2025.emnlp-main.594": {
+  "date": "2025-11",
+  "authors": [
+   "Jiahao Qiu",
+   "Yinghui He",
+   "Xinzhe Juan",
+   "Yimin Wang",
+   "Yuhan Liu",
+   "Zixin Yao",
+   "Yue Wu",
+   "Xun Jiang",
+   "Ling Yang",
+   "Mengdi Wang"
+  ],
+  "abstract": "The rise of LLM-driven AI characters raises safety concerns, particularly for vulnerable human users with psychological disorders. To address these risks, we propose EmoAgent, a multi-agent AI framework designed to evaluate and mitigate mental health hazards in human-AI interactions. EmoAgent comprises two components: EmoEval simulates virtual users, including those portraying mentally vulnerable individuals, to assess mental health changes before and after interactions with AI characters. It uses clinically proven psychological and psychiatric assessment tools (PHQ-9, PDI, PANSS) to evaluate mental risks induced by LLM. EmoGuard serves as an intermediary, monitoring users’ mental status, predicting potential harm, and providing corrective feedback to mitigate risks. Experiments conducted in popular character-based chatbots show that emotionally engaging dialogues can lead to psychological deterioration in vulnerable users, with mental state deterioration in more than 34.4% of the simulations. EmoGuard significantly reduces these deterioration rates, underscoring its role in ensuring safer AI-human interactions.",
+  "title": "EmoAgent: Assessing and Safeguarding Human-AI Interaction for Mental Health Safety"
+ },
+ "https://aclanthology.org/2024.emnlp-main.711": {
+  "date": "2024-11",
+  "authors": [
+   "Ruiyi Wang",
+   "Stephanie Milani",
+   "Jamie C. Chiu",
+   "Jiayin Zhi",
+   "Shaun M. Eack",
+   "Travis Labrum",
+   "Samuel M Murphy",
+   "Nev Jones",
+   "Kate V Hardy",
+   "Hong Shen",
+   "Fei Fang",
+   "Zhiyu Chen"
+  ],
+  "abstract": "Mental illness remains one of the most critical public health issues. Despite its importance, many mental health professionals highlight a disconnect between their training and actual real-world patient practice. To help bridge this gap, we propose PATIENT-𝜓, a novel patient simulation framework for cognitive behavior therapy (CBT) training. To build PATIENT-𝜓, we construct diverse patient cognitive models based on CBT principles and use large language models (LLMs) programmed with these cognitive models to act as a simulated therapy patient. We propose an interactive training scheme, PATIENT-𝜓-TRAINER, for mental health trainees to practice a key skill in CBT – formulating the cognitive model of the patient – through role-playing a therapy session with PATIENT-𝜓. To evaluate PATIENT-𝜓, we conducted a comprehensive user study of 13 mental health trainees and 20 experts. The results demonstrate that practice using PATIENT-𝜓-TRAINER enhances the perceived skill acquisition and confidence of the trainees beyond existing forms of training such as textbooks, videos, and role-play with non-patients. Based on the experts’ perceptions, PATIENT-𝜓 is perceived to be closer to real patient interactions than GPT-4, and PATIENT-𝜓-TRAINER holds strong promise to improve trainee competencies. Our code and data are released at https://github.com/ruiyiw/patient-psi.",
+  "title": "PATIENT-𝜓: Using Large Language Models to Simulate Patients for Training Mental Health Professionals"
+ },
+ "https://aclanthology.org/2024.emnlp-main.591": {
+  "date": "2024-11",
+  "authors": [
+   "Ryan Louie",
+   "Ananjan Nandi",
+   "William Fang",
+   "Cheng Chang",
+   "Emma Brunskill",
+   "Diyi Yang"
+  ],
+  "abstract": "Recent works leverage LLMs to roleplay realistic social scenarios, aiding novices in practicing their social skills. However, simulating sensitive interactions, such as in the domain of mental health, is challenging. Privacy concerns restrict data access, and collecting expert feedback, although vital, is laborious. To address this, we develop Roleplay-doh, a novel human-LLM collaboration pipeline that elicits qualitative feedback from a domain-expert, which is transformed into a set of principles, or natural language rules, that govern an LLM-prompted roleplay. We apply this pipeline to enable senior mental health supporters to create customized AI patients as simulated practice partners for novice counselors. After uncovering issues with basic GPT-4 simulations not adhering to expert-defined principles, we also introduce a novel principle-adherence prompting pipeline which shows a 30% improvement in response quality and principle following for the downstream task. Through a user study with 25 counseling experts, we demonstrate that the pipeline makes it easy and effective to create AI patients that more faithfully resemble real patients, as judged by both creators and third-party counselors. We provide access to the code and data on our project website: https://roleplay-doh.github.io/.",
+  "title": "Roleplay-doh: Enabling Domain-Experts to Create LLM-simulated Patients via Eliciting and Adhering to Principles"
+ },
+ "https://aclanthology.org/2024.acl-long.227": {
+  "date": "2024-08",
+  "authors": [
+   "Alicja Chaszczewicz",
+   "Raj Shah",
+   "Ryan Louie",
+   "Bruce Arnow",
+   "Robert Kraut",
+   "Diyi Yang"
+  ],
+  "abstract": "Realistic practice and tailored feedback are key processes for training peer counselors with clinical skills. However, existing mechanisms of providing feedback largely rely on human supervision. Peer counselors often lack mechanisms to receive detailed feedback from experienced mentors, making it difficult for them to support the large number of people with mental health issues who use peer counseling. Our work aims to leverage large language models to provide contextualized and multi-level feedback to empower peer counselors, especially novices, at scale. To achieve this, we co-design with a group of senior psychotherapy supervisors to develop a multi-level feedback taxonomy, and then construct a publicly available dataset with comprehensive feedback annotations of 400 emotional support conversations. We further design a self-improvement method on top of large language models to enhance the automatic generation of feedback. Via qualitative and quantitative evaluation with domain experts, we demonstrate that our method minimizes the risk of potentially harmful and low-quality feedback generation which is desirable in such high-stakes scenarios.",
+  "title": "Multi-Level Feedback Generation with Large Language Models for Empowering Novice Peer Counselors"
+ },
+ "https://aclanthology.org/P19-1534": {
+  "date": "2019-07",
+  "authors": [
+   "Hannah Rashkin",
+   "Eric Michael Smith",
+   "Margaret Li",
+   "Y-Lan Boureau"
+  ],
+  "abstract": "One challenge for dialogue agents is recognizing feelings in the conversation partner and replying accordingly, a key communicative skill. While it is straightforward for humans to recognize and acknowledge others’ feelings in a conversation, this is a significant challenge for AI systems due to the paucity of suitable publicly-available datasets for training and evaluation. This work proposes a new benchmark for empathetic dialogue generation and EmpatheticDialogues, a novel dataset of 25k conversations grounded in emotional situations. Our experiments indicate that dialogue models that use our dataset are perceived to be more empathetic by human evaluators, compared to models merely trained on large-scale Internet conversation data. We also present empirical comparisons of dialogue model adaptations for empathetic responding, leveraging existing models or datasets without requiring lengthy re-training of the full model.",
+  "title": "Towards Empathetic Open-domain Conversation Models: A New Benchmark and Dataset"
+ },
+ "https://aclanthology.org/2021.findings-acl.130": {
+  "date": "2021-08",
+  "authors": [
+   "Hao Sun",
+   "Zhenru Lin",
+   "Chujie Zheng",
+   "Siyang Liu",
+   "Minlie Huang"
+  ],
+  "abstract": "",
+  "title": "PsyQA: A Chinese Dataset for Generating Long Counseling Text for Mental Health Support"
+ },
+ "https://aclanthology.org/2021.acl-long.269": {
+  "date": "2021-08",
+  "authors": [
+   "Siyang Liu",
+   "Chujie Zheng",
+   "Orianna Demasi",
+   "Sahand Sabour",
+   "Yu Li",
+   "Zhou Yu",
+   "Yong Jiang",
+   "Minlie Huang"
+  ],
+  "abstract": "Emotional support is a crucial ability for many conversation scenarios, including social interactions, mental health support, and customer service chats. Following reasonable procedures and using various support skills can help to effectively provide support. However, due to the lack of a well-designed task and corpora of effective emotional support conversations, research on building emotional support into dialog systems remains lacking. In this paper, we define the Emotional Support Conversation (ESC) task and propose an ESC Framework, which is grounded on the Helping Skills Theory. We construct an Emotion Support Conversation dataset (ESConv) with rich annotation (especially support strategy) in a help-seeker and supporter mode. To ensure a corpus of high-quality conversations that provide examples of effective emotional support, we take extensive effort to design training tutorials for supporters and several mechanisms for quality control during data collection. Finally, we evaluate state-of-the-art dialog models with respect to the ability to provide emotional support. Our results show the importance of support strategies in providing effective emotional support and the utility of ESConv in training more emotional support systems.",
+  "title": "Towards Emotional Support Dialog Systems"
+ },
+ "https://aclanthology.org/2022.emnlp-main.156": {
+  "date": "2022-12",
+  "authors": [
+   "Binwei Yao",
+   "Chao Shi",
+   "Likai Zou",
+   "Lingfeng Dai",
+   "Mengyue Wu",
+   "Lu Chen",
+   "Zhen Wang",
+   "Kai Yu"
+  ],
+  "abstract": "In a depression-diagnosis-directed clinical session, doctors initiate a conversation with ample emotional support that guides the patients to expose their symptoms based on clinical diagnosis criteria. Such a dialogue system is distinguished from existing single-purpose human-machine dialog systems, as it combines task-oriented and chit-chats with uniqueness in dialogue topics and procedures. However, due to the social stigma associated with mental illness, the dialogue data related to depression consultation and diagnosis are rarely disclosed. Based on clinical depression diagnostic criteria ICD-11 and DSM-5, we designed a 3-phase procedure to construct D4: a Chinese Dialogue Dataset for Depression-Diagnosis-Oriented Chat, which simulates the dialogue between doctors and patients during the diagnosis of depression, including diagnosis results and symptom summary given by professional psychiatrists for each conversation. Upon the newly-constructed dataset, four tasks mirroring the depression diagnosis process are established: response generation, topic prediction, dialog summary, and severity classification of depressive episode and suicide risk. Multi-scale evaluation results demonstrate that a more empathy-driven and diagnostic-accurate consultation dialogue system trained on our dataset can be achieved compared to rule-based bots.",
+  "title": "D4: a Chinese Dialogue Dataset for Depression-Diagnosis-Oriented Chat"
+ },
+ "https://aclanthology.org/2023.findings-acl.99": {
+  "date": "2023-07",
+  "authors": [
+   "Chujie Zheng",
+   "Sahand Sabour",
+   "Jiaxin Wen",
+   "Zheng Zhang",
+   "Minlie Huang"
+  ],
+  "abstract": "Crowdsourced dialogue corpora are usually limited in scale and topic coverage due to the expensive cost of data curation. This would hinder the generalization of downstream dialogue models to open-domain topics. In this work, we leverage large language models for dialogue augmentation in the task of emotional support conversation (ESC). By treating dialogue augmentation as a dialogue completion task, we prompt a fine-tuned language model to complete full dialogues from available dialogue posts of various topics, which are then postprocessed based on heuristics. Applying this approach, we construct AugESC, an augmented dataset for the ESC task, which largely extends the scale and topic coverage of the crowdsourced ESConv corpus. Through comprehensive human evaluation, we demonstrate that our approach is superior to strong baselines of dialogue augmentation and that AugESC has comparable dialogue quality to the crowdsourced corpus. We also conduct human interactive evaluation and prove that post-training on AugESC improves downstream dialogue models’ generalization ability to open-domain topics. These results suggest the utility of AugESC and highlight the potential of large language models in improving data-scarce dialogue generation tasks.",
+  "title": "AugESC: Dialogue Augmentation with Large Language Models for Emotional Support Conversation"
+ },
+ "https://aclanthology.org/2023.findings-emnlp.83": {
+  "date": "2023-12",
+  "authors": [
+   "Yirong Chen",
+   "Xiaofen Xing",
+   "Jingkai Lin",
+   "Huimin Zheng",
+   "Zhenyu Wang",
+   "Qi Liu",
+   "Xiangmin Xu"
+  ],
+  "abstract": "Large language models (LLMs) have been widely applied in various fields due to their excellent capability for memorizing knowledge and chain of thought (CoT). When these language models are applied in the field of psychological counseling, they often rush to provide universal advice. However, when users seek psychological support, they need to gain empathy, trust, understanding and comfort, rather than just reasonable advice. To this end, we constructed a multi-turn empathetic conversation dataset of more than 2 million samples, in which the input is the multi-turn conversation context, and the target is empathetic responses that cover expressions such as questioning, comfort, recognition, listening, trust, emotional support, etc. Experiments have shown that the empathy ability of LLMs can be significantly enhanced when finetuning by using multi-turn dialogue history and responses that are closer to the expression of a psychological consultant.",
+  "title": "SoulChat: Improving LLMs’ Empathy, Listening, and Comfort Abilities through Fine-tuning with Multi-turn Empathy Conversations"
+ },
+ "https://aclanthology.org/2024.findings-acl.830": {
+  "date": "2024-08",
+  "authors": [
+   "Chenhao Zhang",
+   "Renhao Li",
+   "Minghuan Tan",
+   "Min Yang",
+   "Jingwei Zhu",
+   "Di Yang",
+   "Jiahao Zhao",
+   "Guancheng Ye",
+   "Chengming Li",
+   "Xiping Hu"
+  ],
+  "abstract": "Using large language models (LLMs) to assist psychological counseling is a significant but challenging task at present. Attempts have been made on improving empathetic conversations or acting as effective assistants in the treatment with LLMs. However, the existing datasets lack consulting knowledge, resulting in LLMs lacking professional consulting competence. Moreover, how to automatically evaluate multi-turn dialogues within the counseling process remains an understudied area. To bridge the gap, we propose CPsyCoun, a report-based multi-turn dialogue reconstruction and evaluation framework for Chinese psychological counseling. To fully exploit psychological counseling reports, a two-phase approach is devised to construct high-quality dialogues while a comprehensive evaluation benchmark is developed for the effective automatic evaluation of multi-turn psychological consultations. Competitive experimental results demonstrate the effectiveness of our proposed framework in psychological counseling. We open-source the datasets and model for future research.",
+  "title": "CPsyCoun: A Report-based Multi-turn Dialogue Reconstruction and Evaluation Framework for Chinese Psychological Counseling"
+ },
+ "https://aclanthology.org/2024.acl-long.723": {
+  "date": "2024-08",
+  "authors": [
+   "Tenggan Zhang",
+   "Xinjie Zhang",
+   "Jinming Zhao",
+   "Li Zhou",
+   "Qin Jin"
+  ],
+  "abstract": "Understanding the reason for emotional support response is crucial for establishing connections between users and emotional support dialogue systems. Previous works mostly focus on generating better responses but ignore interpretability, which is extremely important for constructing reliable dialogue systems. To empower the system with better interpretability, we propose an emotional support response generation scheme, named Emotion-Focused and Strategy-Driven Chain-of-Thought (ESCoT), mimicking the process of identifying, understanding, and regulating emotions. Specially, we construct a new dataset with ESCoT in two steps: (1) Dialogue Generation where we first generate diverse conversation situations, then enhance dialogue generation using richer emotional support strategies based on these situations; (2) Chain Supplement where we focus on supplementing selected dialogues with elements such as emotion, stimuli, appraisal, and strategy reason, forming the manually verified chains. Additionally, we further develop a model to generate dialogue responses with better interpretability. We also conduct extensive experiments and human evaluations to validate the effectiveness of the proposed ESCoT and generated dialogue responses. Our dataset, code, and model will be released.",
+  "title": "ESCoT: Towards Interpretable Emotional Support Dialogue Systems"
+ },
+ "https://aclanthology.org/2024.findings-emnlp.34": {
+  "date": "2024-11",
+  "authors": [
+   "Huachuan Qiu",
+   "Hongliang He",
+   "Shuai Zhang",
+   "Anqi Li",
+   "Zhenzhong Lan"
+  ],
+  "abstract": "Developing specialized dialogue systems for mental health support requires multi-turn conversation data, which has recently garnered increasing attention. However, gathering and releasing large-scale, real-life multi-turn conversations that could facilitate advancements in mental health support presents challenges in data privacy protection and the time and cost involved in crowdsourcing. To address these challenges, we introduce SMILE, a single-turn to multi-turn inclusive language expansion technique that prompts ChatGPT to rewrite public single-turn dialogues into multi-turn ones. Our work begins by analyzing language transformation and validating the feasibility of our proposed method. We conduct a study on dialogue diversity, including lexical features, semantic features, and dialogue topics, demonstrating the effectiveness of our method. Further, we employ our method to generate a large-scale, lifelike, and diverse dialogue dataset named SMILECHAT, consisting of 55k dialogues. Finally, we utilize the collected corpus to develop a mental health chatbot, MeChat. To better assess the quality of SMILECHAT, we collect a small-scale real-life counseling dataset conducted by data anonymization. Both automatic and human evaluations demonstrate significant improvements in our dialogue system and confirm that SMILECHAT is high-quality. Code, data, and model are publicly available at https://github.com/qiuhuachuan/smile.",
+  "title": "SMILE: Single-turn to Multi-turn Inclusive Language Expansion via ChatGPT for Mental Health Support"
+ },
+ "https://aclanthology.org/2025.emnlp-main.1652": {
+  "date": "2025-11",
+  "authors": [
+   "Jinfeng Zhou",
+   "Yuxuan Chen",
+   "Jianing Yin",
+   "Yongkang Huang",
+   "Yihan Shi",
+   "Xikun Zhang",
+   "Libiao Peng",
+   "Rongsheng Zhang",
+   "Tangjie Lv",
+   "Zhipeng Hu",
+   "Hongning Wang",
+   "Minlie Huang"
+  ],
+  "abstract": "Cognitive Restructuring (CR) uses multi-turn dialogue to identify and restructure one’s negative thoughts, arising from mental health issues, into more helpful and positive ones. Clinician shortage and stigma urge the development of human-LLM interactive psychotherapy for CR. Yet, effectively implementing CR is hindered by entrenched cognitive distortions, emotional resistance, and individual differences, which existing works have not overcome. To bridge this gap, we propose CRDial, a novel framework that structures CR as theory-grounded multi-stage multi-turn dialogue, integrating multi-aspect supportive strategies for emotional management and a multi-channel loop mechanism to account for diverse individual distortions. With CRDial, we distill Crisp, a large-scale and high-quality bilingual dialogue dataset, from LLM. We then train Crispers, Crisp-based conversational LLMs for CR, at 7B and 14B scales. Extensive human studies show the superiority of Crispers in pointwise, pairwise, and intervention evaluations.",
+  "title": "Crisp: Cognitive Restructuring of Negative Thoughts through Multi-turn Supportive Dialogues"
+ },
+ "https://aclanthology.org/2025.acl-long.608": {
+  "date": "2025-07",
+  "authors": [
+   "Zhiyang Qi",
+   "Takumasa Kaneko",
+   "Keiko Takamizo",
+   "Mariko Ukiyo",
+   "Michimasa Inaba"
+  ],
+  "abstract": "Generating psychological counseling responses with language models relies heavily on high-quality datasets. Crowdsourced data collection methods require strict worker training, and data from real-world counseling environments may raise privacy and ethical concerns. While recent studies have explored using large language models (LLMs) to augment psychological counseling dialogue datasets, the resulting data often suffers from limited diversity and authenticity. To address these limitations, this study adopts a role-playing approach where trained counselors simulate counselor-client interactions, ensuring high-quality dialogues while mitigating privacy risks. Using this method, we construct KokoroChat, a Japanese psychological counseling dialogue dataset comprising 6,589 long-form dialogues, each accompanied by comprehensive client feedback. Experimental results demonstrate that fine-tuning open-source LLMs with KokoroChat improves both the quality of generated counseling responses and the automatic evaluation of counseling dialogues. The KokoroChat dataset is available at https://github.com/UEC-InabaLab/KokoroChat.",
+  "title": "KokoroChat: A Japanese Psychological Counseling Dialogue Dataset Collected via Role-Playing by Trained Counselors"
+ },
+ "https://aclanthology.org/2025.acl-long.1049": {
+  "date": "2025-07",
+  "authors": [
+   "Huachuan Qiu",
+   "Zhenzhong Lan"
+  ],
+  "abstract": "Dialogue systems for mental health counseling aim to alleviate client distress and assist individuals in navigating personal challenges. Developing effective conversational agents for psychotherapy requires access to high-quality, real-world, long-term client-counselor interaction data, which is difficult to obtain due to privacy concerns. Although removing personally identifiable information is feasible, this process is labor-intensive. To address these challenges, we propose a novel privacy-preserving data reconstruction method that reconstructs real-world client-counselor dialogues while mitigating privacy concerns. We apply the RMRR (Retrieve, Mask, Reconstruct, Refine) method, which facilitates the creation of the privacy-preserving PsyDial dataset, with an average of 37.8 turns per dialogue. Extensive analysis demonstrates that PsyDial effectively reduces privacy risks while maintaining dialogue diversity and conversational exchange. To fairly and reliably evaluate the performance of models fine-tuned on our dataset, we manually collect 101 dialogues from professional counseling books. Experimental results show that models fine-tuned on PsyDial achieve improved psychological counseling performance, outperforming various baseline models. A user study involving counseling experts further reveals that our LLM-based counselor provides higher-quality responses. Code, data, and models are available at https://github.com/qiuhuachuan/PsyDial, serving as valuable resources for future advancements in AI psychotherapy.",
+  "title": "PsyDial: A Large-scale Long-term Conversational Dataset for Mental Health Support"
+ },
+ "https://aclanthology.org/W15-1204": {
+  "date": "2015",
+  "authors": [
+   "Glen Coppersmith",
+   "Mark Dredze",
+   "Craig Harman",
+   "Kristy Hollingshead",
+   "Margaret Mitchell"
+  ],
+  "abstract": "",
+  "title": "CLPsych 2015 Shared Task: Depression and PTSD on Twitter"
+ },
+ "https://aclanthology.org/W17-3104": {
+  "date": "2017-08",
+  "authors": [
+   "Zunaira Jamil",
+   "Diana Inkpen",
+   "Prasadith Buddhitha",
+   "Kenton White"
+  ],
+  "abstract": "We propose an automated system that can identify at-risk users from their public social media activity, more specifically, from Twitter. The data that we collected is from the #BellLetsTalk campaign, which is a wide-reaching, multi-year program designed to break the silence around mental illness and support mental health across Canada. To achieve our goal, we trained a user-level classifier that can detect at-risk users that achieves a reasonable precision and recall. We also trained a tweet-level classifier that predicts if a tweet indicates depression. This task was much more difficult due to the imbalanced data. In the dataset that we labeled, we came across 5% depression tweets and 95% non-depression tweets. To handle this class imbalance, we used undersampling methods. The resulting classifier had high recall, but low precision. Therefore, we only use this classifier to compute the estimated percentage of depressed tweets and to add this value as a feature for the user-level classifier.",
+  "title": "Monitoring Tweets for Depression to Detect At-risk Users"
+ },
+ "https://aclanthology.org/W18-5903": {
+  "date": "2018-10",
+  "authors": [
+   "Inna Pirina",
+   "Cagri Coltekin"
+  ],
+  "abstract": "This paper presents a set of classification experiments for identifying depression in posts gathered from social media platforms. In addition to the data gathered previously by other researchers, we collect additional data from the social media platform Reddit. Our experiments show promising results for identifying depression from social media texts. More importantly, however, we show that the choice of corpora is crucial in identifying depression and can lead to misleading conclusions in case of poor choice of data.",
+  "title": "Identifying Depression on Reddit: The Effect of Training Data"
+ },
+ "https://aclanthology.org/2024.emnlp-main.931": {
+  "date": "2024-11",
+  "authors": [
+   "Amey Hengle",
+   "Atharva Kulkarni",
+   "Shantanu Deepak Patankar",
+   "Madhumitha Chandrasekaran",
+   "Sneha D’silva",
+   "Jemima S. Jacob",
+   "Rashmi Gupta"
+  ],
+  "abstract": "In this study, we introduce ANGST, a novel, first of its kind benchmark for depression-anxiety comorbidity classification from social media posts. Unlike contemporary datasets that often oversimplify the intricate interplay between different mental health disorders by treating them as isolated conditions, ANGST enables multi-label classification, allowing each post to be simultaneously identified as indicating depression and/or anxiety. Comprising 2876 meticulously annotated posts by expert psychologists and an additional 7667 silver-labeled posts, ANGST posits a more representative sample of online mental health discourse. Moreover, we benchmark ANGST using various state-of-the-art language models, ranging from Mental-BERT to GPT-4. Our results provide significant insights into the capabilities and limitations of these models in complex diagnostic scenarios. While GPT-4 generally outperforms other models, none achieve an F1 score exceeding 72% in multi-class comorbid classification, underscoring the ongoing challenges in applying language models to mental health diagnostics.",
+  "title": "Still Not Quite There! Evaluating Large Language Models for Comorbid Mental Health Diagnosis"
+ },
+ "https://aclanthology.org/W18-0603": {
+  "date": "2018-06",
+  "authors": [
+   "Han-Chin Shing",
+   "Suraj Nair",
+   "Aya Zirikly",
+   "Meir Friedenberg",
+   "Hal Daumé III",
+   "Philip Resnik"
+  ],
+  "abstract": "We report on the creation of a dataset for studying assessment of suicide risk via online postings in Reddit. Evaluation of risk-level annotations by experts yields what is, to our knowledge, the first demonstration of reliability in risk assessment by clinicians based on social media postings. We also introduce and demonstrate the value of a new, detailed rubric for assessing suicide risk, compare crowdsourced with expert performance, and present baseline predictive modeling experiments using the new dataset, which will be made available to researchers through the American Association of Suicidology.",
+  "title": "Expert, Crowdsourced, and Machine Assessment of Suicide Risk via Online Postings"
+ },
+ "https://aclanthology.org/2025.acl-long.1330": {
+  "date": "2025-07",
+  "authors": [
+   "Soumitra Ghosh",
+   "Gopendra Vikram Singh",
+   "Shambhavi",
+   "Sabarna Choudhury",
+   "Asif Ekbal"
+  ],
+  "abstract": "Self-harm detection on social media is critical for early intervention and mental health support, yet remains challenging due to the subtle, context-dependent nature of such expressions. Identifying self-harm intent aids suicide prevention by enabling timely responses, but current large language models (LLMs) struggle to interpret implicit cues in casual language and emojis. This work enhances LLMs’ comprehension of self-harm by distinguishing intent through nuanced language–emoji interplay. We present the Centennial Emoji Sensitivity Matrix (CESM-100)—a curated set of 100 emojis with contextual self-harm interpretations—and the Self-Harm Identification aNd intent Extraction with Supportive emoji sensitivity (SHINES) dataset, offering detailed annotations for self-harm labels, casual mentions (CMs), and serious intents (SIs). Our unified framework:a) enriches inputs using CESM-100;b) fine-tunes LLMs for multi-task learning—self-harm detection (primary) and CM/SI span detection (auxiliary);c) generate explainable rationales for self-harm predictions. We evaluate the framework on three state-of-the-art LLMs—Llama 3, Mental-Alpaca, and MentalLlama—across zero-shot, few-shot, and fine-tuned scenarios. By coupling intent differentiation with contextual cues, our approach commendably enhances LLM performance in both detection and explanation tasks, effectively addressing the inherent ambiguity in self-harm signals. The SHINES dataset, CESM-100 and codebase are publicly available at: https://www.iitp.ac.in/~ai-nlp-ml/resources.html#SHINES",
+  "title": "Just a Scratch: Enhancing LLM Capabilities for Self-harm Detection through Intent Differentiation and Emoji Interpretation"
+ },
+ "https://aclanthology.org/D19-6213": {
+  "date": "2019-11",
+  "authors": [
+   "Elsbeth Turcan",
+   "Kathleen McKeown"
+  ],
+  "abstract": "Stress is a nigh-universal human experience, particularly in the online world. While stress can be a motivator, too much stress is associated with many negative health outcomes, making its identification useful across a range of domains. However, existing computational research typically only studies stress in domains such as speech, or in short genres such as Twitter. We present Dreaddit, a new text corpus of lengthy multi-domain social media data for the identification of stress. Our dataset consists of 190K posts from five different categories of Reddit communities; we additionally label 3.5K total segments taken from 3K posts using Amazon Mechanical Turk. We present preliminary supervised learning methods for identifying stress, both neural and traditional, and analyze the complexity and diversity of the data and characteristics of each category.",
+  "title": "Dreaddit: A Reddit Dataset for Stress Analysis in Social Media"
+ },
+ "https://aclanthology.org/2022.lrec-1.686": {
+  "date": "2022-06",
+  "authors": [
+   "Muskan Garg",
+   "Chandni Saxena",
+   "Sriparna Saha",
+   "Veena Krishnan",
+   "Ruchi Joshi",
+   "Vijay Mago"
+  ],
+  "abstract": "The social NLP researchers and mental health practitioners have witnessed exponential growth in the field of mental health detection and analysis on social media. It has become important to identify the reason behind mental illness. In this context, we introduce a new dataset for Causal Analysis of Mental health in Social media posts (CAMS). We first introduce the annotation schema for this task of causal analysis. The causal analysis comprises of two types of annotations, viz, causal interpretation and causal categorization. We show the efficacy of our scheme in two ways: (i) crawling and annotating 3155 Reddit data and (ii) re-annotate the publicly available SDCNL dataset of 1896 instances for interpretable causal analysis. We further combine them as CAMS dataset and make it available along with the other source codes https://anonymous.4open.science/r/CAMS1/. Our experimental results show that the hybrid CNN-LSTM model gives the best performance over CAMS dataset.",
+  "title": "CAMS: An Annotated Corpus for Causal Analysis of Mental Health Issues in Social Media Posts"
+ },
+ "https://aclanthology.org/2023.findings-acl.757": {
+  "date": "2023-07",
+  "authors": [
+   "Muskan Garg",
+   "Amirmohammad Shahbandegan",
+   "Amrit Chadha",
+   "Vijay Mago"
+  ],
+  "abstract": "With a surge in identifying suicidal risk and its severity in social media posts, we argue that a more consequential and explainable research is required for optimal impact on clinical psychology practice and personalized mental healthcare. The success of computational intelligence techniques for inferring mental illness from social media resources, points to natural language processing as a lens for determining Interpersonal Risk Factors (IRF) in human writings. Motivated with limited availability of datasets for social NLP research community, we construct and release a new annotated dataset with human-labelled explanations and classification of IRF affecting mental disturbance on social media: (i) Thwarted Belongingness (TBe), and (ii) Perceived Burdensomeness (PBu). We establish baseline models on our dataset facilitating future research directions to develop real-time personalized AI models by detecting patterns of TBe and PBu in emotional spectrum of user’s historical social media profile.",
+  "title": "An Annotated Dataset for Explainable Interpersonal Risk Factors of Mental Disturbance in Social Media Posts"
+ },
+ "https://aclanthology.org/2023.findings-emnlp.680": {
+  "date": "2023-12",
+  "authors": [
+   "Bichen Wang",
+   "Pengfei Deng",
+   "Yanyan Zhao",
+   "Bing Qin (秦兵)"
+  ],
+  "abstract": "Cognitive distortions refer to patterns of irrational thinking that can lead to distorted perceptions of reality and mental health problems in individuals. Despite previous attempts to detect cognitive distortion through language, progress has been slow due to the lack of appropriate data. In this paper, we present the C2D2 dataset, the first expert-supervised Chinese Cognitive Distortion Dataset, which contains 7,500 cognitive distortion thoughts in everyday life scenes. Additionally, we examine the presence of cognitive distortions in social media texts shared by individuals diagnosed with mental disorders, providing insights into the association between cognitive distortions and mental health conditions. We propose that incorporating information about users’ cognitive distortions can enhance the performance of existing models mental disorder detection. We contribute to a better understanding of how cognitive distortions appear in individuals’ language and their impact on mental health.",
+  "title": "C2D2 Dataset: A Resource for the Cognitive Distortion Analysis and Its Impact on Mental Health"
+ },
+ "https://aclanthology.org/2024.findings-acl.399": {
+  "date": "2024-08",
+  "authors": [
+   "Shuya Lin",
+   "Yuxiong Wang",
+   "Jonathan Dong",
+   "Shiguang Ni"
+  ],
+  "abstract": "This research introduces a Positive Reconstruction Framework based on positive psychology theory. Overcoming negative thoughts can be challenging, our objective is to address and reframe them through a positive reinterpretation. To tackle this challenge, a two-fold approach is necessary: identifying cognitive distortions and suggesting a positively reframed alternative while preserving the original thought’s meaning. Recent studies have investigated the application of Natural Language Processing (NLP) models in English for each stage of this process. In this study, we emphasize the theoretical foundation for the Positive Reconstruction Framework, grounded in broaden-and-build theory. We provide a shared corpus containing 4001 instances for detecting cognitive distortions and 1900 instances for positive reconstruction in Mandarin. Leveraging recent NLP techniques, including transfer learning, fine-tuning pretrained networks, and prompt engineering, we demonstrate the effectiveness of automated tools for both tasks. In summary, our study contributes to multilingual positive reconstruction, highlighting the effectiveness of NLP in cognitive distortion detection and positive reconstruction.",
+  "title": "Detection and Positive Reconstruction of Cognitive Distortion Sentences: Mandarin Dataset and Evaluation"
+ },
+ "https://aclanthology.org/2024.lrec-main.977": {
+  "date": "2024-05",
+  "authors": [
+   "Nishat Raihan",
+   "Sadiya Sayara Chowdhury Puspo",
+   "Shafkat Farabi",
+   "Ana-Maria Bucur",
+   "Tharindu Ranasinghe",
+   "Marcos Zampieri"
+  ],
+  "abstract": "Early detection of mental health disorders is an essential step in treating and preventing mental health conditions. Computational approaches have been applied to users’ social media profiles in an attempt to identify various mental health conditions such as depression, PTSD, schizophrenia, and eating disorders. The interest in this topic has motivated the creation of various depression detection datasets. However, annotating such datasets is expensive and time-consuming, limiting their size and scope. To overcome this limitation, we present MentalHelp, a large-scale semi-supervised mental disorder detection dataset containing 14 million instances. The corpus was collected from Reddit and labeled in a semi-supervised way using an ensemble of three separate models - flan-T5, Disor-BERT, and Mental-BERT.",
+  "title": "MentalHelp: A Multi-Task Dataset for Mental Health in Social Media"
+ },
+ "https://aclanthology.org/2024.naacl-long.278": {
+  "date": "2024-06",
+  "authors": [
+   "Daeun Lee",
+   "Hyolim Jeon",
+   "Sejung Son",
+   "Chaewon Park",
+   "Ji Hyun An",
+   "Seungbae Kim",
+   "Jinyoung Han"
+  ],
+  "abstract": "Bipolar Disorder (BD) is a mental disorder characterized by intense mood swings, from depression to manic states. Individuals with BD are at a higher risk of suicide, but BD is often misdiagnosed as Major Depressive Disorder (MDD) due to shared symptoms, resulting in delays in appropriate treatment and increased suicide risk. While early intervention based on social media data has been explored to uncover latent BD risk, little attention has been paid to detecting BD from those misdiagnosed as MDD. Therefore, this study presents a novel approach for identifying BD risk in individuals initially misdiagnosed with MDD. A unique dataset, BD-Risk, is introduced, incorporating mental disorder types and BD mood levels verified by two clinical experts. The proposed multi-task learning for predicting BD risk and BD mood level outperforms the state-of-the-art baselines. Also, the proposed dynamic mood-aware attention can provide insights into the impact of BD mood on future risk, potentially aiding interventions for at-risk individuals.",
+  "title": "Detecting Bipolar Disorder from Misdiagnosed Major Depressive Disorder with Mood-Aware Multi-Task Learning"
+ },
+ "https://aclanthology.org/2023.acl-long.577": {
+  "date": "2023-07",
+  "authors": [
+   "Anqi Li",
+   "Lizhi Ma",
+   "Yaling Mei",
+   "Hongliang He",
+   "Shuai Zhang",
+   "Huachuan Qiu",
+   "Zhenzhong Lan"
+  ],
+  "abstract": "Communication success relies heavily on reading participants’ reactions. Such feedback is especially important for mental health counselors, who must carefully consider the client’s progress and adjust their approach accordingly. However, previous NLP research on counseling has mainly focused on studying counselors’ intervention strategies rather than their clients’ reactions to the intervention. This work aims to fill this gap by developing a theoretically grounded annotation framework that encompasses counselors’ strategies and client reaction behaviors. The framework has been tested against a large-scale, high-quality text-based counseling dataset we collected over the past two years from an online welfare counseling platform. Our study show how clients react to counselors’ strategies, how such reactions affect the final counseling outcomes, and how counselors can adjust their strategies in response to these reactions. We also demonstrate that this study can help counselors automatically predict their clients’ states.",
+  "title": "Understanding Client Reactions in Online Mental Health Counseling"
+ },
+ "https://aclanthology.org/2023.acl-long.763": {
+  "date": "2023-07",
+  "authors": [
+   "Mounica Maddela",
+   "Megan Ung",
+   "Jing Xu",
+   "Andrea Madotto",
+   "Heather Foran",
+   "Y-Lan Boureau"
+  ],
+  "abstract": "Many cognitive approaches to well-being, such as recognizing and reframing unhelpful thoughts, have received considerable empirical support over the past decades, yet still lack truly widespread adoption in self-help format. A barrier to that adoption is a lack of adequately specific and diverse dedicated practice material. This work examines whether current language models can be leveraged to both produce a virtually unlimited quantity of practice material illustrating standard unhelpful thought patterns matching specific given contexts, and generate suitable positive reframing proposals. We propose PATTERNREFRAME, a novel dataset of about 10k examples of thoughts containing unhelpful thought patterns conditioned on a given persona, accompanied by about 27k positive reframes. By using this dataset to train and/or evaluate current models, we show that existing models can already be powerful tools to help generate an abundance of tailored practice material and hypotheses, with no or minimal additional model training required.",
+  "title": "Training Models to Generate, Recognize, and Reframe Unhelpful Thoughts"
+ },
+ "https://aclanthology.org/2024.lrec-main.498": {
+  "date": "2024-05",
+  "authors": [
+   "Xin Sun",
+   "Jiahuan Pei",
+   "Jan de Wit",
+   "Mohammad Aliannejadi",
+   "Emiel Krahmer",
+   "Jos T.P. Dobber",
+   "Jos A. Bosch"
+  ],
+  "abstract": "Behavioral coding (BC) in motivational interviewing (MI) holds great potential for enhancing the efficacy of MI counseling. However, manual coding is labor-intensive, and automation efforts are hindered by the lack of data due to the privacy of psychotherapy. To address these challenges, we introduce BiMISC, a bilingual dataset of MI conversations in English and Dutch, sourced from real counseling sessions. Expert annotations in BiMISC adhere strictly to the motivational interviewing skills code (MISC) scheme, offering a pivotal resource for MI research. Additionally, we present a novel approach to elicit the MISC expertise from Large language models (LLMs) for MI coding. Through the in-depth analysis of BiMISC and the evaluation of our proposed approach, we demonstrate that the LLM-based approach yields results closely aligned with expert annotations and maintains consistent performance across different languages. Our contributions not only furnish the MI community with a valuable bilingual dataset but also spotlight the potential of LLMs in MI coding, laying the foundation for future MI research.",
+  "title": "Eliciting Motivational Interviewing Skill Codes in Psychotherapy with LLMs: A Bilingual Dataset and Analytical Study"
+ },
+ "https://aclanthology.org/2024.lrec-main.1017": {
+  "date": "2024-05",
+  "authors": [
+   "Ben Cohen",
+   "Moreah Zisquit",
+   "Stav Yosef",
+   "Doron Friedman",
+   "Kfir Bar"
+  ],
+  "abstract": "Motivational interviewing (MI) is a counseling approach that aims to increase intrinsic motivation and commitment to change. Despite its effectiveness in various disorders such as addiction, weight loss, and smoking cessation, publicly available annotated MI datasets are scarce, limiting the development and evaluation of MI language generation models. We present MI-TAGS, a new annotated dataset of MI therapy sessions written in English collected from video recordings available on public sources. The dataset includes 242 MI demonstration transcripts annotated with the MI Treatment Integrity (MITI) 4.2 therapist behavioral codes and global scores, and Client Language EAsy Rating (CLEAR) 1.0 tags for client speech. In this paper we describe the process of data collection, transcription, and annotation, and provide an analysis of the new dataset. Additionally, we explore the potential use of the dataset for training language models to perform several MITI classification tasks; our results suggest that models may be able to automatically provide utterance-level annotation as well as global scores, with performance comparable to human annotators.",
+  "title": "Motivational Interviewing Transcripts Annotated with Global Scores"
+ },
+ "https://aclanthology.org/2024.nlpaics-1.26": {
+  "date": "2024-07",
+  "authors": [
+   "Vivek Kumar",
+   "Pushpraj Singh Rajwat",
+   "Giacomo Medda",
+   "Eirini Ntoutsi",
+   "Diego Reforgiato Recupero"
+  ],
+  "abstract": "abstract Large language models (LLMs) have shown promising capabilities in healthcare analysis but face several challenges like hallucinations, parroting, and bias manifestation. These challenges are exacerbated in complex, sensitive, and low-resource domains. Therefore, in this work, we introduce IC-AnnoMI, an expert-annotated motivational interviewing (MI) dataset built upon AnnoMI, by generating in-context conversational dialogues leveraging LLMs, particularly ChatGPT. IC-AnnoMI employs targeted prompts accurately engineered through cues and tailored information, taking into account therapy style (empathy, reflection), contextual relevance, and false semantic change. Subsequently, the dialogues are annotated by experts, strictly adhering to the Motivational Interviewing Skills Code (MISC), focusing on both the psychological and linguistic dimensions of MI dialogues. We comprehensively evaluate the IC-AnnoMI dataset and ChatGPT’s emotional reasoning ability and understanding of domain intricacies by modeling novel classification tasks employing several classical machine learning and current state-of-the-art transformer approaches. Finally, we discuss the effects of progressive prompting strategies and the impact of augmented data in mitigating the biases manifested in IC-AnnoM. Our contributions provide the MI community with not only a comprehensive dataset but also valuable insights for using LLMs in empathetic text generation for conversational therapy in supervised settings.",
+  "title": "Unlocking LLMs: Addressing Scarce Data and Bias Challenges in Mental Health and Therapeutic Counselling"
+ },
+ "https://aclanthology.org/2025.naacl-short.73": {
+  "date": "2025-04",
+  "authors": [
+   "Aylin Ece Gunal",
+   "Bowen Yi",
+   "John D. Piette",
+   "Rada Mihalcea",
+   "Veronica Perez-Rosas"
+  ],
+  "abstract": "Cultural and language factors significantly influence counseling, but Natural Language Processing research has not yet examined whether the findings of conversational analysis for counseling conducted in English apply to other languages. This paper presents a first step towards this direction. We introduce MIDAS (Motivational Interviewing Dataset in Spanish), a counseling dataset created from public video sources that contains expert annotations for counseling reflections and questions. Using this dataset, we explore language-based differences in counselor behavior in English and Spanish and develop classifiers in monolingual and multilingual settings, demonstrating its applications in counselor behavioral coding tasks.",
+  "title": "Examining Spanish Counseling with MIDAS: a Motivational Interviewing Dataset in Spanish"
+ },
+ "https://aclanthology.org/2025.acl-long.272": {
+  "date": "2025-07",
+  "authors": [
+   "Han Meng",
+   "Yancan Chen",
+   "Yunan Li",
+   "Yitian Yang",
+   "Jungup Lee",
+   "Renwen Zhang",
+   "Yi-Chieh Lee"
+  ],
+  "abstract": "Mental-health stigma remains a pervasive social problem that hampers treatment-seeking and recovery. Existing resources for training neural models to finely classify such stigma are limited, relying primarily on social-media or synthetic data without theoretical underpinnings. To remedy this gap, we present an expert-annotated, theory-informed corpus of human-chatbot interviews, comprising 4,141 snippets from 684 participants with documented socio-cultural backgrounds. Our experiments benchmark state-of-the-art neural models and empirically unpack the challenges of stigma detection. This dataset can facilitate research on computationally detecting, neutralizing, and counteracting mental-health stigma. Our corpus is openly available at https://github.com/HanMeng2004/Mental-Health-Stigma-Interview-Corpus.",
+  "title": "What is Stigma Attributed to? A Theory-Grounded, Expert-Annotated Interview Corpus for Demystifying Mental-Health Stigma"
+ },
+ "https://aclanthology.org/2025.acl-short.52": {
+  "date": "2025-07",
+  "authors": [
+   "Danush Khanna",
+   "Pratinav Seth",
+   "Sidhaarth Murali",
+   "Aditya Kumar Guru",
+   "Siddharth Shukla",
+   "Tanuj Tyagi",
+   "Sandeep Chaurasia",
+   "Kripabandhu Ghosh"
+  ],
+  "abstract": "Mental manipulation is a subtle yet pervasive form of abuse in interpersonal communication, making its detection critical for safeguarding potential victims. However, due to manipulation’s nuanced and context-specific nature, identifying manipulative language in complex, multi-turn, and multi-person conversations remains a significant challenge for large language models (LLMs). To address this gap, we introduce the MultiManip dataset, comprising 220 multi-turn, multi-person dialogues balanced between manipulative and non-manipulative interactions, all drawn from reality shows that mimic real-world scenarios. For manipulative interactions, it includes 11 distinct manipulations depicting real-life scenarios. We conduct extensive evaluations of state-of-the-art LLMs, such as GPT-4o and Llama-3.1-8B, employing various prompting strategies. Despite their capabilities, these models often struggle to detect manipulation effectively. To overcome this limitation, we propose SELF-PERCEPT, a novel, two-stage prompting framework inspired by Self-Perception Theory, demonstrating strong performance in detecting multi-person, multi-turn mental manipulation. Our code and data are publicly available at https://github.com/danushkhanna/self-percept .",
+  "title": "SELF-PERCEPT: Introspection Improves Large Language Models’ Detection of Multi-Person Mental Manipulation in Conversations"
+ },
+ "https://aclanthology.org/2025.findings-emnlp.1089": {
+  "date": "2025-11",
+  "authors": [
+   "Xiaoyi Wang",
+   "Jiwei Zhang",
+   "Guangtao Zhang",
+   "Honglei Guo"
+  ],
+  "abstract": "Synthetic therapy dialogues generated by large language models (LLMs) are increasingly used in mental health NLP to simulate counseling scenarios, train models, and supplement limited real-world data. However, it remains unclear whether these synthetic conversations capture the nuanced emotional dynamics of real therapy. In this work, we introduce RealCBT, a dataset of authentic cognitive behavioral therapy (CBT) dialogues, and conduct the first comparative analysis of emotional arcs between real and LLM-generated CBT sessions. We adapt the Utterance Emotion Dynamics framework to analyze fine-grained affective trajectories across valence, arousal, and dominance dimensions. Our analysis spans both full dialogues and individual speaker roles (counselor and client), using real sessions from the RealCBT dataset and synthetic dialogues from the CACTUS dataset. We find that while synthetic dialogues are fluent and structurally coherent, they diverge from real conversations in key emotional properties: real sessions exhibit greater emotional variability, more emotion-laden language, and more authentic patterns of reactivity and regulation. Moreover, emotional arc similarity remains low across all pairings, with especially weak alignment between real and synthetic speakers. These findings underscore the limitations of current LLM-generated therapy data and highlight the importance of emotional fidelity in mental health applications. To support future research, our dataset RealCBT is released at https://gitlab.com/xiaoyi.wang/realcbt-dataset.",
+  "title": "Feel the Difference? A Comparative Analysis of Emotional Arcs in Real and LLM-Generated CBT Sessions"
+ },
+ "https://aclanthology.org/2020.lrec-1.187": {
+  "date": "2020-05",
+  "authors": [
+   "Mimansa Jaiswal",
+   "Cristian-Paul Bara",
+   "Yuanhang Luo",
+   "Mihai Burzo",
+   "Rada Mihalcea",
+   "Emily Mower Provost"
+  ],
+  "abstract": "Endowing automated agents with the ability to provide support, entertainment and interaction with human beings requires sensing of the users’ affective state. These affective states are impacted by a combination of emotion inducers, current psychological state, and various conversational factors. Although emotion classification in both singular and dyadic settings is an established area, the effects of these additional factors on the production and perception of emotion is understudied. This paper presents a new dataset, Multimodal Stressed Emotion (MuSE), to study the multimodal interplay between the presence of stress and expressions of affect. We describe the data collection protocol, the possible areas of use, and the annotations for the emotional content of the recordings. The paper also presents several baselines to measure the performance of multimodal features for emotion and stress classification.",
+  "title": "MuSE: a Multimodal Dataset of Stressed Emotion"
+ },
+ "https://aclanthology.org/2025.emnlp-main.811": {
+  "date": "2025-11",
+  "authors": [
+   "Navid Madani",
+   "Rohini K. Srihari"
+  ],
+  "abstract": "Large Language Models (LLMs) increasingly power mental-health chatbots, yet the field still lacks a scalable, theory-grounded way to decide which model is more effective to deploy. We present ESC-Judge, the first end-to-end evaluation framework that (i) grounds head-to-head comparison of Emotional-Support LLMs (ES-LLMs) in an established psychological theory—Clara Hill’s Exploration–Insight–Action (E-I-A) counselling model—thereby delivering a structured, interpretable lens on performance, and (ii) fully automates the pipeline at scale. ESC-Judge proceeds in three stages: (1) it synthesizes realistic help-seeker roles by sampling empirically salient attributes (stressors, personality, life history); (2) it has two candidate ES-Agents conduct separate sessions with the same role, isolating model-specific strategies; and (3) it asks a specialised judge LLM to issue pairwise preferences across rubric-anchored skills that exhaustively cover the E-I-A spectrum. In our empirical study, ESC-Judge matches PhD-level annotators in 85% of Exploration, 83% of Insight, and 86% of Action decisions, demonstrating human-level reliability at a fraction of the cost. We release all code, prompts, synthetic roles, transcripts, and judgment scripts to catalyze transparent progress in emotionally supportive AI",
+  "title": "ESC-Judge: A Framework for Comparing Emotional Support Conversational Agents"
+ },
+ "https://aclanthology.org/2025.findings-emnlp.998": {
+  "date": "2025-11",
+  "authors": [
+   "Tong Li",
+   "Shu Yang",
+   "Junchao Wu",
+   "Jiyao Wei",
+   "Lijie Hu",
+   "Mengdi Li",
+   "Derek F. Wong (黄辉)",
+   "Joshua R. Oltmanns",
+   "Di Wang"
+  ],
+  "abstract": "Suicide remains a major global mental health challenge, and early intervention hinges on recognizing signs of suicidal ideation. In private conversations, such ideation is often expressed in subtle or conflicted ways, making detection especially difficult. Existing data sets are mainly based on public help-seeking platforms such as Reddit, which fail to capture the introspective and ambiguous nature of suicidal ideation in more private contexts. To address this gap, we introduce , a novel dataset of 1,200 test cases simulating implicit suicidal ideation within psychologically rich dialogue scenarios. Each case is grounded in psychological theory, combining the Death/Suicide Implicit Association Test (D/S-IAT) patterns, expanded suicidal expressions, cognitive distortions, and contextual stressors. In addition, we propose a psychology-guided evaluation framework to assess the ability of LLMs to identify implicit suicidal ideation through their responses. Experiments with eight widely used LLMs across varied prompting conditions reveal that current models often struggle significantly to recognize implicit suicidal ideation. Our findings highlight the urgent need for more clinically grounded evaluation frameworks and design practices to ensure the safe use of LLMs in sensitive support systems.",
+  "title": "Can Large Language Models Identify Implicit Suicidal Ideation? An Empirical Evaluation"
+ },
+ "https://aclanthology.org/2024.naacl-short.58": {
+  "date": "2024-06",
+  "authors": [
+   "Nuredin Ali Abdelkadir",
+   "Charles Zhang",
+   "Ned Mayo",
+   "Stevie Chancellor"
+  ],
+  "abstract": "Social media data has been used for detecting users with mental disorders, such as depression. Despite the global significance of cross-cultural representation and its potential impact on model performance, publicly available datasets often lack crucial metadata relatedto this aspect. In this work, we evaluate the generalization of benchmark datasets to build AI models on cross-cultural Twitter data. We gather a custom geo-located Twitter dataset of depressed users from seven countries as a test dataset. Our results show that depressiondetection models do not generalize globally. The models perform worse on Global South users compared to Global North. Pre-trainedlanguage models achieve the best generalization compared to Logistic Regression, though still show significant gaps in performance on depressed and non-Western users. We quantify our findings and provide several actionable suggestions to mitigate this issue",
+  "title": "Diverse Perspectives, Divergent Models: Cross-Cultural Evaluation of Depression Detection on Twitter"
+ },
+ "https://aclanthology.org/2025.findings-acl.1332": {
+  "date": "2025-07",
+  "authors": [
+   "Minju Kim",
+   "Dongje Yoo",
+   "Yeonjun Hwang",
+   "Minseok Kang",
+   "Namyoung Kim",
+   "Minju Gwak",
+   "Beong-woo Kwak",
+   "Hyungjoo Chae",
+   "Harim Kim",
+   "Yunjoong Lee",
+   "Min Hee Kim",
+   "Dayi Jung",
+   "Kyong-Mee Chung",
+   "Jinyoung Yeo"
+  ],
+  "abstract": "Understanding clients’ thoughts and beliefs is fundamental in counseling, yet current evaluations of LLM therapists often fail to assess this ability. Existing evaluation methods rely on client simulators that clearly disclose internal states to the therapist, making it difficult to determine whether an LLM therapist can uncover unexpressed perspectives. To address this limitation, we introduce MindVoyager, a novel evaluation framework featuring a controllable and realistic client simulator which dynamically adapts itself based on the ongoing counseling session, offering a more realistic and challenging evaluation environment. We further introduce evaluation metrics that assess the exploration ability of LLM therapists by measuring their thorough understanding of client’s beliefs and thoughts.",
+  "title": "Can You Share Your Story? Modeling Clients’ Metacognition and Openness for LLM Therapist Evaluation"
+ },
+ "https://aclanthology.org/2024.clpsych-1.5": {
+  "date": "2024-03",
+  "authors": [
+   "Natalie Shapira",
+   "Tal Alfi-Yogev"
+  ],
+  "abstract": "Therapist Self-Disclosure (TSD) within the context of psychotherapy entails the revelation of personal information by the therapist. The ongoing scholarly discourse surrounding the utility of TSD, spanning from the inception of psychotherapy to the present day, has underscored the need for greater specificity in conceptualizing TSD. This inquiry has yielded more refined classifications within the TSD domain, with a consensus emerging on the distinction between immediate and non-immediate TSD, each of which plays a distinct role in the therapeutic process. Despite this progress in the field of psychotherapy, the Natural Language Processing (NLP) domain currently lacks methodological solutions or explorations for such scenarios. This lacuna can be partly due to the difficulty of attaining publicly available clinical data. To address this gap, this paper presents an innovative NLP-based approach that formalizes TSD as an NLP task. The proposed methodology involves the creation of publicly available, expert-annotated test sets designed to simulate therapist utterances, and the employment of NLP techniques for evaluation purposes. By integrating insights from psychotherapy research with NLP methodologies, this study aims to catalyze advancements in both NLP and psychotherapy research.",
+  "title": "Therapist Self-Disclosure as a Natural Language Processing Task"
+ },
+ "https://aclanthology.org/2025.emnlp-main.649": {
+  "date": "2025-11",
+  "authors": [
+   "Jihyun Lee",
+   "Yejin Min",
+   "San Kim",
+   "Yejin Jeon",
+   "Sung Jun Yang",
+   "Hyounghun Kim",
+   "Gary Geunbae Lee"
+  ],
+  "abstract": "Panic attacks are acute episodes of fear and distress, in which timely, appropriate intervention can significantly help individuals regain stability. However, suitable datasets for training such models remain scarce due to ethical and logistical issues. To address this, we introduce Pace, which is a dataset that includes high-distress episodes constructed from first-person narratives, and structured around the principles of Psychological First Aid (PFA). Using this data, we train Pacer, a counseling model designed to provide both empathetic and directive support, which is optimized through supervised learning and simulated preference alignment. To assess its effectiveness, we propose PanicEval, a multi-dimensional framework covering general counseling quality and crisis-specific strategies. Experimental results show that Pacer outperforms strong baselines in both counselor-side metrics and client affect improvement. Human evaluations further confirm its practical value, with Pacer consistently preferred over general, CBT-based, and GPT-4-powered models in panic scenarios.",
+  "title": "PanicToCalm: A Proactive Counseling Agent for Panic Attacks"
+ }
+}
