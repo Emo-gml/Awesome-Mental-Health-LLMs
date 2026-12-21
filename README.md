@@ -2,6 +2,15 @@
 💛 Awesome-Mental-Health-LLMs 💛
 </h1>
 
+<p align="center">
+  🌐 <strong>Paper Library</strong> &nbsp;·&nbsp;
+  <a href="https://emo-gml.github.io/Awesome-Mental-Health-LLMs/?lang=en"><strong>English</strong></a>
+  &nbsp;|&nbsp;
+  <a href="https://emo-gml.github.io/Awesome-Mental-Health-LLMs/?lang=zh"><strong>中文版</strong></a>
+  <br>
+  Search papers by topic, year, or author. Updated daily.
+</p>
+
 <div align="center" style="
   background: linear-gradient(135deg, #E8F5F0 0%, #F8F3E8 100%);
   padding: 22px 18px;
