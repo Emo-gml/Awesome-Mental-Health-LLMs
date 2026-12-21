@@ -8,7 +8,8 @@ from library import ROOT, combine, key, parse_readme, read
 
 class LibraryTests(unittest.TestCase):
     def test_readme_discoveries(self):
-        from sync_readme import ROW, render
+        from library import curated_text
+        from sync_readme import render
 
         base = (
             "<details open>\n<summary><strong>🆕 Update v1.11 · 1 paper</strong> — Multi-Session Counseling</summary>\n\n"
@@ -19,6 +20,8 @@ class LibraryTests(unittest.TestCase):
             source="arXiv",
             title="Mental health & LLMs | [x] <br>",
             date="2026-12-11",
+            venue="arXiv",
+            tags=["心理咨询", "模型训练"],
             url="https://arxiv.org/abs/2612.12345",
         )
         day = date(2026, 12, 21)
@@ -27,25 +30,38 @@ class LibraryTests(unittest.TestCase):
             base,
             [
                 row,
-                dict(row, title="Lyncia-o1: Counseling"),
-                dict(row, url="https://arxiv.org/pdf/2612.27068v2"),
+                dict(
+                    row,
+                    title="Lyncia-o1: Counseling",
+                    url="https://arxiv.org/abs/2612.23456",
+                ),
+                dict(
+                    row, title="Other title", url="https://arxiv.org/pdf/2612.27068v2"
+                ),
             ],
             day,
         )
-        self.assertIn("v1.11 · 2 papers", first)
+        self.assertIn("v1.12 · 1 paper", first)
+        self.assertEqual(first.count("<details"), 2)
+        self.assertNotIn("Automatic discoveries", first)
+        self.assertIn("*arXiv 2026* · `Counseling` · `Model Training`", first)
+        self.assertEqual(first.count("[📄 Paper]("), 2)
         self.assertIn("&#124;", first)
         self.assertIn("&lt;br&gt;", first)
-        self.assertEqual(list(parse_readme(first)), list(parse_readme(base)))
+        self.assertEqual(
+            list(parse_readme(curated_text(first))), list(parse_readme(base))
+        )
         self.assertEqual(render(first, [row], date(2026, 12, 22)), first)
         new = dict(
             row,
             title="LLM evaluation",
             source="PubMed",
+            venue="JMIR",
             url="https://doi.org/10.1000/a(b)",
         )
         second = render(first, [row, new], day)
-        self.assertIn("v1.12 · 1 paper", second)
-        self.assertEqual(len(ROW.findall(second)), 2)
+        self.assertIn("v1.13 · 1 paper", second)
+        self.assertEqual(len(list(parse_readme(second))), 3)
         self.assertEqual(render(second, [row, new], day), second)
         with self.assertRaises(ValueError):
             render(base, [dict(row, url="https://example.org/")], day)

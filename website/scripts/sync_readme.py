@@ -13,7 +13,36 @@ SOURCES = {"arXiv": {"arxiv.org"}, "PubMed": {"doi.org", "pubmed.ncbi.nlm.nih.go
 VERSION = re.compile(
     r"<details(?: open)?>\n<summary><strong>(?:🆕 )?Update v(\d+)\.(\d+) · "
 )
-ROW = re.compile(r"^\| [0-9-]+ \| ([^|]+) \| \[(arXiv|PubMed)\]\(([^)]+)\) \|$", re.M)
+TOPICS = {
+    "心理咨询": "Counseling",
+    "情感支持": "Emotional Support",
+    "评测与基准": "Evaluation",
+    "抑郁与焦虑": "Depression & Anxiety",
+    "风险识别": "Risk Detection",
+    "安全与伦理": "Safety & Ethics",
+    "多模态": "Multimodal LLMs",
+    "智能体": "Agents",
+    "认知行为疗法": "CBT",
+    "患者模拟": "Patient Simulation",
+    "临床评估": "Clinical Assessment",
+    "长期交互": "Longitudinal Interaction",
+    "模型训练": "Model Training",
+    "综述": "Review",
+    "数据集": "Datasets",
+    "推理策略": "Reasoning",
+    "心理健康": "Mental Health",
+}
+
+
+def entry(p, labels):
+    venue = safe_title(p.get("venue") or p["source"])
+    tags = " · ".join(f"`{label}`" for label in labels)
+    href = quote(p["url"], safe=":/%.-_")
+    return (
+        f"- **{safe_title(p['title'])}**<br>\n"
+        f"  *{venue} {p['date'][:4]}* · {tags}<br>\n"
+        f"  [📄 Paper]({href})"
+    )
 
 
 def identifier(url):
@@ -32,12 +61,9 @@ def safe_title(title):
 
 
 def missing(text, papers):
-    manual = list(parse_readme(text))
-    titles = {key(p["title"]) for p in manual}
-    urls = {identifier(p["url"]) for p in manual}
-    for title, _, url in ROW.findall(text):
-        titles.add(key(html.unescape(title)))
-        urls.add(identifier(url))
+    listed = list(parse_readme(text))
+    titles = {key(html.unescape(p["title"])) for p in listed}
+    urls = {identifier(p["url"]) for p in listed}
     rows = []
     for p in sorted(papers, key=lambda p: p["date"], reverse=True):
         source = p["source"]
@@ -53,8 +79,7 @@ def missing(text, papers):
             or not re.fullmatch(r"\d{4}(?:-\d{2}){0,2}", p["date"])
         ):
             raise ValueError("Invalid discovery metadata")
-        href = quote(p["url"], safe=":/%.-_")
-        rows.append(f"| {p['date']} | {safe_title(p['title'])} | [{source}]({href}) |")
+        rows.append(p)
         titles.add(title)
         urls.add(url)
     return rows
@@ -69,42 +94,21 @@ def render(text, papers, today):
     first = VERSION.search(text)
     if not first:
         raise ValueError("Could not locate the latest Updates entry")
-    version = tuple(map(int, first.groups()))
-    count = len(rows)
+    major, minor = map(int, first.groups())
+    entries = []
+    subjects = []
+    for paper in rows:
+        labels = [TOPICS[t] for t in paper.get("tags", []) if t in TOPICS][:2]
+        labels = labels or ["Mental Health"]
+        subjects.extend(labels)
+        entries.append(entry(paper, labels))
+    count = len(entries)
     label = f"{count} paper" + ("s" if count != 1 else "")
-    table = "\n".join(
-        [
-            START,
-            "",
-            f"Automatically discovered on {today} · Not manually reviewed.",
-            "",
-            "| Published | Title | Link |",
-            "| --- | --- | --- |",
-            *rows,
-            "",
-            END,
-        ]
-    )
-    # Backfill v1.11 only once. Keep its hand-written entry and code link intact.
-    if version == (1, 11) and START not in text:
-        stop = text.index("</details>", first.end())
-        current = text[first.start() : stop]
-        old = "Update v1.11 · 1 paper</strong> — Multi-Session Counseling"
-        if old not in current or "Lyncia-o1:" not in current:
-            raise ValueError("Unexpected manual v1.11 entry")
-        current = current.replace(
-            old,
-            f"Update v1.11 · {count + 1} papers</strong> — Multi-Session Counseling &amp; Mental Health LLMs",
-        )
-        supplement = (
-            f"<details>\n<summary>Automatic discoveries · {label} · arXiv &amp; PubMed</summary>\n\n"
-            f"{table}\n\n</details>\n\n"
-        )
-        return text[: first.start()] + current + supplement + text[stop:]
-    major, minor = version
+    summary = ", ".join(list(dict.fromkeys(subjects))[:3])
+    content = "\n\n".join([START, *entries, END])
     block = (
         f"<details open>\n<summary><strong>🆕 Update v{major}.{minor + 1} · {label}</strong>"
-        f" — {today} · Automatic discoveries</summary>\n\n{table}\n\n</details>\n\n"
+        f" — {html.escape(summary)} · {today}</summary>\n\n{content}\n\n</details>\n\n"
     )
     previous = first[0].replace("<details open>", "<details>").replace("🆕 ", "")
     return text[: first.start()] + block + previous + text[first.end() :]
@@ -119,6 +123,6 @@ if __name__ == "__main__":
         if missing(result, papers):
             raise ValueError("Could not round-trip generated rows")
         path.write_text(result, encoding="utf8")
-        print("Added", len(ROW.findall(result)) - len(ROW.findall(text)), "papers")
+        print("Added", result.count("Paper](") - text.count("Paper]("), "papers")
     else:
         print("No new papers")

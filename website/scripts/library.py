@@ -185,6 +185,14 @@ def write(name, data):
     )
 
 
+def curated_text(text):
+    # The same papers appear in Updates and feed.json. Keep the feed's authors,
+    # dates, abstracts and source when building the searchable index.
+    return re.sub(
+        r"<!-- mindlit:papers -->.*?<!-- /mindlit:papers -->", "", text, flags=re.DOTALL
+    )
+
+
 def main(refresh):
     feed = (
         read("feed.json") if (ROOT / "feed.json").exists() else read("data/seed.json")
@@ -193,8 +201,9 @@ def main(refresh):
         update(feed, date.today())
         write("feed.json", feed)
     text = (ROOT.parent / "README.md").read_text(encoding="utf8")
-    rows = list(parse_readme(text))
-    if len(rows) != text.count("Paper](") or not rows:
+    manual = curated_text(text)
+    rows = list(parse_readme(manual))
+    if len(rows) != manual.count("Paper](") or not rows:
         raise ValueError("Check README formatting: not all Paper links parsed")
     print(f"Imported {len(rows)} README references")
     rows.extend(
