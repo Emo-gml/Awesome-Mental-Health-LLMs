@@ -53,11 +53,85 @@ We would like to acknowledge the researchers, clinicians, and practitioners devo
 ## 🔄 Updates (2026, Ongoing)
 
 <details open>
-<summary><strong>🆕 Update v1.11 · 1 paper</strong> — Multi-Session Counseling</summary>
+<summary><strong>🆕 Update v1.11 · 61 papers</strong> — Multi-Session Counseling &amp; Mental Health LLMs</summary>
 
 - **Lyncia-o1: Learning Multi-Session Counseling through Interactive Reinforcement Learning**<br>
   *arXiv 2026* · `Multi-Session Counseling` · `Interactive Reinforcement Learning`<br>
   [📄 Paper](https://arxiv.org/abs/2612.27068) · [💻 Code](https://github.com/Lingxi-mental-health/Lyncia-o1)
+
+<details>
+<summary>Automatic discoveries · 60 papers · arXiv &amp; PubMed</summary>
+
+<!-- mindlit:papers -->
+
+Automatically discovered on 2026-12-21 · Not manually reviewed.
+
+| Published | Title | Link |
+| --- | --- | --- |
+| 2026-12-17 | A Large Language Model-Powered Exposure Therapy Homework Assistant for Youth With Anxiety: Formative Evaluation Based on Clinician Feedback | [PubMed](https://doi.org/10.2196/103155) |
+| 2026-12-17 | Rethinking AI's Role in Mental Health Help-Seeking | [PubMed](https://doi.org/10.2196/109707) |
+| 2026-12-17 | Omni-PsyBench: Benchmarking Counseling Competence of Text and Speech Language Models over Multi-Session Counseling | [arXiv](https://arxiv.org/abs/2612.28948) |
+| 2026-12-16 | Electronic Health Record-Based Prediction of Suicide-Related Events Using Loneliness Indicators in Older Adults: Retrospective Cohort Study | [PubMed](https://doi.org/10.2196/103503) |
+| 2026-12-14 | Trust in Large Language Model-Based Conversational Agents for Mental Health Support: Systematic Review | [PubMed](https://doi.org/10.2196/104685) |
+| 2026-12-14 | Healthcare access and relational barriers associated with generative AI use for mental health among college students | [PubMed](https://doi.org/10.1080/07448481.2026.2773048) |
+| 2026-12-14 | The burden of autonomy: Ethical concerns among active therapeutic users of generative artificial intelligence for emotional and mental health support | [PubMed](https://doi.org/10.1037/ser0001106) |
+| 2026-12-13 | SuiChat-CN: A Chinese Dataset for Suicide Risk Assessment in Public Telegram Group Chats | [arXiv](https://arxiv.org/abs/2612.20388) |
+| 2026-12-12 | Boamente Prisma: An LLM-based digital phenotyping tool for detection and explanation of suicidal ideation in user-generated text | [PubMed](https://doi.org/10.1016/j.artmed.2026.103591) |
+| 2026-12-12 | TutorStress: Stress-Testing LLM Teachers' Instructional Competence, Emotional Support, and Professional Boundaries with Dynamic At-Risk Students | [arXiv](https://arxiv.org/abs/2612.19753) |
+| 2026-12-10 | Growing Old in Latent Space: Auditing Condition-Specific Reliance on Age in Emergency Triage with VAE-LLM Counterfactuals | [arXiv](https://arxiv.org/abs/2612.16769) |
+| 2026-12-09 | &#91;Artificial Intelligence in Psychotherapy: Challenges and Opportunities of Large Language Models (LLMs) for Psychological Practice&#93; | [PubMed](https://doi.org/10.1055/a-2970-6914) |
+| 2026-12-09 | Effectiveness comparison of generative AI and traditional group intervention in alleviating emotional distress among young adults: A randomized controlled trial | [PubMed](https://doi.org/10.1016/j.psychres.2026.117669) |
+| 2026-12-08 | Thematic Framing, Geographic Location, and Temporal Patterns in Depression-Related Discourse on a Chinese Lifestyle Platform Using Latent Dirichlet Allocation and Sentiment Analysis: Computational Content Analysis | [PubMed](https://doi.org/10.2196/94706) |
+| 2026-12-07 | Structured Intervention Modeling and Reinforcement Alignment for Cognitive Behavioral Therapy Counseling | [arXiv](https://arxiv.org/abs/2612.10964) |
+| 2026-12-07 | MemMESC: An Emotional Schema Memory Framework for Multimodal Emotional Support Conversation | [arXiv](https://arxiv.org/abs/2612.10920) |
+| 2026-12-04 | Surface Similarity Alone Is Insufficient for Simulation Fidelity: Stable Factor Alignment for Mental Health User Simulation | [arXiv](https://arxiv.org/abs/2612.07594) |
+| 2026-12-04 | Generative AI-driven uncertainty and employee AI use anxiety: a three-wave study | [PubMed](https://doi.org/10.3389/fpsyt.2026.1984684) |
+| 2026-12-03 | Exploring ChatGPT Responses to Panic Attack: Scenario-Based Experiment | [PubMed](https://doi.org/10.2196/92934) |
+| 2026-12-03 | Guided narrative reconstruction vs. empathic dialogue: personalized pathways for generative AI-delivered depression interventions | [PubMed](https://doi.org/10.3389/fpubh.2026.1962558) |
+| 2026-12-03 | PsyCogSim: Creating and Evaluating Psychiatry Interview Transcript Generation using Cognitive Model based Synthetic Patient Simulation | [arXiv](https://arxiv.org/abs/2612.04775) |
+| 2026-12-02 | Elicitation, disclosure, and scoring errors in the assessment of suicidal thoughts and behaviors: transcript analysis of undergraduate psychology students interviewing an LLM-based virtual patient | [PubMed](https://doi.org/10.3389/fpsyg.2026.1973816) |
+| 2026-12-02 | Does AI doctor consultation exacerbate health anxiety? A multiple-path analysis of health information overload, illness uncertainty, and perceived health threat | [PubMed](https://doi.org/10.3389/fpubh.2026.2001705) |
+| 2026-12-01 | Artificial Intelligence in Digital Depression Care: Current Applications, Challenges, and Future Directions | [PubMed](https://doi.org/10.1002/brb3.71965) |
+| 2026-12-01 | The Many Faces and Facets of Technology in Psychiatry | [PubMed](https://doi.org/10.1176/appi.ajp.20260947) |
+| 2026-12-01 | AI-powered insights for mental health providers: a retrospective observational mixed methods study | [PubMed](https://doi.org/10.3389/fdgth.2026.2003341) |
+| 2026-11-30 | BioLLMAgent: A Hybrid Framework with Enhanced Structural Interpretability for Simulating Human Decision-Making in Computational Psychiatry | [PubMed](https://doi.org/10.1109/jbhi.2026.3758614) |
+| 2026-11-28 | DIPSY: Evaluating Diagnostic Information Acquisition in LLM-Based Psychiatric Interviews | [arXiv](https://arxiv.org/abs/2611.38986) |
+| 2026-11-27 | Large Language Models (LLMs) in Mental Health: Scoping Review of Clinical Promise, Human Factors, and Implementation Challenges | [PubMed](https://doi.org/10.2196/101785) |
+| 2026-11-27 | 'Talking to the Moon': Adolescents' Experiences of Generative AI for Mental Health in a Non-Western Context | [PubMed](https://doi.org/10.1192/j.eurpsy.2026.12290) |
+| 2026-11-27 | Effectiveness of Generative AI-Based Interventions in Behavioral Medicine: Systematic Review and Meta-Analysis of Randomized Controlled Trials | [PubMed](https://doi.org/10.2196/108789) |
+| 2026-11-26 | Generative AI Chatbot Responses to Suicide and Self-Harm: Systematic Review | [PubMed](https://doi.org/10.2196/103517) |
+| 2026-11-26 | Generative AI Adoption Among Swedish Psychologists and Psychology Master's Students: Cross-Sectional Survey | [PubMed](https://doi.org/10.2196/107511) |
+| 2026-11-26 | SBERT-InterpEVAL: A Semantic Evaluation Framework for Large Language Models in Fine-Grained Mental Health Topic Classification | [arXiv](https://arxiv.org/abs/2611.36170) |
+| 2026-11-25 | LLMPatients: an interpretable LLM-based virtual patient platform for multi-session psychotherapy training | [PubMed](https://doi.org/10.3389/fdgth.2026.1920920) |
+| 2026-11-25 | "Please Reach Out": Evaluating LLM Referrals to Professional Support After Mental Health Disclosures | [arXiv](https://arxiv.org/abs/2611.35227) |
+| 2026-11-24 | When patients speak more to machines: Active ingredients, mechanisms, and limitations of mental health support from large language models | [PubMed](https://doi.org/10.1192/j.eurpsy.2026.12280) |
+| 2026-11-24 | Alzheimer Disease and Related Dementias Caregiver Burden on Reddit: Large Language Model-Assisted Measurement Study | [PubMed](https://doi.org/10.2196/103305) |
+| 2026-11-24 | What, Who, and When: Structured Harm Assessment for Mental Health Safety via Short Reasoning | [arXiv](https://arxiv.org/abs/2611.33263) |
+| 2026-11-23 | Generative AI Use for Mental Health Support Among Students at a UK University: Cross-Sectional Study | [PubMed](https://doi.org/10.2196/96196) |
+| 2026-11-23 | Preliminary Evaluation of an In-Person Generative AI Literacy Program in Psychiatric Services and Community Settings | [PubMed](https://doi.org/10.1093/schizbullopen/sgag045) |
+| 2026-11-23 | The Experience of an Adult With a Mental Disorder Using Artificial Intelligence to Support Mental Health Recovery: A Constructivist Qualitative Single-Case Study | [PubMed](https://doi.org/10.1111/jpm.70219) |
+| 2026-11-23 | Right Destination, Wrong Journey: Synthetic Counseling Dialogues Miss Human Interactional Dynamics | [arXiv](https://arxiv.org/abs/2611.31686) |
+| 2026-11-22 | Explainable Emotion and Mental Health Reasoning in Large Language Models Using Theories of Emotion | [arXiv](https://arxiv.org/abs/2611.29628) |
+| 2026-11-19 | Feasibility of a Chatbot-Based Intervention to Support Case Management for Patients at Risk of Suicide in the Emergency Department: A Pilot Study | [PubMed](https://doi.org/10.3390/healthcare14223981) |
+| 2026-11-18 | Deep learning for multimodal depression detection: A review | [PubMed](https://doi.org/10.1016/j.neunet.2026.109934) |
+| 2026-11-12 | Large language models for mental health | [PubMed](https://doi.org/10.3389/fdgth.2026.1901454) |
+| 2026-11-12 | Resource Loss, Loneliness, and Depressive Symptoms Among Middle-Aged and Older Adults During COVID-19: A Moderated Mediation Analysis and LLM-Based Computational Replication | [PubMed](https://doi.org/10.3390/bs16112146) |
+| 2026-11-09 | The Use of Large Language Models in Literature Reviews of Biological Psychiatry Research: Promises and Pitfalls | [PubMed](https://doi.org/10.1016/j.biopsych.2026.11.002) |
+| 2026-11-09 | AI and mixed reality in child and adolescent psychiatry: where we were, where we are, and where we are headed | [PubMed](https://doi.org/10.3389/frcha.2026.1960707) |
+| 2026-11-08 | Comparative Assessment of AI Chatbot Responses to Parental Questions on Pediatric Dental Anxiety and Behavior Guidance: Accuracy, Reliability, Readability, and Day-to-Day Consistency | [PubMed](https://doi.org/10.3390/children13111544) |
+| 2026-11-02 | Generative AI Chatbot Use for Mental Health Support, Symptoms, and Help-Seeking in Young Adults | [PubMed](https://doi.org/10.1001/jamanetworkopen.2026.47599) |
+| 2026-11-02 | Cognitive Regulation in Generative AI Use: A Network Study of Anxiety and Dependence Among Foreign Language Majors | [PubMed](https://doi.org/10.3390/jintelligence14110280) |
+| 2026-11-01 | Automated Assessment of Interventions in Personalized Cognitive Behavioural Therapy Using Large Language Models: Development and Validation of the LLM-ITIS | [PubMed](https://doi.org/10.1002/cpp.70375) |
+| 2026-10-13 | Large Language Models in Multi-Turn Mental Health Dialogues: Simulation-Based Boundary Safety Evaluation Study | [PubMed](https://doi.org/10.2196/96433) |
+| 2026-10-11 | AI chatbot-associated psychiatric symptoms: a narrative review of publicly available reports and media accounts | [PubMed](https://doi.org/10.1007/s44192-026-00619-w) |
+| 2026-10-01 | INTEGRATION OF ARTIFICIAL INTELLIGENCE IN THE PROFESSIONAL ACTIVITY OF MENTAL HEALTH SPECIALISTS | [PubMed](https://pubmed.ncbi.nlm.nih.gov/43148524) |
+| 2026-09-23 | Interpretable speech biomarkers of psychological resilience in major depressive disorder via expert-guided large language models | [PubMed](https://doi.org/10.1186/s12888-026-08584-y) |
+| 2026-08-20 | Emotion-informed associative learning in large language models for mental health detection from speech | [PubMed](https://doi.org/10.1038/s44184-026-00236-z) |
+| 2026-01-01 | Usability and acceptability of an LLM-Enabled collaborative care app for home-based depression support: A multi-stakeholder mixed-methods study | [PubMed](https://doi.org/10.1177/20552076261495459) |
+
+<!-- /mindlit:papers -->
+
+</details>
 
 </details>
 
