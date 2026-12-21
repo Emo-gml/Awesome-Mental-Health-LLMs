@@ -1250,6 +1250,36 @@
     "Grigori Sidorov",
     "Seid Muhie Yimam"
    ]
+  },
+  "https://doi.org/10.3389/fpsyt.2026.1984684": {
+   "title": "Generative AI-driven uncertainty and employee AI use anxiety: a three-wave study",
+   "date": "2026-12-04",
+   "authors": [
+    "Li X",
+    "Gu Y",
+    "Wei J"
+   ],
+   "venue": "Front Psychiatry",
+   "abstract": "Background Workplace adoption of generative artificial intelligence (GenAI) can create uncertainty about tasks, skill requirements, and job continuity. AI use anxiety refers here to technology-specific apprehension about using AI at work; its clinical significance was not assessed. Drawing on transactional stress theory, this study examines whether generative AI-driven uncertainty is associated with subsequent AI use anxiety through technology complexity and technology insecurity and whether self-assessed AI knowledge conditions these associations. Methods We tested the proposed model using a three-wave, time-lagged survey of 765 employees in China, with 15-day intervals between waves. Prior work-related GenAI use was an eligibility criterion, and eligibility relied on unverified self-selection. Results Generative AI-driven uncertainty was positively associated with both technology complexity and technology insecurity, which were subsequently positively associated with AI use anxiety. The uncertainty-technology complexity association and the corresponding conditional indirect association with AI use anxiety were stronger at higher levels of self-assessed AI knowledge. Moderation of the technology insecurity pathway was not statistically significant. Conclusion Generative AI-driven uncertainty showed positive indirect associations with later AI use anxiety through technology complexity and technology insecurity. The uncertainty-technology complexity association was stronger at higher levels of self-assessed AI knowledge. These findings concern technology-specific apprehension in this sample and should not be interpreted as responses to a documented organizational implementation.",
+   "url": "https://doi.org/10.3389/fpsyt.2026.1984684",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.1177/20552076261495459": {
+   "title": "Usability and acceptability of an LLM-Enabled collaborative care app for home-based depression support: A multi-stakeholder mixed-methods study",
+   "date": "2026-01-01",
+   "authors": [
+    "Chen Y",
+    "Li Y",
+    "Xiong Y",
+    "Ji S",
+    "Ding X",
+    "Deng Y",
+    "Yang F"
+   ],
+   "venue": "Digit Health",
+   "abstract": "Objective Large language model (LLM)-enabled applications may support emotional expression and care coordination in home-based depression care, but their usability and acceptability across different stakeholders remain insufficiently understood. This study aimed to evaluate the usability and acceptability of CloudEcho from the perspectives of patients, family caregivers, and clinical experts in collaborative home-based depression care, with particular attention to system use, information sharing, role boundaries, and care coordination. Methods A mixed-methods study was conducted with 30 participants in China, comprising 10 patients, 10 family caregivers, and 10 clinical experts. Participants completed the System Usability Scale (SUS) and participated in semi-structured interviews. Quantitative data were analysed descriptively, and interview data were examined using framework-guided thematic analysis. The study focused on stakeholder perceptions of CloudEcho rather than on observed communication or coordination outcomes within matched patient-caregiver dyads. Results CloudEcho achieved an overall mean SUS score of 77.50, with mean scores of 83.25 among patients, 79.25 among family caregivers, and 70.00 among clinical experts. Qualitative findings highlighted the importance of maintaining a bounded chatbot role, preserving selective control over information visibility, and establishing clear safety and responsibility boundaries. Stakeholder priorities differed by role: patients emphasized low-burden expression and emotional comfort, family caregivers focused on care awareness and everyday coordination, and clinical experts placed greater emphasis on privacy, crisis-related safeguards, information reliability, and professional responsibility. Conclusions CloudEcho was generally perceived as usable across the three stakeholder groups, although evaluations reflected distinct care roles and responsibilities. The findings suggest that LLM-enabled tools may be most appropriately positioned as bounded intermediaries that support emotional expression and care coordination rather than as autonomous therapeutic or clinical agents. Clear controls over information visibility, safety boundaries, and human responsibility are therefore important considerations for the design of LLM-enabled support in home-based depression care.",
+   "url": "https://doi.org/10.1177/20552076261495459",
+   "source": "PubMed"
   }
  }
 }
