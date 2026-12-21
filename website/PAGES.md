@@ -16,7 +16,7 @@
 
 提交标题统一使用简短英文。网站用 `Update website`，论文清单用 `Update papers`，说明文档用 `Update README`。
 
-- 根目录 README 中的更新区、论文列表和数据集表格会在每次构建时重新解析。编辑 README 并推送 main 后会重新部署。工作流不会自动改写 README。
+- 根目录 README 中的更新区、论文列表和数据集表格会在每次构建时重新解析。编辑 README 并推送 main 后会重新部署。在 main 分支定时或手动执行工作流时，脚本将网站已收录、README 尚未列出的论文按日期写入 Updates。v1.11 首次补录后，有新论文才新增版本并提交 `Update papers`。自动发现的条目与人工条目分开，按规范化标题、DOI 和链接去重。可在 website 中运行 `npm run build` 后执行 `python3 scripts/sync_readme.py` 预览变更。
 - 每天北京时间及新加坡时间 07:17 计划执行增量检索。GitHub 可能延迟任务，长期无活动的公开仓库可能需要在 Actions 中重新启用计划。手动执行同一工作流也能补抓。
 - 使用 [Europe PMC](https://europepmc.org/RestfulWebService) 检索 PubMed 记录，同时使用 [arXiv API](https://info.arxiv.org/help/api/index.html)。首次快照覆盖近 30 天候选。之后从各源上次同步日期往前多查 7 天，按链接保存结果，按规范化标题合并同名记录。基于关键词筛选，可能有遗漏或误收。数据源及纳入规则在 scripts/feeds.py 中，主题规则在 scripts/library.py 中。
 - data/seed.json 保存首批候选，data/arxiv.json 和 data/aclanthology.json 是从原始论文页面提取的仓库文献元数据快照。仅有年份或年月时按已有精度显示。若标题和原链接疑似不符，页面使用“查找原文”按标题检索。摘要及论文权利归原作者或出版方。

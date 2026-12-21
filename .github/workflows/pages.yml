@@ -66,6 +66,16 @@ jobs:
             git commit -m "Update website"
             git -C "$GITHUB_WORKSPACE" push origin "$(git rev-parse HEAD):refs/heads/gh-pages"
           fi
+      - name: Sync new discoveries to README
+        if: github.ref == 'refs/heads/main' && github.event_name != 'push'
+        working-directory: .
+        run: |
+          python3 website/scripts/sync_readme.py
+          if ! git diff --quiet -- README.md; then
+            git add README.md
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Update papers" -- README.md
+            git push origin HEAD:refs/heads/main
+          fi
       - uses: actions/upload-pages-artifact@v5
         with:
           path: website/dist

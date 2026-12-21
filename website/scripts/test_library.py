@@ -7,6 +7,49 @@ from library import ROOT, combine, key, parse_readme, read
 
 
 class LibraryTests(unittest.TestCase):
+    def test_readme_discoveries(self):
+        from sync_readme import ROW, render
+
+        base = (
+            "<details open>\n<summary><strong>🆕 Update v1.11 · 1 paper</strong> — Multi-Session Counseling</summary>\n\n"
+            "- **Lyncia-o1: Counseling**\n  *arXiv 2026*\n"
+            "  [📄 Paper](https://arxiv.org/abs/2612.27068)\n\n</details>\n"
+        )
+        row = dict(
+            source="arXiv",
+            title="Mental health & LLMs | [x] <br>",
+            date="2026-12-11",
+            url="https://arxiv.org/abs/2612.12345",
+        )
+        day = date(2026, 12, 21)
+        self.assertEqual(render(base, [], day), base)
+        first = render(
+            base,
+            [
+                row,
+                dict(row, title="Lyncia-o1: Counseling"),
+                dict(row, url="https://arxiv.org/pdf/2612.27068v2"),
+            ],
+            day,
+        )
+        self.assertIn("v1.11 · 2 papers", first)
+        self.assertIn("&#124;", first)
+        self.assertIn("&lt;br&gt;", first)
+        self.assertEqual(list(parse_readme(first)), list(parse_readme(base)))
+        self.assertEqual(render(first, [row], date(2026, 12, 22)), first)
+        new = dict(
+            row,
+            title="LLM evaluation",
+            source="PubMed",
+            url="https://doi.org/10.1000/a(b)",
+        )
+        second = render(first, [row, new], day)
+        self.assertIn("v1.12 · 1 paper", second)
+        self.assertEqual(len(ROW.findall(second)), 2)
+        self.assertEqual(render(second, [row, new], day), second)
+        with self.assertRaises(ValueError):
+            render(base, [dict(row, url="https://example.org/")], day)
+
     def test_snapshot(self):
         readme = (ROOT.parent / "README.md").read_text()
         refs = list(parse_readme(readme))
