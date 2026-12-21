@@ -26,6 +26,7 @@ import {
 } from 'lucide-vue-next'
 import { messages, topics } from './i18n.js'
 import Garden from './Garden.vue'
+import Citations from './Citations.vue'
 import { searchText, queryPapers } from './search.js'
 import { papers, sync } from './library.json'
 const repo = 'https://github.com/Emo-gml/Awesome-Mental-Health-LLMs'
@@ -181,6 +182,7 @@ function go(n = 1) {
   nextTick(() => listTop.value.scrollIntoView({ behavior: 'smooth', block: 'start' }))
 }
 function keys(e) {
+  if (document.querySelector('dialog[open]')) return
   if (e.key === 'Escape') {
     mobile.value = false
     open.value = ''
@@ -252,6 +254,7 @@ onUnmounted(() => Object.entries(listeners).forEach(([e, fn]) => window.removeEv
         <a class="survey" href="https://arxiv.org/abs/2609.25186" target="_blank" rel="noopener"
           >{{ ui.survey }} <ArrowUpRight
         /></a>
+        <Citations :language="language" />
         <a class="git" :href="repo" target="_blank" rel="noopener" :aria-label="ui.github">
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
             <path
@@ -267,7 +270,7 @@ onUnmounted(() => Object.entries(listeners).forEach(([e, fn]) => window.removeEv
       <Garden />
       <div class="intro">
         <div class="kicker">
-          <i /> {{ language === 'zh' ? 'AWESOME MENTAL HEALTH LLMS' : 'RESEARCH COLLECTION' }}
+          <i /> AWESOME MENTAL HEALTH LLMS
         </div>
         <h1>
           {{ ui.heading }}<span>{{ ui.suffix }}</span>

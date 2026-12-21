@@ -53,7 +53,16 @@ We would like to acknowledge the researchers, clinicians, and practitioners devo
 ## 🔄 Updates (2026, Ongoing)
 
 <details open>
-<summary><strong>🆕 Update v1.10 · 4 papers</strong> — Therapy Strategies, Psychiatric Evaluation & Client Simulation</summary>
+<summary><strong>🆕 Update v1.11 · 1 paper</strong> — Multi-Session Counseling</summary>
+
+- **Lyncia-o1: Learning Multi-Session Counseling through Interactive Reinforcement Learning**<br>
+  *arXiv 2026* · `Multi-Session Counseling` · `Interactive Reinforcement Learning`<br>
+  [📄 Paper](https://arxiv.org/abs/2612.27068) · [💻 Code](https://github.com/Lingxi-mental-health/Lyncia-o1)
+
+</details>
+
+<details>
+<summary><strong>Update v1.10 · 4 papers</strong> — Therapy Strategies, Psychiatric Evaluation & Client Simulation</summary>
 
 - **Move by Move: Measuring and Steering How LLMs Conduct Psychotherapy**  
   *arXiv 2026* · `Therapy Strategies`  

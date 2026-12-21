@@ -8,7 +8,7 @@ from library import ROOT, combine, key, parse_readme, read
 
 class LibraryTests(unittest.TestCase):
     def test_snapshot(self):
-        readme = (ROOT / "README.md").read_text()
+        readme = (ROOT.parent / "README.md").read_text()
         refs = list(parse_readme(readme))
         self.assertEqual(len(refs), readme.count("Paper]("))
         self.assertGreaterEqual(len(refs), 230)
@@ -23,6 +23,17 @@ class LibraryTests(unittest.TestCase):
         self.assertTrue(psy["resources"] and psy["links"])
         mental = next(p for p in papers if p["title"].startswith("Mental-LLM:"))
         self.assertIn("2307.14385", mental["url"])
+
+    def test_multisession_paper(self):
+        text = (ROOT.parent / "README.md").read_text()
+        papers = combine(list(parse_readme(text)), read("data/arxiv.json"))
+        matches = [p for p in papers if p["title"].startswith("Lyncia-o1:")]
+        self.assertEqual(len(matches), 1)
+        paper = matches[0]
+        self.assertEqual(paper["date"], "2026-12-16")
+        self.assertEqual(paper["url"], "https://arxiv.org/abs/2612.27068")
+        self.assertTrue({"心理咨询", "长期交互", "模型训练"} <= set(paper["tags"]))
+        self.assertTrue(paper["authors"] and paper["abstract"] and paper["links"])
 
     def test_multiline_entry(self):
         rows = list(

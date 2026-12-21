@@ -25,6 +25,7 @@ TOPICS = {
     "认知行为疗法": r"\bcbt\b|cognitive.beha|cognitive distort",
     "患者模拟": r"(?:client|patient|seeker|user) simulat|simulat\w* (?:client|patient|seeker)|role.play",
     "临床评估": r"psychiatr|diagnos|clinical reasoning|mental (?:illness|disorder)|screening|schizophren|PTSD",
+    "长期交互": r"multi.session counsel|longitudinal counsel",
     "模型训练": r"fine.tun|adaptation|reinforcement|instruction.tun|alignment|distillat|training|tuning",
     "综述": r"survey|systematic review|scoping review|meta.analysis|literature review",
     "数据集": r"dataset|corpus|corpora",
@@ -191,7 +192,7 @@ def main(refresh):
     if refresh:
         update(feed, date.today())
         write("feed.json", feed)
-    text = (ROOT / "README.md").read_text(encoding="utf8")
+    text = (ROOT.parent / "README.md").read_text(encoding="utf8")
     rows = list(parse_readme(text))
     if len(rows) != text.count("Paper](") or not rows:
         raise ValueError("Check README formatting: not all Paper links parsed")
@@ -205,7 +206,13 @@ def main(refresh):
         rows, {**read("data/arxiv.json"), **read("data/aclanthology.json")}
     )
     print(len(papers), "unique papers", Counter(p["source"] for p in papers))
-    write("src/library.json", dict(papers=papers, sync=feed["sync"]))
+    survey = re.search(r"@article\{hu2026pattern,.*?\n\}", text, re.DOTALL)
+    if not survey:
+        raise ValueError("Missing survey BibTeX entry in the root README")
+    write(
+        "src/library.json",
+        dict(papers=papers, sync=feed["sync"], surveyBib=survey[0]),
+    )
 
 
 if __name__ == "__main__":
