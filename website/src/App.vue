@@ -1,7 +1,11 @@
 <script setup>
 import { computed, ref, reactive, watch, onMounted, onUnmounted, nextTick } from 'vue'
 import {
-  Library,
+  LayoutList,
+  Rows3,
+  BookOpenText,
+  FolderOpen,
+  CalendarRange,
   Bookmark,
   ArrowUpRight,
   Search,
@@ -14,7 +18,6 @@ import {
   CodeXml,
   RotateCcw,
   CalendarDays,
-  FileText,
   ListFilter,
   ArrowDownUp,
   Check,
@@ -25,7 +28,7 @@ import {
   ArrowUp,
 } from 'lucide-vue-next'
 import { messages, topics } from './i18n.js'
-import Garden from './Garden.vue'
+import artwork from './cover.svg'
 import Citations from './Citations.vue'
 import { searchText, queryPapers } from './search.js'
 import { papers, sync } from './library.json'
@@ -72,7 +75,38 @@ watch(
 const counts = {}
 papers.forEach((p) => p.tags.forEach((t) => (counts[t] = (counts[t] || 0) + 1)))
 const tags = Object.keys(counts).sort((a, b) => counts[b] - counts[a])
-const colors = ['jade', 'lilac', 'amber', 'blue', 'rose']
+const colors = ['blue', 'lilac', 'jade', 'amber', 'rose']
+const dense = ref(false)
+try {
+  dense.value = localStorage.getItem('mindlit-density') === 'dense'
+} catch {}
+function setDense(value) {
+  dense.value = value
+  try {
+    localStorage.setItem('mindlit-density', value ? 'dense' : 'standard')
+  } catch {}
+}
+const topicOrder = [
+  '心理咨询',
+  '情感支持',
+  '评测与基准',
+  '智能体',
+  '临床评估',
+  '安全与伦理',
+  '多模态',
+  '数据集',
+]
+const ordered = [
+  ...topicOrder.filter((t) => tags.includes(t)),
+  ...tags.filter((t) => !topicOrder.includes(t)),
+]
+const isZh = computed(() => language.value === 'zh')
+const displayAuthors = (p) => p.authors.slice(0, 5).join(', ') + (p.authors.length > 5 ? ', et al.' : '')
+const sourcesCount = Object.fromEntries(
+  ['README', 'arXiv', 'PubMed'].map((s) => [s, papers.filter((p) => p.source === s).length]),
+)
+const activeYear = years.slice(0, 3)
+
 const tagColor = (t) => colors[tags.indexOf(t) % colors.length]
 const date = Object.values(sync).sort().at(-1)
 const defaults = { q: '', year: '', code: false, source: '', order: 'new' }
@@ -183,6 +217,18 @@ function go(n = 1) {
 }
 function keys(e) {
   if (document.querySelector('dialog[open]')) return
+  if (mobile.value && e.key === 'Tab') {
+    const controls = document.querySelectorAll('aside button:not([disabled]),aside select,aside input')
+    const first = controls[0],
+      last = controls[controls.length - 1]
+    if (e.shiftKey && document.activeElement === first) {
+      e.preventDefault()
+      last.focus()
+    } else if (!e.shiftKey && document.activeElement === last) {
+      e.preventDefault()
+      first.focus()
+    }
+  }
   if (e.key === 'Escape') {
     mobile.value = false
     open.value = ''
@@ -210,10 +256,11 @@ function switchScroll() {
 function scroll() {
   showTop.value = window.scrollY > 670
 }
-const compact = ref(innerWidth < 480)
+const useShortLabel = () => innerWidth < 480 || (innerWidth > 660 && innerWidth < 1080)
+const compact = ref(useShortLabel())
 function resized() {
-  compact.value = innerWidth < 480
-  if (innerWidth > 800) mobile.value = false
+  compact.value = useShortLabel()
+  if (innerWidth > 860) mobile.value = false
 }
 const listeners = { keydown: keys, scroll, resize: resized, hashchange: readState }
 onMounted(() => Object.entries(listeners).forEach(([e, fn]) => window.addEventListener(e, fn)))
@@ -224,22 +271,31 @@ onUnmounted(() => Object.entries(listeners).forEach(([e, fn]) => window.removeEv
   <header :inert="mobile">
     <nav class="wrap">
       <button class="logo" :aria-label="ui.home" @click="switchTab(false)">
-        <svg width="38" height="36" viewBox="0 0 40 37" aria-hidden="true">
-          <path d="M20 34C8 34 1 27 1 12Q18 14 20 34" fill="#337e70" />
-          <path d="M21 34Q21 16 39 12Q39 34 21 34" fill="#176057" />
-          <path d="M20 24Q9 12 20 1Q31 12 20 24" fill="#72b097" />
-          <path d="M3 4Q11 4 12 12Q4 12 3 4" fill="#eda86b" /></svg
-        >MindLit
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="256" height="256" aria-hidden="true">
+ <defs>
+  <linearGradient id="ba" x1="0" y1=".2" x2=".8" y2="1"><stop stop-color="#46caae"/><stop offset=".65" stop-color="#159e9c"/><stop offset="1" stop-color="#137b8b"/></linearGradient>
+  <linearGradient id="bb" x1=".74" y1="0" x2=".2" y2="1"><stop stop-color="#367cba"/><stop offset="1" stop-color="#0a495f"/></linearGradient>
+ </defs>
+ <path d="M26 4C12.3 4 2 13.6 2 26.1C2 32.5 4.7 37.5 10.2 42.1L7.2 52.4Q6.7 54.5 9.2 53.4L21 47.6C22.5 47.9 24.4 48 26 48C40 48 49.8 38.3 49.8 26.1C49.8 13.6 39.2 4 26 4Z" fill="url(#ba)"/>
+ <path fill="url(#bb)" d="M52.4 19.4C65.8 28 64.6 43.3 54.8 51L56.7 58.6Q57.2 60.8 54.9 59.7L44.7 55.1C37.9 56.5 31.6 55.3 26.4 51.6C45 51 56 36.6 52.4 19.4Z"/>
+ <g stroke="#fff" stroke-width="4.2" stroke-linecap="round"><path d="M13.6 25v4M21.4 17.3v18.3M29.2 22.3v9.6M37 24.6v3.9"/></g>
+ <circle cx="37" cy="16.7" r="3.4" fill="#ffda8d"/>
+</svg><span>Mind<span class="lit">Lit</span></span>
       </button>
       <div class="tabs">
         <button :class="{ sel: !f.bookmarks }" @click="switchTab(false)">
-          <Library />{{ ui.library }}
+          <BookOpenText />{{ ui.library }}
         </button>
         <button :class="{ sel: f.bookmarks }" @click="switchTab(true)">
           <Bookmark />{{ ui.saved }} <small v-if="saved.length">{{ saved.length }}</small>
         </button>
       </div>
       <div class="out">
+        <a class="survey" href="https://arxiv.org/abs/2609.25186" target="_blank" rel="noopener">
+          {{ ui.survey }} <ArrowUpRight />
+        </a>
+        <Citations :language="language" />
+        <i class="navRule"></i>
         <div class="language" role="group" aria-label="语言 / Language">
           <button lang="zh-CN" :aria-pressed="language === 'zh'" @click="setLanguage('zh')">中文</button>
           <button
@@ -251,10 +307,6 @@ onUnmounted(() => Object.entries(listeners).forEach(([e, fn]) => window.removeEv
             EN
           </button>
         </div>
-        <a class="survey" href="https://arxiv.org/abs/2609.25186" target="_blank" rel="noopener"
-          >{{ ui.survey }} <ArrowUpRight
-        /></a>
-        <Citations :language="language" />
         <a class="git" :href="repo" target="_blank" rel="noopener" :aria-label="ui.github">
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
             <path
@@ -267,17 +319,18 @@ onUnmounted(() => Object.entries(listeners).forEach(([e, fn]) => window.removeEv
   </header>
   <main class="wrap">
     <section class="hero" :inert="mobile">
-      <Garden />
+      <img class="coverArt" :src="artwork" alt="" aria-hidden="true"/>
       <div class="intro">
-        <div class="kicker">
-          <i /> AWESOME MENTAL HEALTH LLMS
-        </div>
+        <div class="kicker"><i /> AWESOME MENTAL HEALTH LLMS</div>
         <h1>
           {{ ui.heading }}<span>{{ ui.suffix }}</span>
         </h1>
         <div class="stats">
-          <span><BookOpen />{{ papers.length }} {{ ui.papers }}</span
-          ><i /> <span><Layers />{{ tags.length }} {{ ui.topics }}</span
+          <span
+            ><BookOpen /> <strong>{{ papers.length }}</strong> {{ ui.papers }}</span
+          ><i />
+          <span
+            ><Layers /> <strong>{{ tags.length }}</strong> {{ ui.topics }}</span
           ><i />
           <span
             :title="
@@ -312,7 +365,12 @@ onUnmounted(() => Object.entries(listeners).forEach(([e, fn]) => window.removeEv
     </section>
     <div class="columns" ref="listTop">
       <div class="cover" v-if="mobile" @click="mobile = false" />
-      <aside :class="{ drawer: mobile }" :aria-label="ui.filter">
+      <aside
+        :role="mobile ? 'dialog' : undefined"
+        :aria-modal="mobile || undefined"
+        :class="{ drawer: mobile }"
+        :aria-label="ui.filter"
+      >
         <div class="railHead">
           <SlidersHorizontal />{{ ui.filters }}
           <button @click="reset"><RotateCcw />{{ ui.reset }}</button>
@@ -320,12 +378,32 @@ onUnmounted(() => Object.entries(listeners).forEach(([e, fn]) => window.removeEv
             <X />
           </button>
         </div>
-        <section>
+        <section class="dates">
+          <h3><CalendarRange />{{ ui.year }}</h3>
+          <div class="yearLine">
+            <button
+              v-for="y in activeYear"
+              :key="y"
+              @click="f.year = f.year === y ? '' : y"
+              :aria-pressed="f.year === y"
+            >
+              {{ y }}
+            </button>
+            <div class="select yearPicker" :class="{ chosen: f.year && !activeYear.includes(f.year) }">
+              <span>{{ f.year && !activeYear.includes(f.year) ? f.year : isZh ? '更多' : 'More' }}</span>
+              <select v-model="f.year" :aria-label="ui.year">
+                <option value="">{{ ui.years }}</option>
+                <option v-for="y in years" :key="y">{{ y }}</option></select
+              ><ChevronDown />
+            </div>
+          </div>
+        </section>
+        <section class="subjects">
           <h3>
-            {{ ui.research }} <small>{{ ui.multiple }}</small>
+            <Layers />{{ ui.research }} <small>{{ ui.multiple }}</small>
           </h3>
           <label
-            v-for="t in tags.slice(0, allTags ? tags.length : 8)"
+            v-for="t in ordered.slice(0, allTags ? tags.length : 8)"
             :key="t"
             :class="{ chosen: f.tags.includes(t) }"
           >
@@ -339,29 +417,25 @@ onUnmounted(() => Object.entries(listeners).forEach(([e, fn]) => window.removeEv
           </button>
         </section>
         <section class="options">
-          <h3>{{ ui.year }}</h3>
-          <div class="select">
-            <select v-model="f.year" :aria-label="ui.year">
-              <option value="">{{ ui.years }}</option>
-              <option v-for="y in years" :key="y">{{ y }}</option></select
-            ><ChevronDown />
-          </div>
-          <h3>{{ ui.source }}</h3>
+          <h3><FolderOpen />{{ ui.source }}</h3>
           <div class="select">
             <select v-model="f.source" :aria-label="ui.source">
               <option value="">{{ ui.allSources }}</option>
-              <option v-for="(v, k) in sources" :key="k" :value="k">{{ v }}</option></select
+              <option v-for="(v, k) in sources" :key="k" :value="k">
+                {{ v }} ({{ sourcesCount[k] }})
+              </option></select
             ><ChevronDown />
           </div>
           <label><input type="checkbox" v-model="f.code" />{{ ui.codeOnly }}</label>
         </section>
         <div class="apply">
           <button class="primary" @click="applyFilters">
-            {{ ui.show }} {{ results.length }} {{ results.length === 1 && language === 'en' ? 'paper' : ui.papers }}
+            {{ ui.show }} {{ results.length }}
+            {{ results.length === 1 && language === 'en' ? 'paper' : ui.papers }}
           </button>
         </div>
       </aside>
-      <section class="results" :inert="mobile">
+      <section class="results" :class="{ dense }" :inert="mobile">
         <div class="bar">
           <h2>
             {{ f.bookmarks ? ui.saved : f.q || active.length ? ui.results : ui.all
@@ -377,68 +451,110 @@ onUnmounted(() => Object.entries(listeners).forEach(([e, fn]) => window.removeEv
               <option value="title">{{ ui.title }}</option></select
             ><ChevronDown />
           </div>
+          <div class="density" role="group" :aria-label="isZh ? '列表视图' : 'List view'">
+            <button
+              :aria-label="isZh ? '标准视图' : 'Standard view'"
+              :title="isZh ? '标准视图' : 'Standard view'"
+              :aria-pressed="!dense"
+              @click="setDense(false)"
+            >
+              <LayoutList />
+            </button>
+            <button
+              :aria-label="isZh ? '紧凑视图' : 'Compact view'"
+              :title="isZh ? '紧凑视图' : 'Compact view'"
+              :aria-pressed="dense"
+              @click="setDense(true)"
+            >
+              <Rows3 />
+            </button>
+          </div>
         </div>
         <div class="chips" v-if="active.length">
           <button v-for="t in active" :key="t" @click="clear(t)">{{ tagName(t) }}<X /></button>
           <button @click="reset">{{ ui.clear }}</button>
         </div>
-        <article v-for="p in visible" :key="p.title">
-          <div class="meta">
-            <span class="venue" :title="p.venue">{{ p.venue }}</span>
-            <span><CalendarDays />{{ p.date || ui.unknown }}</span>
-            <span class="origin">{{
-              p.source === 'README' ? ui.curated : ui.auto + ' · ' + p.source
-            }}</span>
-            <button
-              class="save"
-              :aria-label="saved.includes(p.title) ? ui.unsave : ui.save"
-              :aria-pressed="saved.includes(p.title)"
-              @click="save(p.title)"
-            >
-              <Bookmark />
-            </button>
-          </div>
-          <h3 lang="en">
-            <a :href="p.url" target="_blank" rel="noopener">{{ p.title }}</a>
-          </h3>
-          <p class="authors" v-if="p.authors.length" :title="p.authors.join(', ')">
-            {{ p.authors.slice(0, 6).join(', ') }}{{ p.authors.length > 6 ? ' et al.' : '' }}
-          </p>
-          <div class="links">
-            <div class="badges">
-              <button v-for="t in p.tags" :key="t" :class="tagColor(t)" @click="filterByTag(t)">
-                {{ tagName(t) }}
-              </button>
-            </div>
-            <div class="actions">
-              <button @click="open = open === p.title ? '' : p.title" :aria-expanded="open === p.title">
-                {{ p.abstract ? ui.abstract : ui.details
-                }}<ChevronDown :class="{ up: open === p.title }" />
-              </button>
-              <a v-for="l in p.links" :key="l.url" :href="l.url" target="_blank" rel="noopener">
-                <CodeXml v-if="l.name.includes('Code')" /><Link2 v-else />{{ ui[l.name] || l.name }}</a
+        <div v-if="visible.length" class="paperList">
+          <article v-for="p in visible" :key="p.title" :class="{ expanded: open === p.title }">
+            <div class="meta">
+              <span
+                class="venue"
+                :class="p.venue.toLowerCase() === 'arxiv' ? 'arxiv' : p.source.toLowerCase()"
+                :title="p.venue"
+                >{{ p.venue }}</span
               >
-              <a class="paper" :href="p.url" target="_blank" rel="noopener"
-                ><FileText />{{ p.review ? ui.lookup : ui.original }}<ArrowUpRight
-              /></a>
+              <span><CalendarDays />{{ p.date || ui.unknown }}</span>
+              <span class="origin"
+                ><i /><span class="longSource">{{
+                  p.source === 'README' ? ui.curated : ui.auto + ' · ' + p.source
+                }}</span
+                ><span class="shortSource">{{
+                  p.source === 'README' ? ui.curated : p.source === p.venue ? ui.auto : p.source
+                }}</span></span
+              >
+              <button
+                class="save"
+                :aria-label="saved.includes(p.title) ? ui.unsave : ui.save"
+                :aria-pressed="saved.includes(p.title)"
+                @click="save(p.title)"
+              >
+                <Bookmark />
+              </button>
             </div>
-          </div>
-          <section class="abstract" v-if="open === p.title">
-            <p v-if="p.review">{{ ui.review }}</p>
-            <p v-if="p.abstract" lang="en">{{ p.abstract }}</p>
-            <p v-if="p.authors.length > 6">{{ p.authors.join(', ') }}</p>
-            <p v-for="r in p.resources" :key="r.name">
-              <b>{{ r.name }}</b> · {{ r.desc }}
+            <h3 lang="en">
+              <a :href="p.url" target="_blank" rel="noopener">{{ p.title }}</a>
+            </h3>
+            <p class="authors" v-if="p.authors.length" :title="p.authors.join(', ')">
+              {{ displayAuthors(p) }}
             </p>
-            <p v-if="p.hints.length">{{ p.hints.join(' · ') }}</p>
-            <a v-if="p.source === 'README'" :href="repo + '#readme'" target="_blank" rel="noopener"
-              >{{ ui.info }} <ExternalLink
-            /></a>
-            <a v-else :href="p.url" target="_blank" rel="noopener"
-              >{{ p.source }} {{ ui.auto }} · {{ ui.viewSource }} <ExternalLink
-            /></a>
-          </section>
-        </article>
+            <div class="links">
+              <div class="badges">
+                <button
+                  v-for="t in p.tags"
+                  :key="t"
+                  :class="tagColor(t)"
+                  :aria-pressed="f.tags.includes(t)"
+                  @click="filterByTag(t)"
+                >
+                  {{ tagName(t) }}
+                </button>
+              </div>
+              <div class="actions">
+                <button
+                  @click="open = open === p.title ? '' : p.title"
+                  :aria-expanded="open === p.title"
+                >
+                  {{ p.abstract ? ui.abstract : ui.details
+                  }}<ChevronDown :class="{ up: open === p.title }" />
+                </button>
+                <a v-for="l in p.links" :key="l.url" :href="l.url" target="_blank" rel="noopener">
+                  <CodeXml v-if="l.name.includes('Code')" /><Link2 v-else />{{ ui[l.name] || l.name }}</a
+                >
+                <a class="paper" :href="p.url" target="_blank" rel="noopener"
+                  >{{ p.review ? ui.lookup : ui.original }}<ArrowUpRight
+                /></a>
+              </div>
+            </div>
+            <section class="abstract" v-if="open === p.title">
+              <p v-if="p.review">{{ ui.review }}</p>
+              <h4 v-if="p.abstract">{{ ui.abstract }}</h4>
+              <p v-if="p.abstract" lang="en">{{ p.abstract }}</p>
+              <p v-if="p.authors.length">
+                <b>{{ isZh ? '作者' : 'Authors' }}</b> · {{ p.authors.join(', ') }}
+              </p>
+              <p v-for="r in p.resources" :key="r.name">
+                <b>{{ r.name }}</b> · {{ r.desc }}
+              </p>
+              <p v-if="p.hints.length">{{ p.hints.join(' · ') }}</p>
+              <a v-if="p.source === 'README'" :href="repo + '#readme'" target="_blank" rel="noopener"
+                >{{ ui.info }} <ExternalLink
+              /></a>
+              <a v-else :href="p.url" target="_blank" rel="noopener"
+                >{{ p.source }} {{ ui.auto }} · {{ ui.viewSource }} <ExternalLink
+              /></a>
+            </section>
+          </article>
+        </div>
         <div class="empty" v-if="!visible.length">
           <SearchX />
           <h3>{{ f.bookmarks && !saved.length ? ui.emptySaved : ui.empty }}</h3>
@@ -472,6 +588,7 @@ onUnmounted(() => Object.entries(listeners).forEach(([e, fn]) => window.removeEv
           .join('　·　')
       }}
     </p>
+    <a class="mobileRepo" :href="repo" target="_blank" rel="noopener">GitHub <ArrowUpRight /></a>
     <a :href="repo + '/issues/new'" target="_blank" rel="noopener">{{ ui.feedback }} <ArrowUpRight /></a>
   </footer>
   <button v-show="showTop && !mobile" class="back" @click="switchScroll()" :aria-label="ui.top">

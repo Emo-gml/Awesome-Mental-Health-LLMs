@@ -73,7 +73,7 @@ async function copy() {
 <style scoped>
 .cite,
 .copy {
-  background: #176c5d;
+  background: #117b80;
   color: white;
   padding: 9px 14px;
   border-radius: 9px;
@@ -83,7 +83,7 @@ async function copy() {
 }
 .cite:hover,
 .copy:hover {
-  background: #115448;
+  background: #12686e;
   color: white;
 }
 .cite b {
@@ -101,7 +101,7 @@ dialog {
   overscroll-behavior: contain;
 }
 dialog::backdrop {
-  background: #102e3166;
+  background: #15193666;
   backdrop-filter: blur(3px);
 }
 :global(body:has(dialog[open])) {
@@ -125,7 +125,7 @@ dialog::backdrop {
   border-bottom: 1px solid var(--line);
 }
 .head h2 svg {
-  color: var(--teal);
+  color: var(--brand);
   width: 22px;
   height: 22px;
 }
@@ -133,7 +133,7 @@ dialog::backdrop {
   width: 32px;
   height: 32px;
   border-radius: 50%;
-  background: #f3f6f5;
+  background: #ebf4f3;
 }
 section {
   margin-top: 18px;
@@ -159,9 +159,9 @@ pre {
   margin: 10px 0 0;
   white-space: pre-wrap;
   overflow-wrap: anywhere;
-  background: #f4f8f6;
-  color: #243d3c;
-  border: 1px solid #e1ebe6;
+  background: #f2f9f8;
+  color: #204751;
+  border: 1px solid #daebe9;
   padding: 13px 16px;
   border-radius: 10px;
   font:
@@ -173,10 +173,8 @@ p {
   font-size: 13px;
   margin-top: 8px;
 }
-@media (max-width: 1100px) {
-  .cite {
-    padding: 8px 11px;
-  }
+
+@media (max-width: 1050px) {
   .cite span {
     display: none;
   }
@@ -209,21 +207,16 @@ p {
     padding: 8px;
   }
   .cite {
-    padding: 7px 9px;
+    padding: 7px 10px;
     font-size: 12px;
   }
   .cite svg {
     display: none;
   }
 }
-@media (max-width: 460px) {
-  :global(.out .git) {
-    display: none;
-  }
-}
-@media (max-width: 375px) {
+@media (max-width: 376px) {
   .cite {
-    padding: 7px;
+    padding: 8px;
   }
   .cite b {
     display: none;
