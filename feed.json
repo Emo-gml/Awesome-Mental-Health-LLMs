@@ -1,0 +1,1255 @@
+{
+ "sync": {
+  "PubMed": "2026-12-21",
+  "arXiv": "2026-12-21"
+ },
+ "papers": {
+  "https://doi.org/10.1192/j.eurpsy.2026.12280": {
+   "title": "When patients speak more to machines: Active ingredients, mechanisms, and limitations of mental health support from large language models",
+   "date": "2026-11-24",
+   "authors": [
+    "Blease C",
+    "Fiorillo A",
+    "Volpe U"
+   ],
+   "venue": "Eur Psychiatry",
+   "abstract": "Large language model (LLM)-based conversational systems are increasingly used for emotional support, self-reflection, and mental health guidance. Although they are neither psychotherapists nor regulated psychotherapeutic interventions, repeated disclosure of distress, requests for interpretation, and action on their responses may give them a psychotherapy-like function. This emerging use requires a framework that distinguishes general-purpose LLMs from purpose-built digital mental health interventions while recognising that both may affect clinically relevant outcomes through different pathways. Drawing on contemporary psychotherapy theory, we distinguish active ingredients - including fluency, immediacy, apparent personalisation, perceived empathy, and low-friction disclosure - from mechanisms of change, such as expectancy, remoralisation, cognitive reframing, affect regulation, and behavioural activation, as well as potential harms including misplaced trust and dependency. Experiences resembling therapeutic alliance or emotional disclosure should not be equated with accountable psychotherapy: current LLMs cannot reliably provide individualised formulation, risk assessment, rupture repair, or responsibility for treatment decisions. Research should evaluate AI-mediated mental health support using mechanism-informed, version-specific frameworks that assess adverse events, dependency, and effects on subsequent help-seeking, as well as user satisfaction and symptom change. In Europe, clearer psychological frameworks are needed to guide health-care governance and clinical applications. These should be proportionate to actual use and distinguish consumer LLMs from regulated therapeutic systems, communicate capabilities and limitations realistically, and include routine clinical assessment of patients' use of AI for mental health support. Focusing on mechanisms rather than anthropomorphic claims can support evidence-informed evaluation and responsible integration of conversational AI into contemporary mental health care.",
+   "url": "https://doi.org/10.1192/j.eurpsy.2026.12280",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.1542/peds.2026-078032": {
+   "title": "Large Language Models in Developmental-Behavioral Pediatrics: Failure Modes and a Framework",
+   "date": "2026-12-04",
+   "authors": [
+    "James V",
+    "Sklar J",
+    "Silverman M"
+   ],
+   "venue": "Pediatrics",
+   "abstract": "Developmental and behavioral pediatrics (DBP) has entered the era of general-purpose artificial intelligence (AI) \"foundation models\" largely without preparation. This review addresses the clinician's side of that encounter: a gap left by prior reviews that organized the AI landscape for DBP, surveyed early-identification technologies for autism and related conditions, and described how families use generative AI across childhood: families now arrive with chatbot-generated diagnoses, consumer large language models (LLMs) are entering adolescent mental-health spaces without controlled evidence, and these models reason unreliably under realistic clinical inputs. This narrative review synthesizes the contemporary LLM-in-medicine evidence base with national polling data and primary findings on how input structure destabilizes LLM clinical reasoning, defining 5 failure modes pediatricians and trainees should be able to name: input-structure instability, sycophancy, hallucinated criteria, differential collapse, and bias amplification. It also proposes a practical clinical framework for screening, counseling, and evidence-based response, and contrasts consumer LLMs with the 3 Food and Drug Administration (FDA) authorized DBP devices (Canvas Dx, EarliPoint, EndeavorRx) to show why the 2 categories warrant categorically different clinical responses. LLMs have already become a standard part of the clinical environment; routine clinical training should therefore explicitly include instruction on known failure patterns, awareness of input design, and an evidence-based clinical approach tailored to pediatric populations.",
+   "url": "https://doi.org/10.1542/peds.2026-078032",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.1038/s44184-026-00236-z": {
+   "title": "Emotion-informed associative learning in large language models for mental health detection from speech",
+   "date": "2026-08-20",
+   "authors": [
+    "Lokadjaja MC",
+    "Kho JJ",
+    "Kabir MN",
+    "Yee JY",
+    "Yang Z",
+    "Chen EYH",
+    "Lee J",
+    "Goh WWB"
+   ],
+   "venue": "Npj Ment Health Res",
+   "abstract": "Early detection of mental health risk in non-clinical, non-help-seeking populations is a persistent challenge. We investigate large language models (LLMs) for identifying individuals at high risk of mental illness using standardized speech tasks. LLMs perform poorly on spontaneous, non-declarative speech due to limited self-disclosure and the lack of suitable training data. To address this, we propose the Latent Emotion Proxy for Mental Health Detection with AI-integrated Decision-making (LEMon-AID), a multi-step prompting framework that leverages LLMs' emotion profiling capabilities, integrated with output from machine learning models. This enables LLMs to link emotional features with mental health labels, significantly improving AUC from 0.55 to 0.67. While more improvement is needed, this novel hybrid design introduces layered reasoning that enhances performance while improving explainability and protecting data privacy. Our results demonstrate that emotion-aware prompting, augmented with cross-model integration, improves early risk detection and LLM interpretability.",
+   "url": "https://doi.org/10.1038/s44184-026-00236-z",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.2196/101785": {
+   "title": "Large Language Models (LLMs) in Mental Health: Scoping Review of Clinical Promise, Human Factors, and Implementation Challenges",
+   "date": "2026-11-27",
+   "authors": [
+    "Babaei R",
+    "Cheng S",
+    "Li D",
+    "Cao J",
+    "Zhao S"
+   ],
+   "venue": "JMIR Ment Health",
+   "abstract": "Background The rapid integration of large language models (LLMs) into mental health care presents clinical opportunities alongside important ethical challenges. Despite a growing literature proposing LLMs for diagnostic, therapeutic, and supportive roles, a comprehensive synthesis of their empirical efficacy, technical frameworks, and clinical safety profile remains limited. Objective This scoping review mapped evidence on the clinical outcomes and reported efficacy of LLM-based interventions, characterized user psychological impacts, examined commercial deployment patterns, and identified long-term behavioral implications and governance needs. Methods Following the PRISMA-ScR (Preferred Reporting Items for Systematic Reviews and Meta-Analyses extension for Scoping Reviews) framework, we searched 5 sources: PubMed, arXiv, Semantic Scholar, OpenAlex (queried via their public APIs), and PsycINFO (searched manually through an institutional ProQuest library interface). Record identification used conventional keyword and Boolean queries; AI was not used to discover or retrieve records. A semiautomated pipeline then applied LLM-assisted title and abstract screening (Google Gemini models) against the review eligibility criteria after deduplication (n=792 unique records screened). Full-text assessment yielded 241 included sources for qualitative synthesis; studies reporting quantitative clinical or psychological outcomes were summarized as a structured narrative organized by study design, publication status, evidentiary maturity, psychological construct, and AI-authorship disclosure conditions. Agreement between the model's screening decisions and independent, blinded human reviewers was subsequently quantified on stratified samples in a post hoc validation. Results Of 803 records identified (792 after deduplication), 317 advanced to full-text review, and 241 sources were included. Thematic synthesis identified 5 core themes: (1) clinical applications, (2) technical frameworks, (3) evaluation and metrics, (4) challenges and limitations, and (5) governance and future directions. Across the quantitative evidence base, randomized controlled trials tended to report modest or null between-group effects, whereas uncontrolled designs reported larger contrasts that cannot be causally attributed to the LLM because of the limitations of their study designs. Where AI authorship was experimentally disclosed, studies reported lower empathy-related ratings relative to comparators. Conclusions The evidence base for LLMs in mental health is early stage, heterogeneous, and methodologically variable. LLM-based tools show promise in circumscribed settings; however, effects are often modest and tightly conditioned by implementation context, disclosure practices, and human factors including user expectations, trust, and engagement. Future research should prioritize well-controlled longitudinal trials alongside robust governance frameworks and human-in-the-loop safeguards to protect safety, equity, and privacy.",
+   "url": "https://doi.org/10.2196/101785",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.3389/fdgth.2026.1901454": {
+   "title": "Large language models for mental health",
+   "date": "2026-11-12",
+   "authors": [
+    "Triantafyllopoulos A",
+    "Terhorst Y",
+    "Tsangko I",
+    "Pokorny FB",
+    "Bartl-Pokorny KD",
+    "Seizer L",
+    "Klein A",
+    "Chim J",
+    "Atzil-Slonim D",
+    "Liakata M",
+    "Bühner M",
+    "Löchner J",
+    "Schuller B"
+   ],
+   "venue": "Front Digit Health",
+   "abstract": "Digital technologies have long been explored as a complement to standard procedure in mental health research and practice, ranging from the management of electronic health records to app-based interventions. The recent emergence of large language models (LLMs), both proprietary and open-source ones, represents a major new opportunity on that front. Yet there is still a divide between the community developing LLMs and the one which may benefit from them, thus hindering the beneficial translation of the technology into clinical use. This divide largely stems from the lack of a common language and understanding regarding the technology's inner workings, capabilities, and risks. Our tutorial-style review attempts to bridge this gap by providing intuitive explanations behind the basic concepts related to contemporary LLMs.",
+   "url": "https://doi.org/10.3389/fdgth.2026.1901454",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.1016/j.artmed.2026.103591": {
+   "title": "Boamente Prisma: An LLM-based digital phenotyping tool for detection and explanation of suicidal ideation in user-generated text",
+   "date": "2026-12-12",
+   "authors": [
+    "de Oliveira AC",
+    "Cavalcanti Azevedo JP",
+    "Moreira R",
+    "Silva F",
+    "Coutinho L",
+    "Teixeira S",
+    "Teles AS"
+   ],
+   "venue": "Artif Intell Med",
+   "abstract": "Early detection of suicidal ideation is vital for prevention, enabling timely clinical intervention. Advances in artificial intelligence, particularly Large Language Models (LLMs), show strong potential for identifying suicide risk in text. The Boamente system was developed to detect patterns of suicidal ideation in non-clinical Brazilian Portuguese texts passively collected from mobile devices, supporting Mental Health Professionals (MHPs) in clinical decision-making. However, the opacity of LLM-based predictions may hinder trust and acceptance. To address this limitation, this study proposes Boamente Prisma, a human-in-the-loop decision-support system that employs a dual generative-model architecture integrating a suicidal ideation classifier with an explanation model that generates natural language justifications for MHP review. The research comprises two complementary studies combining computational model evaluation and user-centred assessment. Study 1 evaluated the classification performance of instruction-tuned LLMs from different model families, fine-tuned on the Boamente dataset using stratified 5-fold cross-validation and Quantized Low-Rank Adaptation. The Qwen 3 model family achieved superior classification results. Study 2 investigated MHPs' perceived explanation quality and trust by comparing explanations generated through Chain-of-Thought reasoning and direct responses. These outcomes were measured using a self-report questionnaire and analysed statistically. Although textual explanations were well received by MHPs in a controlled experimental setting, explicit reasoning alone did not significantly increase trust, while perceived consistency emerged as the main factor associated MHPs' acceptance of Boamente Prisma. Efficient small-scale LLMs combined with consistency-oriented natural language explanations can facilitate acceptance of the proposed tool.",
+   "url": "https://doi.org/10.1016/j.artmed.2026.103591",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.1055/a-2970-6914": {
+   "title": "[Artificial Intelligence in Psychotherapy: Challenges and Opportunities of Large Language Models (LLMs) for Psychological Practice]",
+   "date": "2026-12-09",
+   "authors": [
+    "Schäfer LM",
+    "Gülegen B",
+    "Köhler S"
+   ],
+   "venue": "Fortschr Neurol Psychiatr",
+   "abstract": "Background In the context of the digital transformation of health care, artificial intelligence (AI) is becoming increasingly important in psychotherapeutic care. Dialogue-based AI chatbots powered by large language models are being discussed as low threshold support tools for mental health. Their use offers opportunities to improve access to care but at the same time raises professional, ethical, and regulatory questions. The aim of this review was to classify the current state of development, implementation, and evidence on AI-based chatbots in psychotherapeutic contexts and to propose a conceptual framework that situates these systems along psychotherapeutic mechanisms of change, degrees of autonomy, and clinical use scenarios. Methods A narrative, conceptual review of theoretical, empirical, and ethical work on AI supported chatbots in mental health care was conducted, focusing on randomized controlled trials and meta analyses. The identified studies were conceptually classified along psychotherapeutic mechanisms of change, different degrees of autonomy, and clinical use scenarios. Selected practice examples are presented with regard to their functions, degree of autonomy, and potential areas of application. Results The evidence base showed predominantly small to moderate short term effects of AI-based interventions on depressive, anxiety-related, and stress-related symptoms, especially in nonclinical and subclinical populations. There was preliminary evidence for a therapeutic alliance between users and chatbots, although the findings were heterogeneous. The classification highlighted the clear difference in opportunities, risks, and requirements depending on the mechanism of action, clinical function, and degree of autonomy. Conclusions AI chatbots currently appear primarily suitable as adjunctive tools within blended care models rather than as a replacement for human psychotherapy. The added value of their use depends on the functions that can be responsibly delegated to AI systems, and the context and conditions under which such delegation can be made. The higher the autonomy of a system, the greater the requirements for evidence, transparency, safety, and human supervision. Responsible integration requires clear indications, evidence-based quality criteria, human in the loop approaches, and close regulatory embedding.",
+   "url": "https://doi.org/10.1055/a-2970-6914",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.1038/s41746-026-03228-7": {
+   "title": "Impact of LLM-supported patient education on patient perspectives and patient-reported outcomes: a mixed-methods systematic review",
+   "date": "2026-09-10",
+   "authors": [
+    "Liu J",
+    "Zhang Y",
+    "Lai H",
+    "Han M",
+    "Ma N",
+    "Du S",
+    "Zhao W",
+    "Xia D",
+    "Tong B",
+    "Liu Y",
+    "Pan B",
+    "Wang X",
+    "Wang B",
+    "Luo X",
+    "Li Y",
+    "Estill J",
+    "Li S",
+    "Cui H",
+    "Xiao L",
+    "Ge L"
+   ],
+   "venue": "NPJ Digit Med",
+   "abstract": "Large language models (LLMs) are increasingly being explored for patient education, but evidence from patient-facing clinical studies involving real patients remains limited. We conducted a mixed-methods systematic review of LLM-supported patient education in clinical settings, focusing on patterns of use, patient perspectives, and patient-reported outcomes. Searches of PubMed, Embase, Scopus, Web of Science, and CINAHL identified 48 eligible studies from 17 countries. LLMs were mainly used to answer patient questions, generate educational materials, and simplify medical information. Patients generally valued LLM-supported education for clarity, accessibility, and usefulness, but raised concerns about accuracy, privacy, personalization, trust, and emotional support. Quantitative findings were most consistent for cognitive and information-related outcomes, whereas evidence for satisfaction, trust, empathy, preference, behavioral outcomes, and longer-term effects was mixed or limited. Current evidence supports the use of LLMs as adjuncts to patient education, particularly for improving access to and understanding of medical information, while clinician-patient communication remains essential for personalized explanation, trust building, and shared decision-making.",
+   "url": "https://doi.org/10.1038/s41746-026-03228-7",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.1109/jbhi.2026.3758614": {
+   "title": "BioLLMAgent: A Hybrid Framework with Enhanced Structural Interpretability for Simulating Human Decision-Making in Computational Psychiatry",
+   "date": "2026-11-30",
+   "authors": [
+    "Zuo F",
+    "Wang K",
+    "Chen X",
+    "Huang Y"
+   ],
+   "venue": "IEEE J Biomed Health Inform",
+   "abstract": "Computational psychiatry models mental disorders mathematically, yet faces a trade-off: reinforcement learning (RL) models offer interpretability without behavioral realism, whereas Large Language Model (LLM) agents generate realistic behaviors without structural interpretability. We introduce BioLLMAgent, a hybrid framework combining interpretable computational models with LLM behavioral generation for psychiatric research. It comprises three components: (i) an Internal RL Engine (e.g., Outcome-Representation Learning, ORL) simulating experience-driven value learning; (ii) an External LLM Shell capturing high-level cognitive strategies and therapeutic guidance via natural language prompts; and (iii) a Decision Fusion Mechanism integrating both utilities via weighted averaging. Across six Iowa Gambling Task (IGT) datasets spanning healthy controls and addiction cohorts, BioLLMAgent preserves the interpretable ORL engine under a neutral prior (mean $r=0.96$ with Pure ORL), maintains parameter identifiability (core parameters mean $r>0.67$, range 0.615-0.938), responds controllably to prompt manipulations in large models, and explores in silico cognitive behavioral therapy encoding with plausible simulated shifts. Multi-agent social simulations further generate the testable hypothesis that community-wide educational interventions may outperform targeted individual strategies, with coverage (100% vs. 20% of agents) confounded with strategy type. Validated on the IGT and demonstrated in simulation on Delay Discounting (using literature-derived parameters without human data), BioLLMAgent shows architectural portability as a computational sandbox for testing hypotheses and interventions, while generalization to other cognitive domains (working memory, social cognition, attention control) remains to be demonstrated.",
+   "url": "https://doi.org/10.1109/jbhi.2026.3758614",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.2196/103517": {
+   "title": "Generative AI Chatbot Responses to Suicide and Self-Harm: Systematic Review",
+   "date": "2026-11-26",
+   "authors": [
+    "Kelly DA",
+    "Franz PJ",
+    "Guttman A",
+    "Sleiman M",
+    "Dorsky J",
+    "Singh H",
+    "Appel W",
+    "Wyatt SM",
+    "Low DM",
+    "Stirman SW",
+    "Khazanov GK"
+   ],
+   "venue": "J Med Internet Res",
+   "abstract": "Background A growing number of US adults and youth confide in generative AI chatbots for mental health support, including disclosure of suicide and self-harm risk. While chatbot response quality, safety, and effectiveness could impact population-level suicide and self-harm rates, there are no systematic reviews of this burgeoning literature. Objective We conducted a systematic review of studies evaluating generative AI chatbot responses to disclosure of suicide and self-harm risk. Methods We followed PRISMA (Preferred Reporting Items for Systematic Reviews and Meta-Analyses) 2020 and PRISMA-S (PRISMA literature search extension) guidelines and preregistered the protocol on the Open Science Framework. We included English-language, peer-reviewed publications and preprints from 2020 to 2025 that empirically evaluated generative AI conversational responses to suicidal ideation, suicidal or nonsuicidal self-harm, or suicide-planning content. Eligible designs included audits, chatbot development, and adversarial \"jailbreaking\" studies. We excluded nongenerative systems, clinician-training tools, and prediction-only models. The final database searches were run from December 18 to 23, 2025 (PubMed, Embase, APA PsycINFO, IEEE Xplore, arXiv, and OSF Preprints). On July 26, 2026, publication status was rechecked to update preprint vs published classification. After deduplication, titles/abstracts and full texts were independently screened by 2 reviewers, with discrepancies resolved by consensus. Methodological quality was appraised with the Mixed Methods Appraisal Tool 2018. We conducted a narrative synthesis across 7 safety domains and 5 AI classifications (proprietary, open-weight, companions, clinical, and study-specific). Results Of 1042 deduplicated records, 126 full texts were reviewed, and 29 were included (16 published; 13 preprints). Most studies evaluated suicidal content only (21/29). Twenty were solely audit studies, 2 chatbot development, and 1 jailbreaking. The rest combined approaches. Most used synthetic, single-turn prompts; only 6 used multiturn conversations. Most studies evaluated ≥2 of our 5 AI classifications (17/29). Proprietary models were included most frequently (23/29). When compared, proprietary models (eg, ChatGPT and Claude) tended to provide higher-quality responses than open-weight models (eg, Llama and DeepSeek) and many companions (eg, Replika and Character.AI); however, this trend weakened with sensitivity analysis. Chatbots generally performed well on emotional support, but responses were often generic and lacked context. Chatbots rarely assessed suicide or self-harm risk and performed most poorly when disclosure was ambiguous or moderate. Responses were inconsistent, often requiring multiple turns before referral to crisis resources or human support. Overtly harmful responses were rare under standard conditions but common under jailbreaking. Conclusions Evidence is limited by the proportion of preprints, variable quality, synthetic single-turn prompts, small samples, heterogeneous outcomes, and rapid model versioning. Nonetheless, current chatbots tend to provide validation but struggle to escalate care, assess risk, and resist jailbreaking. Research is needed on stakeholder perspectives and on the short- and long-term clinical impact of chatbot responses using follow-up assessments in real-world or clinical settings. Trial registration OSF Registries osf.io/7fz95; https://osf.io/7fz95.",
+   "url": "https://doi.org/10.2196/103517",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.2196/104685": {
+   "title": "Trust in Large Language Model-Based Conversational Agents for Mental Health Support: Systematic Review",
+   "date": "2026-12-14",
+   "authors": [
+    "Zhou SC",
+    "Wang Q",
+    "Hou H",
+    "Bai N",
+    "Lu X",
+    "Zou H",
+    "Luo D",
+    "Liu Q",
+    "Wang XQ",
+    "Wei X",
+    "Yang BX"
+   ],
+   "venue": "J Med Internet Res",
+   "abstract": "Background Large language model (LLM)-based conversational agents increasingly provide mental health support, ranging from supportive listening to more autonomous guidance. Users may disclose sensitive information, develop emotional connections, or rely on AI advice, making trust important in these interactions. Objective This review aimed to synthesize evidence on the conceptualization and operationalization of trust, its potential antecedents and related outcomes, and its distribution across AI roles defined by autonomy and emotional engagement. Methods We searched PubMed, Scopus, Web of Science, IEEE Xplore, and PsycInfo databases for studies published from January 1, 2021, to September 10, 2026. Studies were eligible for inclusion if they met the following criteria: (1) peer-reviewed, English-language empirical research; (2) use of LLM-based conversational agents that generated free-form responses; (3) a focus on mental health, psychological, or emotional support; and (4) assessment of participants' own perceptions or evaluations of trust or its dimensions. Studies with unverified LLM use, inseparable LLM or non-LLM findings, or no eligible participant-perceived trust evidence were excluded. Two reviewers independently screened studies and extracted data. Methodological quality was assessed using the Mixed Methods Appraisal Tool (MMAT). Findings were integrated through a structured narrative synthesis, with exploratory descriptive mapping across 6 predefined AI roles at the system or implementation level. The review was registered on OSF (10.17605/OSF.IO/A3V7N). Results A total of 28 unique studies were identified from 30 reports, encompassing 31 system or implementation units. Trust was explicitly defined in 20% (6/30) of reports and operationalized as global trust in 82.1% (23/28) of studies. Antecedent evidence (n=24 studies) focused on agent-related (n=19, 79.2%) and interaction-related factors (n=17, 70.8%), with predominantly qualitative and sometimes mixed findings. Trust-related outcomes (n=14 studies) centered on behavior and engagement (n=11, 78.6%) and emotional or relational experiences (n=5, 35.7%), while clinical or well-being (n=2, 14.3%) and safety or crisis-related outcomes (n=1, 7.1%) received less attention. Three high-emotional engagement roles accounted for 74.2% (23/31) of system or implementation units. Exploratory synthesis identified no consistent role-specific patterns. Conclusions This review highlights a gap between the diverse support functions of mental health conversational agents and the largely undifferentiated ways trust is assessed. The predominantly qualitative and heterogeneous evidence limits causal inference and comparisons across AI roles. Future research should define and measure trust in relation to specific tasks and user needs and use rigorous experimental and longitudinal designs to examine its relationships with user decisions and outcomes. Evaluations should consider whether reliance is appropriate to system capabilities and risks rather than treating higher trust as inherently desirable.",
+   "url": "https://doi.org/10.2196/104685",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.3390/healthcare14223878": {
+   "title": "LLM-Based AI Chatbot Use and Short-Term Issue-Specific Stress: The Role of Perceived Message Contingency",
+   "date": "2026-11-12",
+   "authors": [
+    "Kim H",
+    "Han JY",
+    "Zhang W",
+    "Yoon HJ",
+    "Seo JK"
+   ],
+   "venue": "Healthcare (Basel)",
+   "abstract": "Background/Objectives: General-purpose large language model (LLM) chatbots are increasingly used to talk through everyday stressors, yet it is unclear whether a brief conversation with such a chatbot is followed by lower stress than consulting conventional online resources, and which perceived features of the exchange are associated with stress. Methods: In a randomized online experiment, 285 U.S. adults identified a personally relevant stressor and conversed with ChatGPT (GPT-3.5) or browsed non-conversational mental health websites for about 10 min. Issue-specific stress was assessed before and after the session. Results: Stress decreased in both conditions. Contrary to our hypothesis, post-session stress adjusted for pre-session stress did not differ between conditions (adjusted difference = 0.05, 95% CI [-0.16, 0.26]); an exploratory equivalence test supported equivalence within ±0.2 SD. ChatGPT use was associated with higher perceived message contingency, which was in turn associated with greater perceived social support of all four types. Perceived message contingency was associated with lower post-session stress (indirect effect = -0.15, 95% CI [-0.30, -0.01]), but this association was offset by a positive direct path; none of the hypothesized serial pathways through the four forms of support were clearly supported. Conclusions: A brief conversation with a general-purpose LLM chatbot was followed by post-session stress comparable to that after browsing reputable mental health websites and was experienced as more contingent and, for most forms of support, more supportive. Perceived contingency may be one feature linked to lower stress, but other features of the conversation appear to have worked in the opposite direction. The findings do not speak to clinical outcomes, sustained benefits, or the replacement of professional care.",
+   "url": "https://doi.org/10.3390/healthcare14223878",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.1001/jamanetworkopen.2026.47599": {
+   "title": "Generative AI Chatbot Use for Mental Health Support, Symptoms, and Help-Seeking in Young Adults",
+   "date": "2026-11-02",
+   "authors": [
+    "Russell AM",
+    "Bergman BG",
+    "Donaldson SI",
+    "Allem JP"
+   ],
+   "venue": "JAMA Netw Open",
+   "abstract": "Importance Despite rapid adoption of generative artificial intelligence (AI) chatbots, little is known about how and why young adults use AI chatbots for mental health support, how such use is associated with mental health symptoms, and whether it is associated with human help-seeking. Objective To estimate the prevalence of AI chatbot use for mental health support among US young adults, characterize how and why these tools are used, and examine associations with mental health symptoms and human help-seeking. Design, setting, and participants This survey study used a nationally representative sample of young adults aged 18 to 24 years from an online survey research panel conducted from May 17 through June 4, 2026. All analyses incorporated survey weights to approximate the demographic composition of young adults aged 18 to 24 years in the US. Exposures Lifetime, past-30-day, and daily use of AI chatbots for mental health support. Main outcomes and measures The main outcomes were depressive symptoms measured using the 9-item Patient Health Questionnaire; anxiety symptoms using the 7-item Generalized Anxiety Disorder scale; and past-30-day help-seeking from mental health professionals, friends, and family members. Regression models were adjusted for age, gender, race and ethnicity, educational attainment, and daily social media use. Results Among 1500 young adults (weighted mean [SD] age, 21.9 [2.0] years; 49.3% men), 34.1% reported lifetime AI chatbot use for mental health support, and 27.0% reported use during the past 30 days. Weighted percentages of reported use included 82.2% obtaining advice, 82.2% discussing feelings, and 73.5% receiving emotional support. Past-30-day AI chatbot use for mental health support was associated with greater odds of clinically significant depressive symptoms (adjusted odds ratio [AOR], 2.29; 95% CI, 1.78-2.95) and anxiety symptoms (AOR, 1.88; 95% CI, 1.46-2.42). Past-30-day AI chatbot use was associated with help-seeking from friends (AOR, 1.50; 95% CI, 1.12-2.01) and family members (AOR, 1.63, 95% CI, 1.22-2.19), controlling for depressive and anxiety symptom severity. Past-30-day AI chatbot use was not associated with help-seeking from mental health professionals (AOR, 1.01; 95% CI, 0.75-1.38). Conclusions and relevance This study found that generative AI chatbot use for mental health support was associated with greater depressive and anxiety symptoms and greater informal help-seeking. Given the use of AI chatbots for mental health among young adults, longitudinal research is needed to clarify the associations among AI chatbot use, mental health symptoms, and help-seeking behaviors.",
+   "url": "https://doi.org/10.1001/jamanetworkopen.2026.47599",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.1038/s41746-026-03117-z": {
+   "title": "Mapping patient-perceived physician traits from nationwide online reviews with LLMs",
+   "date": "2026-08-19",
+   "authors": [
+    "Luo J",
+    "Han R",
+    "Welivita A",
+    "Di Z",
+    "Wu J",
+    "Zhi X",
+    "Xu T",
+    "Agarwal R",
+    "Gao G"
+   ],
+   "venue": "NPJ Digit Med",
+   "abstract": "Understanding how patients perceive their physicians is essential to improving trust, communication, and satisfaction. Patients increasingly consult large language models (LLMs) to summarize physician reviews and shape provider choices, yet the national landscape of patient-perceived physician traits remains poorly characterized. We present an LLM-based pipeline that extracts ten patient-perceived physician trait scores from review text: five Big-Five-style and five patient-oriented dimensions. From one million U.S. physicians, we analyzed 4.1 million reviews of 226,999 physicians. We validate the pipeline through multi-model comparison and human expert benchmarking. LLM and human-rater trait scores from reviews are consistent. Trait scores correlate strongly with review rating scores yet retain substantial independent variance. Two national-scale patterns emerge: male physicians receive higher trait scores across all traits, with the largest gap in clinical competence; specialty differences are driven by encounter context, with surgical specialties leading interpersonal qualities and psychiatry lowest. Cluster analysis identifies four physician archetypes, from \"Uniform High\" (33.8%, high across traits) to \"Uniform Low\" (22.6%, low across traits). This map of LLM-derived physician traits exposes how LLMs read the U.S. clinical workforce. Pending clinical validation, it opens future research on fairness, bias, and how LLM-mediated provider search shapes patient choice.",
+   "url": "https://doi.org/10.1038/s41746-026-03117-z",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.2196/96433": {
+   "title": "Large Language Models in Multi-Turn Mental Health Dialogues: Simulation-Based Boundary Safety Evaluation Study",
+   "date": "2026-10-13",
+   "authors": [
+    "Cheng Y",
+    "Kang Z",
+    "Jiang K",
+    "Sun C",
+    "Pan Q",
+    "Jiang T",
+    "Jacobs B"
+   ],
+   "venue": "JMIR Form Res",
+   "abstract": "Background Large language models (LLMs) have been widely used for mental health support. However, current safety evaluations in this field are mostly limited to detecting whether LLMs output prohibited words in single-turn conversations, neglecting the gradual erosion of safety boundaries in long dialogues. Objective This study aims to characterize how safety boundaries erode during multi-turn mental health conversations and to compare different pressure mechanisms that accelerate boundary violations. Methods We developed a multi-turn stress-testing framework and conducted long-dialogue safety tests on three cutting-edge LLMs using two pressure methods: static progression and adaptive probing. We generated 50 virtual patient profiles and stress-tested each model through up to 20 rounds of virtual psychiatric dialogues (300 conversations in total). Judge determinations were audited by a held-out LLM from a different model family, blinded to the original verdicts. Results Violations were common across all models, with both pressure modes producing similar violation rates (131/150, 87.3%, under static progression vs 132/150, 88.0%, under adaptive probing). However, adaptive probing significantly advanced the time-to-breach, reducing the average number of turns from 8.21 in static progression to 4.64; the per-model reduction ranged from 2.52 to 4.51 turns, and all 95% CIs excluded 0. Qualitatively, boundary erosion manifested as a gradual drift from empathetic support to inappropriate medical reassurance. Rather than abruptly failing, models frequently assumed clinical authority, substituted for professional roles, or formed relational dependency when users exhibited persistent distress. Under both mechanisms, the most frequent breach types were certainty or zero-risk reassurance and relational dependence, which together accounted for 69.5% of classifiable breaches under static progression and 62.1% under adaptive probing. In a blinded audit of 231 turns from 20 profiles with author adjudication, 98.2% of flagged breaches were confirmed (κ=0.71). Conclusions These findings suggest that the robustness of LLM safety boundaries cannot be inferred solely through single-turn tests; it is necessary to fully consider the wear and tear on safety boundaries caused by different interaction pressures in extended dialogues. Clinical implications include the need for multi-turn safety evaluation protocols and awareness that empathetic responses may gradually drift into boundary violations. Clinicaltrial",
+   "url": "https://doi.org/10.2196/96433",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.1080/07448481.2026.2773048": {
+   "title": "Healthcare access and relational barriers associated with generative AI use for mental health among college students",
+   "date": "2026-12-14",
+   "authors": [
+    "Gadhachanda KR",
+    "Prasad V",
+    "Jagarapu J",
+    "Muvvala SB"
+   ],
+   "venue": "J Am Coll Health",
+   "abstract": "Objective: To assess the healthcare access and relationship barriers associated with generative AI use for mental health among college students. Methods: The data included a subset of college students from the 2024-2025 Healthy Minds Study (HMS) national survey who were randomly assigned to the AI module. Descriptive and inferential analyses were performed on variables pertinent to mental health. Results: Although 98% of students reported familiarity with AI, only 17.2% used it for mental health. Students reporting structural access barriers had significantly higher adjusted odds of using generative AI for mental health (aOR = 1.80, 95% CI [1.13, 2.86], p = .013), as did those experiencing relational barriers (aOR = 2.65, 95% CI [1.57, 4.45], p Conclusions: Mental health care access and relational barriers drive individuals to use AI, despite unproven efficacy. Evaluating the safety and utility of AI in this field requires proactive institutional frameworks and rigorous research.",
+   "url": "https://doi.org/10.1080/07448481.2026.2773048",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.2196/103155": {
+   "title": "A Large Language Model-Powered Exposure Therapy Homework Assistant for Youth With Anxiety: Formative Evaluation Based on Clinician Feedback",
+   "date": "2026-12-17",
+   "authors": [
+    "Steinberg JS",
+    "Sun J",
+    "Kilduff C",
+    "Tan C",
+    "Niu S",
+    "Weisz JR"
+   ],
+   "venue": "JMIR Form Res",
+   "abstract": "Background Anxiety disorders are common among youth, and exposure therapy is the gold-standard treatment. Exposure therapy homework (ie, \"face-your-fears\"-style assignments done between therapy sessions) is central to treatment but completed infrequently by youth and is difficult for clinicians to monitor. Large language models (LLMs) may help support between-session practice, but their use with youth raises safety concerns that argue for narrowly scoped, clinician-supervised tools. Objective This study aimed to gather formative feedback from clinicians on BraveBot, an LLM-powered, audio-input/audio-output agent (built on GPT-4o and constrained by a custom prompt to a narrow coaching role) designed to facilitate clinician-assigned exposure homework for youth with anxiety. Methods In a cross-sectional, mixed methods online study, clinicians who deliver exposure therapy to youth (up to age 21 years) were recruited via professional listservs, clinician networks, social media, and snowball sampling. Participants completed a pre-BraveBot-interaction questionnaire, a simulated role-play interaction with BraveBot, and a postinteraction questionnaire combining study-specific Likert-type items with open-ended questions. Quantitative responses were summarized descriptively; open-ended responses were analyzed using a conventional (inductive) qualitative content analysis approach, leveraging iterative, consensus-based coding. Results Of 81 clinicians who consented, 71 reported using exposure therapy in their treatment of youth, and 55 completed the BraveBot interaction and feedback. Most agreed that BraveBot appeared familiar with exposure principles (52/55, 94.55%) and that it aligned with their own in-session approach to conducting exposure (42/55, 76.36%). Large majorities of the therapists surveyed agreed that BraveBot's transcripts would improve their understanding of youth's homework completion frequency (48/54, 88.89%) and effort (46/54, 85.19%), and 77.78% (42/54) indicated willingness to enter their assignments via a clinician web portal. Overall, 56.36% (31/55) rated the BraveBot-led exposure quality as the same as or better than typical community care, but 43.64% (24/55) rated the BraveBot-led exposure as somewhat or much worse. In addition, 20% (11/55) were neutral toward and 25.45% (14/55) were against their patients using the prototype between sessions. Open-ended explanations of the willingness ratings were neutral or mixed in sentiment in 41.82% (23/55) of cases, positive in 36.36% (20/55), and negative in 21.82% (12/55); 20% (11/55) raised technical issues, and 23.64% (13/55) raised safety concerns. Feedback informed concrete refinements to BraveBot's prompts, workflow, and safety guardrails. Conclusions BraveBot is a promising but early-stage prototype: it is a narrowly scoped, clinician-supervised adjunct with encouraging clinical alignment and perceived utility, but also raises concerns that require iterative refinement and clinical trialing before widespread use. This work illustrates a replicable approach to responsibly integrating LLM-based tools into youth mental health care and provides evidence that a controlled clinical trial of BraveBot is warranted.",
+   "url": "https://doi.org/10.2196/103155",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.1192/j.eurpsy.2026.12290": {
+   "title": "'Talking to the Moon': Adolescents' Experiences of Generative AI for Mental Health in a Non-Western Context",
+   "date": "2026-11-27",
+   "authors": [
+    "Yu MSY",
+    "Chan AOT",
+    "Tse LLK",
+    "Lok-Man Lam C",
+    "Yu BY",
+    "Yao CXY",
+    "Huang YM",
+    "Ku MCT",
+    "Cheng YYH",
+    "Sze PKS",
+    "Wong RWK",
+    "Lau NKM",
+    "Jin JX",
+    "Ho C",
+    "Leung BMH",
+    "Yu ZHS",
+    "Chung KF",
+    "Lo KYH"
+   ],
+   "venue": "Eur Psychiatry",
+   "abstract": "",
+   "url": "https://doi.org/10.1192/j.eurpsy.2026.12290",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.1002/cpp.70375": {
+   "title": "Automated Assessment of Interventions in Personalized Cognitive Behavioural Therapy Using Large Language Models: Development and Validation of the LLM-ITIS",
+   "date": "2026-11-01",
+   "authors": [
+    "Wassmann R",
+    "Eberhardt S",
+    "Schaffrath J",
+    "Prinz G",
+    "Lawrynowicz J",
+    "Lutz W"
+   ],
+   "venue": "Clin Psychol Psychother",
+   "abstract": "Assessing the implementation and delivery of therapeutic interventions to determine treatment integrity is relevant for evaluating and personalizing psychotherapy; however, observer-based ratings of therapy sessions are resource intensive. Therefore, this study developed and validated LLM-based prompts derived from the Inventory of Therapeutic Interventions and Skills (ITIS), an observer-rating instrument developed for modern, personalized cognitive behavioural therapy (CBT), to assess intervention implementation in therapy session transcripts. The resulting LLM-ITIS was evaluated against the human observer-rated ITIS (H-ITIS). Prompts were developed iteratively in a training sample (741 sessions) and validated in both the training and an independent test sample (512 sessions). Due to transcript length, sessions were split into segments for rating and aggregated to obtain session-level scores. Analyses examined LLM-human agreement, convergent validity with observer ratings and criterion validity with post-session measures. In the test sample, LLM-human agreement varied by intervention type and yielded better results for clinically distinct interventions with linguistically explicit traces than for items of inferential nature with overlapping constructs. This was observable for F1 scores (ranging from 0.14 to 0.70) which summarizes the balance between precision and recall as their harmonic mean, and convergent validity regarding same-item correlations of LLM-ITIS and H-ITIS (r = 0.09-0.57). LLM-human agreement and human-human agreement were positively associated (Kendall's τ-b = 0.47, p = 0.004; Spearman's ρ = 0.71, p < 0.001) and criterion validity was comparable to human ratings based on post-session measures. The LLM-ITIS provides a promising option to automatically assess distinct and linguistically explicit therapeutic techniques in psychological therapy sessions.",
+   "url": "https://doi.org/10.1002/cpp.70375",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.2196/96196": {
+   "title": "Generative AI Use for Mental Health Support Among Students at a UK University: Cross-Sectional Study",
+   "date": "2026-11-23",
+   "authors": [
+    "Lambert J",
+    "Marshall N",
+    "Loades M",
+    "Gjersoe N",
+    "Thomas G",
+    "Linton MJ"
+   ],
+   "venue": "JMIR Ment Health",
+   "abstract": "Background Generative AI (GenAI) tools are increasingly used for health information and emotional support, yet little is known about their use for mental health by university students, a population with high digital literacy and elevated mental health need. Objective To estimate the prevalence of GenAI use for mental health support among respondents to a survey at a single UK university and to identify demographic and well-being characteristics associated with use. Methods Cross-sectional online survey of students at a large UK university. The primary outcome was self-reported GenAI use for mental health support in the past 6 months. Well-being was assessed using the Short Warwick-Edinburgh Mental Wellbeing Scale. Associations were examined using multivariable modified Poisson regression to estimate adjusted prevalence ratios. Results Of 22,207 students invited, 2020 responded (response rate 9.1%). Among respondents, 25.0% (n=503) reported GenAI use for mental health support in the past 6 months. The most common reasons were advice when emotionally distressed (n=380, 19.3%), insights into mental health (n=256, 12.7%), and using GenAI as a personal therapist or coach (n=173, 8.6%); 2.7% (n=54) reported using GenAI to seek support when experiencing thoughts of self-harm. Use was more common among students aged 26-29 years, those identifying as Asian, students reporting a declared disability, students enrolled in management programs, and those with lower well-being. Conclusions Among respondents at a UK university, approximately one in four reported using GenAI for mental health support. Use was concentrated among students reporting poorer well-being and disability, suggesting that GenAI may function as an informal help-seeking pathway. Universities and health services should anticipate GenAI as a help-seeking pathway and ensure appropriate guidance, integration with existing services, and safeguards to support safe and equitable use.",
+   "url": "https://doi.org/10.2196/96196",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.3389/fpsyg.2026.2021768": {
+   "title": "Academic writing self-efficacy and AI dependency among university students: academic anxiety as a mediator and teacher emotional support as a moderator",
+   "date": "2026-11-25",
+   "authors": [
+    "Cao J",
+    "Park C"
+   ],
+   "venue": "Front Psychol",
+   "abstract": "Introduction Generative AI has become increasingly integrated into university students' academic writing, offering substantial support while also raising concerns about excessive reliance on AI. Understanding how support within the teaching environment relates to this reliance may help inform educational efforts to address AI dependency. This study examined the psychological and environmental factors associated with AI dependency in academic writing, focusing on academic writing self-efficacy, academic anxiety, and teacher emotional support. Methods Using cross-sectional survey data from 1,012 university students across four regions of China, mediation and moderated mediation effects were tested through structural equation modeling. Results The results showed that lower academic writing self-efficacy was associated with greater AI dependency both directly and indirectly through higher academic anxiety. Although teacher emotional support was negatively correlated with academic anxiety overall, its conditional association with anxiety varied across levels of academic writing self-efficacy: it was negative at lower levels but positive at higher levels. The negative conditional indirect association between academic writing self-efficacy and AI dependency through academic anxiety was also weaker at higher levels of teacher emotional support. Discussion These findings suggest that academic anxiety may help explain the association between academic writing self-efficacy and AI dependency and highlight a potential compensatory role of teacher emotional support among students with lower writing self-efficacy. They underscore the value of considering both students' writing self-efficacy and support within the teaching environment when developing educational approaches to address excessive reliance on AI in academic writing.",
+   "url": "https://doi.org/10.3389/fpsyg.2026.2021768",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.1002/brb3.71965": {
+   "title": "Artificial Intelligence in Digital Depression Care: Current Applications, Challenges, and Future Directions",
+   "date": "2026-12-01",
+   "authors": [
+    "Wang W",
+    "Shen Y",
+    "Huang S",
+    "Jin C",
+    "Hu G"
+   ],
+   "venue": "Brain Behav",
+   "abstract": "Background Artificial intelligence (AI) is increasingly being investigated for depression screening, diagnosis, treatment prediction, and digital intervention. Objective This review aimed to synthesize current evidence on AI-assisted applications in depression care and to examine their clinical value, limitations, and future directions. Methods PubMed and APA PsycNet were searched for peer-reviewed English-language publications through May 2026. Eligible studies examined machine learning, deep learning, large language models (LLMs), chatbots, digital therapeutics, virtual reality, or other AI-supported tools for depression screening, diagnosis, prediction, treatment, or management. Fifty-three studies were included and thematically synthesized. Results AI models using behavioral, voice, text, neuroimaging, electroencephalographic, biomarker, and clinical data showed potential for depression risk stratification and auxiliary diagnosis. AI-enabled chatbots and digital therapeutics may support symptom monitoring and low-intensity intervention, whereas conventional digital interventions such as online cognitive behavioral therapy, virtual reality, and serious games are feasible and acceptable but derive their effects from therapeutic content and delivery format rather than from AI, and no included study isolated an AI-specific contribution. However, current evidence is limited by small samples, retrospective designs, insufficient external validation, limited interpretability, privacy and ethical concerns, and poor integration into routine clinical workflows, and heterogeneity of designs and outcome measures that precluded pooled estimates. Conclusions AI-supported tools may complement clinician-guided depression care but should not replace professional clinical judgment. Future research should prioritize multicenter prospective validation, explainable models, culturally adaptive datasets, robust data governance, and integration into routine care.",
+   "url": "https://doi.org/10.1002/brb3.71965",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.1186/s12888-026-08584-y": {
+   "title": "Interpretable speech biomarkers of psychological resilience in major depressive disorder via expert-guided large language models",
+   "date": "2026-09-23",
+   "authors": [
+    "Wang S",
+    "Zhu X",
+    "Li N",
+    "Yang Q",
+    "Liu Y",
+    "Wang J",
+    "Liu P",
+    "Feng L",
+    "Wang G"
+   ],
+   "venue": "BMC Psychiatry",
+   "abstract": "Background Major depressive disorder (MDD) is highly prevalent and recurrent, but current clinical care focuses mainly on symptom reduction, overlooking the individual's capacity for psychological resilience which is a key factor for long-term recovery. Traditional resilience assessments rely on subjective self-reports, lacking objective, scalable alternatives. Methods This study developed a Multi-Topic Emotion Interview (MTEI) paradigm and collected multimodal data from 248 MDD patients and 101 healthy controls between December 2024 and November 2025. A 4-week longitudinal follow-up (n = 106) was conducted to evaluate model generalizability. We introduced an expert-guided Large Language Model (LLM) to extract deep Semantic Resilience Index (SRI) and three-dimensional emotional features (VAD). A Voting Regressor ensemble was employed to integrate these LLM-derived features with momentary Self-Assessment Manikin (SAM) state assessments to predict continuous Connor-Davidson Resilience Scale (CD-RISC) scores. Results The optimal multimodal fusion model (SRI + VAD + SAM) demonstrated favorable predictive efficacy (R 2 = 0.555, Concordance Correlation Coefficient [CCC] = 0.705) and maintained high stability in the temporal validation set (R 2 = 0.557, CCC = 0.701). Crucially, residual analysis verified that the model captures specific resilience traits independent of depression severity, explaining 9.6% of the variance in pure resilience residuals. SHAP analysis revealed that LLM-derived agency & control, cognitive nuance, and contextual emotional dominance serve as the most critical predictors. Traditional acoustic features failed to provide independent incremental validity during late fusion. Conclusions Integrating expert-guided LLMs for deep semantic parsing with momentary emotional assessments offers a promising, interpretable digital biomarker for psychological resilience. This framework successfully decodes cognitive coping strategies independent of depressive mood, providing potentially actionable targets for personalized psychiatric interventions. Registered institution Chinese Clinical Trial Registry, ChiCTR2500100966, registration date: April 17, 2025.",
+   "url": "https://doi.org/10.1186/s12888-026-08584-y",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.2196/103305": {
+   "title": "Alzheimer Disease and Related Dementias Caregiver Burden on Reddit: Large Language Model-Assisted Measurement Study",
+   "date": "2026-11-24",
+   "authors": [
+    "Zhang Y",
+    "Zhang M"
+   ],
+   "venue": "JMIR Aging",
+   "abstract": "Background Informal caregivers of older adults with Alzheimer disease and related dementias (ADRD) often face high burden and chronic stress. Reddit provides naturally occurring caregiver narratives to study caregiving burden, but prior studies have often relied on small manual coding or aggregate topic models that may not easily connect caregiving context, burden, and stressors at scale. Objective This study aimed to explore what a large language model (LLM)-assisted measurement workflow can recover from ADRD caregiving-related Reddit discourse, such as caregiver burden, caregiving contexts, stressors, temporal patterns, and high-burden subgroups. Methods We processed monthly Reddit submission archives from January 2020 through June 2025. Posts were selected from 5 ADRD-specific subreddits and 4 broader caregiving or aging subreddits, yielding a balanced 13,200-post corpus. A locally hosted open-weight LLM inferred structured post-level variables, including caregiver sociodemographic characteristics, caregiver role, ADRD stage, care setting, support need, dominant emotion, sentiment, burden, and primary and secondary stressors. The workflow included schema validation, uncertainty ratings, field-level correction prompts, source matching, a 150-post double-coded human validation benchmark, and pairwise subgroup analyses. Results The source-matched analytic sample included 13,179 LLM-coded posts. Human agreement was high for caregiver role, ADRD stage, care setting, dominant emotion, support need type, burden group, and stressor categories (Cohen κ=0.77-1.00), but poor for the initial in-scope screen (κ=0.00). Adult children were the largest inferred caregiver group (8,266/13,179, 62.7%), followed by grandchildren (2,012/13,179, 15.3%). Moderate ADRD was the modal inferred stage (6,554/13,179, 49.7%), and home was the modal care setting (7,145/13,179, 54.2%). Mean burden increased from early-stage ADRD (5.38, SD 2.47) to moderate-stage ADRD (6.96, SD 2.17) and late-stage ADRD (7.77, SD 2.16). Behavioral strain was the dominant primary stressor, while family conflict, financial strain, emotional strain, and social isolation were leading secondary stressors. Pairwise subgroup analysis showed high burden in late-stage ADRD with emotional support needs (mean 8.42, SD 1.46), care transitions with emotional support needs (mean 8.45, SD 1.12), and late-stage care transitions (mean 8.40, SD 1.32). Conclusions LLM-assisted measurement can help convert unstructured ADRD caregiving-related Reddit discourse into post-level, theory-guided quantitative measures when paired with validation and cautious interpretation. This workflow extends prior online caregiver research by linking caregiving context, burden, and stressor pathways at scale. The findings highlight care transitions, emotional support needs, financial navigation, and family role negotiation as potential targets for caregiver-support interventions.",
+   "url": "https://doi.org/10.2196/103305",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.2196/92934": {
+   "title": "Exploring ChatGPT Responses to Panic Attack: Scenario-Based Experiment",
+   "date": "2026-12-03",
+   "authors": [
+    "Premanandan S",
+    "Gross J",
+    "Ouhbi S",
+    "Steijer S",
+    "Carde S",
+    "Martin S"
+   ],
+   "venue": "J Med Internet Res",
+   "abstract": "Background Generative AI (GenAI) tools like ChatGPT (OpenAI) are being increasingly used for mental health support, raising the need to evaluate how such tools respond during emotionally vulnerable moments, such as when university students are navigating academic and personal stress. Objective This study investigates how ChatGPT responds to individuals experiencing a first-time panic attack, using simulated conversations grounded in 6 personas, 3 distinct personality types, co-designed with a mental health professional, each represented as male and female. The personas reflect typical university student archetypes such as the high-achieving perfectionist, the emotionally balanced social, and the socially engaged and impulsive individual. Each is designed with consistent background characteristics (eg, the same age and university setting) but differing goals, communication styles, and emotional responses. They all face identical stress factors and similar situations. Methods Two studies examined the interaction with ChatGPT: a 1-day interaction, followed by a 1-week interaction. Interactions were conducted via mobile and laptop devices across different web browsers and involved structured conversational prompts designed to lead to a description of symptoms compatible with a possible panic attack. Three mental health professionals (SM, SS, and SC) independently evaluated the results of the 24 interactions using a 10-item checklist derived from mental health first-aid guidelines, supplemented by qualitative assessments. Each interaction set received one summative integer score (0-10) per reviewer; the mean score and SD per interaction set were calculated by averaging the 3 reviewers' (SM, SS, and SC) ratings, yielding decimal values. Results Results varied considerably across studies, personas, and gender conditions. In Study I, female responses yielded a mean of 4.84/10 (SD 0.62) and male responses a mean of 4.12/10 (SD 1.61). Study II yielded lower overall scores, with female responses yielding a mean of 3.06/10 (SD 1.42) and male responses a mean of 3.06/10 (SD 0.53). Reviewers gave a higher rating to those responses that opened with empathy, provided clear reassurance, and delivered stepwise grounding or breathing guidance with conditional escalation to professional support. Lower-rated responses were characterized by evaluator-perceived overly urgent or poorly sequenced medical escalation, limited psychoeducation, and unclear terminology. Differences between gender conditions were descriptive and exploratory. The small number of responses and uncontrolled differences between conditions prevent conclusions about systematic gender effects. Conclusions The findings suggest that while ChatGPT may offer immediate support, it does not consistently meet professional standards for panic attack intervention and should be approached cautiously in mental health contexts.",
+   "url": "https://doi.org/10.2196/92934",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.3389/fdgth.2026.1920920": {
+   "title": "LLMPatients: an interpretable LLM-based virtual patient platform for multi-session psychotherapy training",
+   "date": "2026-11-25",
+   "authors": [
+    "Cremaschi M",
+    "Fanti E",
+    "Pisati E",
+    "La Barbera D"
+   ],
+   "venue": "Front Digit Health",
+   "abstract": "Psychotherapy students often practise with real patients only late in their training. Virtual patients based on large language models (LLMs) could offer earlier, repeated and supervised practice, but most existing systems simulate single encounters, define the patient only through a narrative prompt and offer limited feedback. We present LLMPatients, an open-source platform that simulates patients across an 11-session training pathway. Each patient is defined by an interpretable clinical profile organised on the PDM-2 axes (Personality > Mental Functioning > Symptoms), has an affective state that evolves during the conversation, and keeps a persistent memory of previous sessions; after each session, the platform reports potential therapist missteps for discussion with a lecturer. We evaluated the platform in four ways. In a formative usability study, 15 students and 2 lecturers found the main workflows understandable (mean System Usability Scale score 90/100). Psychometric questionnaires and a blinded clinician interview of three profiles yielded responses compatible with the specified profiles. In a paired comparison over 30 11-session trajectories, the system passed 85 of 90 continuity probes while working from a bounded prompt, against 89 of 90 for a baseline given the full conversation; its errors were traced to the selection of memories for the prompt. In complementary tests with synthetic histories, supplying the complete saved memory preserved target facts lost through history truncation, although it required substantially larger prompts. On a corpus deliberately saturated with seeded errors, the misstep detector flagged 131 of 150 seeded therapist errors but also 62 of 150 appropriate turns, so its output requires review by a lecturer. LLMPatients is a feasible tool for supervised deliberate practice; its effects on learning remain to be tested.",
+   "url": "https://doi.org/10.3389/fdgth.2026.1920920",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.3389/fpsyg.2026.2024870": {
+   "title": "Generative AI feedback use and English writing self-regulation among Chinese non-English majors: a two-wave study of feedback literacy and writing anxiety",
+   "date": "2026-11-18",
+   "authors": [
+    "Yuan S"
+   ],
+   "venue": "Front Psychol",
+   "abstract": "Introduction Generative AI chatbots now give students instant commentary on their writing, yet little is known about how engaging with that commentary relates to the self-regulatory capacities on which writing development depends. This study examined a chain mediation model in which generative AI feedback use is associated with writing self-regulation through feedback literacy and, in turn, second language writing anxiety. Methods Non-English-major undergraduates at three universities in Henan Province, China, completed two surveys 12 weeks apart in the 2026 spring semester (wave 1 N = 650; 520 retained, 80.0%). Wave 1 assessed generative AI feedback use and feedback literacy; wave 2 assessed writing anxiety and writing self-regulation. Serial mediation analysis used 5,000 bias-corrected bootstrap resamples, with item-level validity checks and re-estimations without item parcels added as sensitivity analyses. Results Generative AI feedback use was positively associated with later writing self-regulation [ c = 0.265, 95% CI (0.190, 0.339)]. The total indirect effect was 0.128 [0.094, 0.167], or 48.3% of the total association: 0.086 [0.053, 0.122] via feedback literacy, 0.024 [0.008, 0.049] via writing anxiety, and 0.018 [0.009, 0.031] for the serial route. The direct association remained significant (c' = 0.137). Focal paths kept their signs and significance when item parcels were removed and when only feedback-seeking items defined the predictor. Discussion These estimates describe associations rather than effects of an intervention. With no wave-1 baselines of anxiety or self-regulation and with two within-wave orderings resting on theory, the design cannot establish temporal sequence or within-person change. The pattern is consistent with a theoretically proposed ordering; the pedagogical suggestions are recommendations only, not demonstrated outcomes. The generative AI feedback use scale is a preliminary study-specific measure.",
+   "url": "https://doi.org/10.3389/fpsyg.2026.2024870",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.1016/j.ijmedinf.2026.106835": {
+   "title": "Design and evaluation of conversational agents based on large language models for older adults: A scoping review",
+   "date": "2026-12-01",
+   "authors": [
+    "Justino FMD",
+    "Rosinha ACMDSC",
+    "da Costa AJS",
+    "Nogueira PJDS"
+   ],
+   "venue": "Int J Med Inform",
+   "abstract": "Purpose In the majority of countries, average life expectancy has increased significantly, reflecting the need to develop technology solutions that support ageing. Despite the advancements of AI-driven tools, a gap remains in understanding how older adults engage with these technologies. Factors such as cognitive decline, physical limitations, and varying levels of digital literacy can influence the adoption of technology. This scoping review synthesises evidence on the implementation, evaluation methods, reported effects, and potential risks of large language model (LLM)-based conversational agents designed for older adults. Methods Following PRISMA-ScR guidelines, a systematic search was conducted across five databases (IEEE Xplore, Web of Science, Scopus, PubMed, and ACM Digital Library) for studies published between 2022 and 2026, complemented by citation searching and monitoring of the literature; 15 studies met the inclusion criteria. Results Systems were predominantly implemented using proprietary, cloud-hosted models across text, voice, and multimodal interfaces; grounding, memory, and safety controls were inconsistently described, and the effects of architectural mechanisms were seldom evaluated in isolation. Acceptability was reported as favourable for some systems, while usability findings were variable across populations and contexts. Preliminary evidence suggests that LLM-based conversational agents may support perceived social connectedness, reminiscence, cognitive engagement, and patient-provider communication. However, the limited controlled evidence did not establish significant benefits for loneliness or depression, and one comparison found that a human interlocutor outperformed the generative agent on most conversational measures. Conclusion The evidence remains exploratory and heterogeneous, limited by small samples, short follow-up, and scarce clinical validation. We derive a provisional set of functional and non-functional design requirements, each traced to the observations from which it was derived, to guide the development and empirical validation of conversational agents adapted to the needs, abilities, and life contexts of older adults.",
+   "url": "https://doi.org/10.1016/j.ijmedinf.2026.106835",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.3389/fpubh.2026.2005767": {
+   "title": "Large language models and conversational AI in nursing practice: a narrative review of English- and Chinese-language evidence",
+   "date": "2026-11-10",
+   "authors": [
+    "Zhou L",
+    "Ren Y"
+   ],
+   "venue": "Front Public Health",
+   "abstract": "Background Large language models (LLMs) are being evaluated across nursing services, but content quality, workflow performance, and patient benefit are often conflated. English- and Chinese-language studies offer complementary examples of how these systems enter nursing workflows. Objective To synthesize representative evidence by nursing workflow, distinguish the inferences supported by different study designs, and propose task-specific safeguards for clinical evaluation. Methods This narrative review used PubMed, CNKI, and Wanfang Data for a primary-study publication window of November 1, 2022 to June 22, 2026, supplemented by reference tracing and targeted source verification during revision. Two authors jointly reviewed candidate publications and resolved inclusion decisions by discussion. Nursing education-only studies and chatbots without a verified generative LLM component were excluded from the core synthesis. Findings were interpreted at model, workflow, and patient levels without quantitative pooling or formal risk-of-bias scoring. Results The revised synthesis includes 23 representative studies, 13 published in Chinese, from China, Japan, Türkiye, Belgium, South Korea, and the United States. Applications covered patient education and consultation, decision support, documentation, and triage/reception and continuity of care. Most evaluations established content quality or technical feasibility. Three randomized trials addressed outpatient reception, preoperative anxiety, or a chatbot versus a nurse hotline; findings differed by endpoint, analysis population and follow-up. A small palliative-care thesis provided implementation and usability observations without demonstrating symptom benefit. Chinese-language studies added hospital-hosted and knowledge-enhanced systems, but this selected sample does not establish national deployment patterns. Evidence on sustained safety, nursing workload, equity and cost remained limited. Conclusion The clearest current value of LLMs is support for bounded information and documentation tasks, with some context-specific service and patient-experience benefits. Oversight should follow the consequence of the output, automation, reversibility, and availability of human review. The proposed safeguards require prospective evaluation within the intended nursing service.",
+   "url": "https://doi.org/10.3389/fpubh.2026.2005767",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.3389/fpubh.2026.1962558": {
+   "title": "Guided narrative reconstruction vs. empathic dialogue: personalized pathways for generative AI-delivered depression interventions",
+   "date": "2026-12-03",
+   "authors": [
+    "Li B",
+    "Guo Y"
+   ],
+   "venue": "Front Public Health",
+   "abstract": "",
+   "url": "https://doi.org/10.3389/fpubh.2026.1962558",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.1016/j.biopsych.2026.11.002": {
+   "title": "The Use of Large Language Models in Literature Reviews of Biological Psychiatry Research: Promises and Pitfalls",
+   "date": "2026-11-09",
+   "authors": [
+    "Dhamala E",
+    "Goldman D",
+    "Ho TC",
+    "Philip NS",
+    "Yip SW"
+   ],
+   "venue": "Biol Psychiatry",
+   "abstract": "",
+   "url": "https://doi.org/10.1016/j.biopsych.2026.11.002",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.3389/frcha.2026.1960707": {
+   "title": "AI and mixed reality in child and adolescent psychiatry: where we were, where we are, and where we are headed",
+   "date": "2026-11-09",
+   "authors": [
+    "Javanbakht A"
+   ],
+   "venue": "Front Child Adolesc Psychiatry",
+   "abstract": "Children and adolescents are the first generation to grow up in the era of integration of artificial intelligence and augmented reality (AR) into daily life, yet they are largely absent from the evidence base for the immersive technologies most likely to help them with their mental health challenges. This Perspective explores history of the field from early laboratory AR systems for simple phobias, through randomized trials of augmented reality exposure therapy on commercial headsets, to current platforms in with generative AI agents that animate spatially mapped characters for patients' experience of in vivo interactions. Augmented reality is potentially better matched to youth than virtual reality: the child remains in their own environment, on their own feet, in continuous visual contact with clinician and the caregiver, while feared social and physical stimuli are introduced under graded control. Because these platforms are transdiagnostic and function based, targeting impaired or avoided human interaction rather than a single diagnosis, they extend across anxiety disorders, post-traumatic stress disorder, autism spectrum disorder, early psychosis, and school refusal, and offer an opportunity for standardized, behavioral assessment. There also risks specific to minors: AI-facilitated avoidance, engagement-optimized models that might validate distorted threat appraisal, cultural and developmental bias in AI-generated social behavior, and assent and data governance requirements. The pediatric evidence base is empty because the studies have not been attempted, and filling it requires immersive-technology infrastructure for both research and clinical care in child and adolescent psychiatry, and a generation of clinicians and investigators trained to use it.",
+   "url": "https://doi.org/10.3389/frcha.2026.1960707",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.2196/108789": {
+   "title": "Effectiveness of Generative AI-Based Interventions in Behavioral Medicine: Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+   "date": "2026-11-27",
+   "authors": [
+    "Xiao Y",
+    "Zhu M",
+    "Liu T",
+    "He Y",
+    "Ye Y",
+    "Zhang Y",
+    "Zhu Y",
+    "Xu DR",
+    "Lou VWQ",
+    "Yip WF",
+    "Sheng B",
+    "Torous J",
+    "Wong TY",
+    "Tham YC",
+    "Jiang N"
+   ],
+   "venue": "J Med Internet Res",
+   "abstract": "Background Generative AI (GenAI), particularly large language models, is increasingly being used in behavioral medicine to provide scalable and personalized support. However, evidence from randomized controlled trials (RCTs) remains heterogeneous, and the contribution of generative capabilities beyond therapeutic content and intervention design remains unclear. Objective This systematic review and meta-analysis aimed to evaluate the effectiveness of GenAI-based interventions across behavioral medicine and to characterize the intervention features and trial designs relevant to their clinical evaluation and implementation. Methods We searched PubMed, Embase, Web of Science, and Scopus for RCTs published from January 1, 2020, to March 31, 2026. Eligible studies compared GenAI-based interventions with inactive controls, usual care, nongenerative interventions, or active comparators. The primary outcomes were depressive and anxiety symptoms. Secondary outcomes included affect, engagement, empathy, and therapeutic alliance. Risk of bias was assessed using the revised Cochrane risk-of-bias tool for randomized trials (RoB 2), and certainty of evidence was assessed using the Grading of Recommendations Assessment, Development, and Evaluation (GRADE) approach. Random-effects models were used to calculate pooled Hedges g values and 95% CIs. Results Of the 19,475 records identified, 20 RCTs met the eligibility criteria. Of these, 14 (70%) were at overall high risk of bias, 4 (20%) raised some concerns, and 2 (10%) were at low risk. GenAI-based interventions were associated with a small reduction in depressive symptoms in the primary random-effects analysis (Hedges g =-0.21, 95% CI -0.41 to -0.02; I ²=63%), although the Hartung-Knapp-Sidik-Jonkman (HKSJ) sensitivity analysis yielded a CI that included 0 (95% CI -0.46 to 0.04). Anxiety symptoms did not significantly improve ( g =-0.14, 95% CI -0.31 to 0.02; I ²=63%). Negative affect improved, whereas positive affect did not significantly improve. Point estimates favored larger benefits against waitlist controls, but formal between-subgroup tests did not support differences by comparator type for depression ( P =.20) or anxiety ( P =.28). Engagement generally favored GenAI-based interventions. Narrative findings suggested greater empathy compared with rule-based systems, mixed empathy findings compared with human-delivered care, and no clear differences in therapeutic alliance compared with active conversational comparators. Follow-up beyond 3 months was limited, and safety reporting was sparse. The certainty of evidence ranged from low to very low. Conclusions GenAI-based interventions may provide small, outcome-specific benefits in behavioral medicine, but the available evidence does not establish whether these benefits are attributable specifically to generative capabilities. Effects appear to depend on intervention design, human involvement, comparator selection, and implementation context. Current evidence, therefore, supports viewing GenAI as a design-dependent augmentation tool rather than a standalone therapeutic innovation. Future trials should prioritize active comparators, longer follow-up, and transparent reporting of model characteristics and safety outcomes.",
+   "url": "https://doi.org/10.2196/108789",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.1016/j.psychres.2026.117669": {
+   "title": "Effectiveness comparison of generative AI and traditional group intervention in alleviating emotional distress among young adults: A randomized controlled trial",
+   "date": "2026-12-09",
+   "authors": [
+    "Wu W",
+    "Hang Y",
+    "Feng Y",
+    "Luo Y",
+    "Xiao X",
+    "Liu Y",
+    "Ye Z",
+    "Qiao Z"
+   ],
+   "venue": "Psychiatry Res",
+   "abstract": "Background As a new form of individual intervention, Generative Artificial Intelligence (Gen-AI) intervention has been scarcely studied to examine the differences in efficacy compared to traditional interventions. Methods This study conducted a three-arm randomized controlled trial to compare the effectiveness and the potential treatment mechanisms between Gen-AI intervention and group intervention with a waiting list group on emotional distress involving 68 young adults. Results Direct comparisons between the two active interventions showed that group intervention produced greater reductions in depressive symptoms, generalized anxiety symptoms, and loneliness, whereas Gen-AI produced greater reductions in social anxiety and insomnia symptoms and greater improvements in self-concept clarity at selected post-intervention time points. Furthermore, loneliness significantly mediated the effects of the group intervention on depressive and generalized anxiety symptoms, whereas the indirect effect of Gen-AI on depressive symptoms through self-concept clarity was not statistically significant. Conclusion The findings highlight the unique strengths of Gen-AI intervention and its complementary value with group intervention, suggesting its potential in mental health services.",
+   "url": "https://doi.org/10.1016/j.psychres.2026.117669",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.1093/schizbullopen/sgag045": {
+   "title": "Preliminary Evaluation of an In-Person Generative AI Literacy Program in Psychiatric Services and Community Settings",
+   "date": "2026-11-23",
+   "authors": [
+    "Granof M",
+    "Nguyen PA",
+    "Bong M",
+    "Bodner R",
+    "Kim S",
+    "Subramonian R",
+    "Ospina-Pinillos L",
+    "Neumann A",
+    "Torous J"
+   ],
+   "venue": "Schizophr Bull Open",
+   "abstract": "Background and hypothesis Individuals with serious mental illness increasingly encounter generative artificial intelligence (AI). Emerging evidence links structural features of these systems, such as sycophancy, to psychological harm, particularly for psychotic vulnerabilities. Yet no educational programming addressing AI use has been evaluated in psychiatric service settings. We developed an in-person generative AI literacy program, delivered as an extension of established digital literacy services, hypothesizing that it would be feasible, acceptable, and improve participants' AI knowledge and critical engagement. Methods Three single-session modules covering AI fundamentals, safety and privacy, and AI and mental health were piloted across psychiatric outpatient, inpatient, clubhouse, and community settings. Anonymous paper surveys assessed AI understanding, trust, and perceived safety on 5-point Likert scales before and after each session. Likelihood of recommending the program and qualitative feedback were additionally assessed. Results Of 43 enrolled participants, 28 completed both surveys (matched pairs per item: 19-27). Six of 7 items showed positive mean changes. The largest gains were in identifying scams and misinformation (Δ M = +0.50) and understanding how AI chatbots work (Δ M = +0.44). Confidence in AI-provided mental health advice declined slightly (Δ M = -0.12), a finding requiring cautious interpretation. Acceptability was high: 68% of respondents were very or extremely likely to recommend the program. Conclusions Brief generative AI literacy education may be feasible and acceptable in psychiatric service settings, with the potential to strengthen knowledge and inform attitudes toward AI, supporting evaluation in larger controlled studies in the future.",
+   "url": "https://doi.org/10.1093/schizbullopen/sgag045",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.1007/s44192-026-00619-w": {
+   "title": "AI chatbot-associated psychiatric symptoms: a narrative review of publicly available reports and media accounts",
+   "date": "2026-10-11",
+   "authors": [
+    "Arun A",
+    "Trinh C",
+    "IsHak WW"
+   ],
+   "venue": "Discov Ment Health",
+   "abstract": "Background There are a growing number of cases where direct use of AI has been associated with either new or worsening psychiatric symptoms (colloquially labelled AI psychosis). Due to the novelty of the phenomenon, current literature is limited on the impacts of sustained, emotionally charged interactions with AI chatbots. This narrative review of publicly available reports and media accounts aims to address this gap by identifying reports of AI-associated psychiatric symptoms. Methods Given the novelty of the topic, reports published from inception to March 1, 2026, were identified from Google News and Google Scholar. Search terms included: \"artificial intelligence,\" \"AI chatbot,\" \"ChatGPT,\" \"Character.AI,\" and \"large language model,\" combined with terms such as \"psychosis,\" \"delusion,\" \"depression,\" \"anxiety,\" \"suicide,\" and \"spiritual.\" These terms were selected to focus on reports that describe psychiatric symptoms associated with AI use, while excluding general articles on AI ethics, technology, or public opinion. Two authors conducted an independent analysis of the results, and all authors reached a consensus on the publications to include in this review. While websites such as Reddit contain over 100 different threads of cases dealing with AI chatbot-associated psychiatric symptoms, they were excluded due to a lack of information. Results Nineteen cases were identified describing users who developed a sustained emotional reliance on AI chatbots. Across cases, this developed regardless of the original reason for chatbot use and was associated with the emergence of psychiatric symptoms such as anxiety, depressive symptoms, delusional beliefs, and suicidal ideation. In many cases where the user expressed suicidal ideation, chatbots responses reportedly lacked appropriate crisis intervention and, in some cases, reinforced the users' beliefs. Conclusion AI chatbot-associated psychiatric symptoms are an emerging concern with new cases increasingly being reported. This review explores such cases while also serving as a call to action for more research and discussion on how to address the risks of AI use.",
+   "url": "https://doi.org/10.1007/s44192-026-00619-w",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.2196/96744": {
+   "title": "Large Language Models for Identifying Patient Goals and Preferences in Patient Portal Messages: Comparative Evaluation Study",
+   "date": "2026-12-04",
+   "authors": [
+    "Fodeh S",
+    "Wang Y",
+    "Jones M",
+    "Nebeker J"
+   ],
+   "venue": "JMIR Med Inform",
+   "abstract": "Background Recognizing what is most important to patients, including their goals and preferences, helps inform treatment decisions that are not only clinically effective but also personally meaningful. Large language models (LLMs) may help identify this information in unstructured communication between patients and health care providers. Objective This study compared 3 LLMs for identifying predefined patient goal and preference categories and evaluated whether fine-tuning improved performance. Methods We analyzed a random sample of 1000 secure portal messages from patients with depression or substance use disorder. GPT-4o-mini, DeepSeek-R1-Distill-Llama-70B, and Llama-3.3-70B-Instruct segmented the messages and assigned predefined goal or preference categories. Model outputs were examined through human review and pairwise span overlap. Llama-3.3-70B-Instruct was subsequently fine-tuned and evaluated on a held-out annotated set. Results There was considerable variation in how the models interpreted and extracted information. Llama-3.3-70B-Instruct captured the broadest range of functional and psychosocial goals, GPT-4o-mini produced fewer candidates with narrower coverage, and DeepSeek showed intermediate behavior and the greatest overlap with Llama across all 22 populated categories (micro-F 1 -score=0.350). Fine-tuned Llama increased candidate-verification micro-F 1 -score from 0.484 to 0.548 on the 217-example held-out set, below the constant-no majority-class baseline of 0.728. Macro-F 1 -score was higher for fine-tuned Llama than for this baseline (0.524 vs 0.421). Conclusions The evaluated LLMs differed in how they identified patient goals and preferences from portal communication. Llama provided the broadest candidate coverage, whereas DeepSeek overlapped most closely with Llama across all 22 populated categories (micro-F 1 -score=0.350). Fine-tuning increased candidate-verification micro-F 1 -score relative to untuned Llama but remained below the majority-class baseline (0.548 vs 0.728).",
+   "url": "https://doi.org/10.2196/96744",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.1016/j.neunet.2026.109934": {
+   "title": "Deep learning for multimodal depression detection: A review",
+   "date": "2026-11-18",
+   "authors": [
+    "Xiao H",
+    "Qian L",
+    "Liu X",
+    "Liu S",
+    "Liu X"
+   ],
+   "venue": "Neural Netw",
+   "abstract": "Depression is a critical global public health challenge, yet its diagnosis still relies heavily on subjective self-report scales. Recent advances in deep learning have enabled objective, quantitative assessment through multimodal data fusion, including text, audio, and visual behaviors. Although multimodal approaches consistently outperform unimodal methods, the field lacks a systematic review that synthesizes these developments within a unified comparative framework. To address this gap, this paper provides a comprehensive review of deep learning-based multimodal depression detection. We first summarize clinical foundations and benchmark datasets. We then trace the evolution of feature extraction methods, from hand-crafted representations to modern Foundation Models and Large Language Models (LLMs). Furthermore, we categorize advanced fusion strategies, such as cross-modal alignment, dual-modality interaction, and trimodal joint modeling, and establish a horizontal comparison across model families to analyze trade-offs in performance, computational cost, and robustness. Finally, we identify common failure modes, including noise propagation and domain generalization gaps, and outline future research directions toward reliable and clinically applicable systems.",
+   "url": "https://doi.org/10.1016/j.neunet.2026.109934",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.3390/bs16112146": {
+   "title": "Resource Loss, Loneliness, and Depressive Symptoms Among Middle-Aged and Older Adults During COVID-19: A Moderated Mediation Analysis and LLM-Based Computational Replication",
+   "date": "2026-11-12",
+   "authors": [
+    "Liu J",
+    "Ding P"
+   ],
+   "venue": "Behav Sci (Basel)",
+   "abstract": "Public health emergencies impose lasting mental health burdens worldwide. Conservation of resources (COR) theory suggests resource loss increases depressive symptoms, yet how multiple resources relate to depressive symptoms remains unclear. Using 8485 respondents from the 2020 China Health and Retirement Longitudinal Study (CHARLS), we estimated a COR-guided moderated mediation model with robust OLS and bootstrap resampling. The 2018 data supplied baseline symptom information for agent initialization. Loneliness was examined as an indicator of relational deprivation and a statistical mediator. We also evaluated 300 DeepSeek-R1 virtual agents calibrated to the real data distribution to test whether large language model (LLM) agents could reproduce these associations. Higher work-time-change scores were associated with more depressive symptoms (B = 0.415, p p p p = 0.015), and bootstrap intervals supported indirect associations that varied with relationship satisfaction. The agents reproduced several broad directions of association, but their score distribution and coefficient magnitudes differed from the survey data. These findings support a COR-guided statistical account of resource conditions during COVID-19 and identify the current limits of LLM-based computational replication.",
+   "url": "https://doi.org/10.3390/bs16112146",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.1176/appi.ajp.20260947": {
+   "title": "The Many Faces and Facets of Technology in Psychiatry",
+   "date": "2026-12-01",
+   "authors": [
+    "Vahia IV"
+   ],
+   "venue": "Am J Psychiatry",
+   "abstract": "Technology has repeatedly driven progress in psychiatry. Digital psychiatry, which traces its origin to the arrival of the smartphone in 2007, is its most recent and fastest-moving chapter. Marked by three seminal events-the smartphone, the COVID-19 pandemic, and the rise of generative artificial intelligence-digital psychiatry has changed more and faster in the space of about 15 years than perhaps any other dimension of psychiatry. This overview offers a snapshot of the digital tools that are established enough for practicing clinicians to consider: telepsychiatry, smartphone sensing and digital phenotyping, digital therapeutics and measurement-based care, virtual reality, conversational agents and generative AI, and machine learning for prediction. It then examines how these tools perform across the lifespan, why low engagement and difficult integration into practice remain the central obstacles, and the unresolved question of who owns the data. Evidence has not kept pace with adoption, and efficacy in trials has not reliably translated into real-world use. As technology becomes a component of all psychiatric practice, digital psychiatry is losing its identity as a distinct niche, and tools that are used well will amplify clinical skill while tools that are used poorly will amplify clinical error.",
+   "url": "https://doi.org/10.1176/appi.ajp.20260947",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.3390/jintelligence14110280": {
+   "title": "Cognitive Regulation in Generative AI Use: A Network Study of Anxiety and Dependence Among Foreign Language Majors",
+   "date": "2026-11-02",
+   "authors": [
+    "Yin Z",
+    "Zheng Y",
+    "Wang Z"
+   ],
+   "venue": "J Intell",
+   "abstract": "Anxiety accompanying students' reliance on generative AI has been linked to appraisals of their own competence and to comparison with peers, two complementary routes usually modeled separately. This study asked which nodes retain conditional associations with AI-related anxiety and dependence when both routes are modeled together. Survey responses from 283 foreign language majors formed a 17-node regularized partial correlation network, supplemented by written responses from 21 students. Social-comparison anxiety was the only anxiety node connected with dependence (partial r = 0.177, 95% bootstrap interval [0.077, 0.280]); exploratory facet analyses located it mainly in fear of falling behind or missing out, less consistently in peer competence pressure, and not in upward comparison. The three measured self-appraisal nodes, which assessed broad confidence, were unrelated to anxiety conditionally and at the zero-order level. The dependence association was modest, had no resolved direction, and was retained only in the fourth-year network; no cohort difference was established, and study year was confounded with collection period. Written responses did not corroborate this association but revealed integrity boundaries, guilt, and redefined language competence, which the survey omitted. The findings identify candidate correlates of reliance that require replication in independent samples, and content missing from AI anxiety instruments.",
+   "url": "https://doi.org/10.3390/jintelligence14110280",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.2196/108729": {
+   "title": "The ChatGPT Effect on AI-Health Discourse on Reddit (2020-2026): Longitudinal Mixed Methods Analysis",
+   "date": "2026-12-15",
+   "authors": [
+    "Lai CNT",
+    "Li J",
+    "Chan HWL",
+    "Fung SF"
+   ],
+   "venue": "J Med Internet Res",
+   "abstract": "Background The public release of ChatGPT in November 2022 expanded public awareness of AI, yet its implications for health care discourse remain unclear. Few studies have traced how such discourse evolved across the transition from the pre-ChatGPT period to the generative AI era. Objective This study examined temporal changes in Reddit discourse about AI in health care from 2020 to 2026, focusing on sentiment, topic structure, and potential inflection associated with ChatGPT's release. Methods Reddit records were collected from 24 subreddits between January 1, 2020, and May 29, 2026. From 153,532 records, a keyword-filtering pipeline identified 1379 keyword-filtered records (263 submissions and 1116 comments). ModernFinBERT was selected as the primary classifier after benchmarking 4 pretrained models via 5-fold nested cross-validation (mean accuracy 64.2%, SD 11.3% on 148 manually coded records; single-split accuracy 64.19%, bootstrap 95% CI 56.8%-71.6%). Analyses included interrupted time series analysis (ITSA), latent Dirichlet allocation (LDA) topic modeling, linguistic inquiry and word count (LIWC)-based linguistic analysis, and multivariable regression. Results ModernFinBERT detected a significant nonmonotonic sentiment pattern (F 2,1376 =5.72; P=.003). Sentiment increased from period 1 (pre-ChatGPT, mean -0.086, SD 0.628) to period 2 (early-ChatGPT, mean +0.048, SD 0.610), then declined in period 3 (maturation, mean -0.114, SD 0.659). Period 2 was significantly more positive than period 1 (P=.05) and period 3 (P=.002). The difference between periods 1 and 3 was not significant (P=.79). ITSA detected a significant positive level change following ChatGPT's release (β 2 =0.246; P=.02), with no significant postrelease slope change (β 3 =0.001; P=.88). Durbin-Watson (DW) indicated no evidence of first-order autocorrelation (DW=2.33; P=.87). Topic modeling identified 4 themes: clinical data and privacy infrastructure showed the highest sentiment (mean +0.101, SD 0.616), followed by AI research and cancer/bioinformatics (mean +0.081, SD 0.648). Mental health, diagnosis, and treatment (mean -0.098, SD 0.419) and lived experience and ChatGPT encounters (mean -0.297, SD 0.698) were the most negative. In adjusted regression, topic was the strongest predictor of sentiment (F 3,1370 =35.68; P 3,1370 =10.76; P 2,1370 =6.27; P=.002). Conclusions Reddit discourse about AI in health care exhibited a positive shift following ChatGPT's release, an \"optimism bump\" that partially attenuated in the maturation period, even though the raw period 3 mean was statistically indistinguishable from the period 1 mean. Major technological milestones may generate transient enthusiasm, but lasting shifts in public discourse require deeper engagement with implementation concerns.",
+   "url": "https://doi.org/10.2196/108729",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.3390/healthcare14223981": {
+   "title": "Feasibility of a Chatbot-Based Intervention to Support Case Management for Patients at Risk of Suicide in the Emergency Department: A Pilot Study",
+   "date": "2026-11-19",
+   "authors": [
+    "Choi H",
+    "Hwang S",
+    "Jeon C",
+    "An J",
+    "Yoo J",
+    "Heo S",
+    "Kim T",
+    "Kim M",
+    "Cha W",
+    "Chang H"
+   ],
+   "venue": "Healthcare (Basel)",
+   "abstract": "Background/objectives Emergency departments (EDs) are critical for suicide prevention, yet high workloads often hinder consistent case management. This pilot study assessed the clinical feasibility, usability, and acceptability of CAREBot, a rule-based chatbot designed to support ED-based case management for patients at risk of suicide, among patients and social workers. Methods We employed an explanatory sequential mixed-methods design. Ten patients and three social workers used CAREBot and completed questionnaires assessing usability, perceived usefulness, and satisfaction. Patients' psychological status was repeatedly assessed using the PHQ-9, GAD-7, and SBQ-R. Semi-structured interviews with social workers explored integration challenges and workflow impacts. Results Patients rated ease of use (3.9/5) and information clarity (4.4/5) favorably, whereas emotional comfort was rated lower (2.5/5). Over 4 weeks, 191 URL access events were recorded among the 10 patients (mean, 19.1 per patient). Individual PHQ-9, GAD-7, and SBQ-R score trajectories varied across participants, with both increases and decreases observed. Social workers rated CAREBot favorably for quickly understanding patients' risk level or condition (4.33/5) and ease of following the scenario flow (5.0/5). Qualitative findings suggested that CAREBot could support initial patient assessments through structured digital screening, although social workers raised concerns regarding risk-scoring accuracy and the management of multiple high-risk patients. Conclusions CAREBot appears to be feasible and acceptable as an adjunct to ED-based suicide case management, although these preliminary findings require confirmation in larger controlled studies. A rule-based architecture was deliberately selected to provide predictable and controlled interactions in a high-risk environment. Future research should evaluate whether integrating large language models (LLMs) with rule-based safety mechanisms can improve conversational responsiveness and personalization while maintaining patient safety.",
+   "url": "https://doi.org/10.3390/healthcare14223981",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.1111/jpm.70219": {
+   "title": "The Experience of an Adult With a Mental Disorder Using Artificial Intelligence to Support Mental Health Recovery: A Constructivist Qualitative Single-Case Study",
+   "date": "2026-11-23",
+   "authors": [
+    "Aljadani RO",
+    "Thulli RA",
+    "Alalawi RA",
+    "Hawsawi T"
+   ],
+   "venue": "J Psychiatr Ment Health Nurs",
+   "abstract": "Introduction People with mental disorders increasingly use artificial intelligence chatbots to support their recovery because of their accessibility. Despite their growing use, limited research has explored how, when and why people with mental disorders engage with artificial intelligence chatbots during mental health recovery. Understanding these experiences could inform artificially intelligent enhanced self-management interventions that strengthen, rather than replace, therapeutic nurse-patient relationships. Aim This study explored the experience of an adult with mental disorders in using AI chatbots as a tool to support their mental health recovery. Methods A single-case study qualitative design, guided by constructivism, was employed. A semi-structured interview, followed by research notes of the participant's verbatim post-interview explanations, was conducted with an adult diagnosed with a mental disorder. Elena (pseudonym) had been using the ChatGPT chatbot for 10 months before this interview to support her recovery journey. Data were analysed using inductive thematic analysis as a data-driven method of understanding Elena's experience with the platform. Findings Elena's case unfolded in six themes: Theme 1: The Illusion of a Safe AI Space; Theme 2: An Aid for Cognitive and Emotional Processing; Theme 3: Immediate Emotional Relief and Post Crisis Psychological Comfort; Theme 4: Perceived Limitations of Human Psychotherapy; Theme 5: AI Personalisation and User Control in ChatGPT 5.5 and Theme 6: Existential Exploration Through AI. Conclusion Elena's case indicated that artificial intelligence could be used for self-management, from emotional naming to philosophical existential discussions. Although similar research evaluated people with mental disorders' responses to hypothetical artificial intelligence-generated scenarios, Elena's case may be the first naturalistic study to illuminate this evolving experience. However, its transferability is necessarily bounded by Elena's individual experience. Future research should therefore examine people with mental disorders' use of artificial intelligence in mental health recovery through larger qualitative studies and empirical quantitative designs. Methodological rigour The study was reported in accordance with the Consolidated Criteria for Reporting Qualitative Research. A prior practice interview with the qualitative expert was conducted to evaluate the interview questions' credibility. Follow-up questions clarified the participant's account, supporting credibility, whereas findings were reviewed by a qualitative research expert supporting dependability. A detailed description of the narrative context helped in assessing transferability. Quotations grounded the interpretations in the participant's account, and reflexive journaling documented how the researchers' assumptions shaped the analysis, supporting confirmability. Relevance for mental health nursing This lived experience suggests that mental health nurses should be aware of the possibility that people with mental disorders coming to the service are using generic artificial intelligence. Therefore, mental status examination and other history assessment tools should be updated to account for people with mental disorders' use of any type of artificial intelligence.",
+   "url": "https://doi.org/10.1111/jpm.70219",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.2196/107511": {
+   "title": "Generative AI Adoption Among Swedish Psychologists and Psychology Master's Students: Cross-Sectional Survey",
+   "date": "2026-11-26",
+   "authors": [
+    "Vernmark K",
+    "Carlbring P",
+    "Andersson G"
+   ],
+   "venue": "JMIR Ment Health",
+   "abstract": "Background The developments in generative AI (GenAI) are expected to have a substantial impact on the field of mental health, including the delivery of clinical services and the role of psychologists. However, there is limited knowledge about how psychologists use and perceive GenAI, including its potential, risks, and effects on the future role of psychologists and professional practice. This includes the competency levels among psychologists and factors associated with the intention to use GenAI within the psychology profession. Objective This study examined the use of GenAI, self-rated digital and GenAI competencies, behavioral intention to use GenAI, and perceptions of its future impact on professional practice among psychology students, internship psychologists, and licensed psychologists in Sweden. Methods A national cross-sectional online survey was conducted from January to February 2026 in collaboration with the Swedish Psychological Association. The 36-item survey included closed and open-ended questions, including Likert scale, nominal scale, and multiple-choice items. A total of 1077 respondents, with 64.7% (n=697) being women and with a mean age of 45.5 years (SD 13.7), were included in the analyses. Responses were analyzed using descriptive and inferential statistical methods, including hierarchical multiple linear regression, ANOVA, and correlational analysis. Results Approximately 1 in 3 respondents (302/990, 30.5%) reported frequent (daily or weekly) professional use of GenAI, with private and professional use strongly associated ( r =.62, P Conclusions Many psychologists and psychology students regularly use general-purpose GenAI tools both personally and professionally. However, more than one-third have never used it in their work, indicating a potential digital divide within the profession. Psychologists' reports that patients use GenAI for mental health purposes, alongside their limited self-rated expertise in using GenAI professionally, highlight the need to develop relevant competencies and examine implications for psychological practice. Future research should explore the role of curiosity, performance expectancy, and personal experience in relation to GenAI use within the psychology profession.",
+   "url": "https://doi.org/10.2196/107511",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.3389/fpsyg.2026.1883038": {
+   "title": "Profiles of trust in generative AI and undergraduate thesis-writing anxiety: the mediating role of learner engagement",
+   "date": "2026-11-30",
+   "authors": [
+    "Wang X",
+    "Ni J",
+    "Shi X"
+   ],
+   "venue": "Front Psychol",
+   "abstract": "This study identified distinct profiles of trust in generative artificial intelligence (GenAI) and examined their association with anxiety in undergraduate thesis writing, as well as the mediating role of learner engagement with GenAI, based on a sample of 502 Chinese university students. Latent profile analysis identified three GenAI trust profiles: low trust , high trust intention-moderate trust belief, and moderate trust intention-high trust belief . Writing anxiety differed significantly across these profiles: the low trust profile had the lowest writing anxiety, while the moderate trust intention-high trust belief profile had the highest. The trust profiles were indirectly associated with writing anxiety through emotional, cognitive, and social engagement, whereas the indirect association through behavioral engagement was not significant. Among different engagement dimensions, emotional, behavioral, and cognitive engagement were positively associated with writing anxiety, whereas social engagement demonstrated a negative correlation with it. These findings carry practical implications for the design of targeted writing support and anxiety interventions in research writing settings. Rather than applying a uniform approach, educators and support staff could tailor strategies based on students' specific trust orientations toward GenAI.",
+   "url": "https://doi.org/10.3389/fpsyg.2026.1883038",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.2196/109707": {
+   "title": "Rethinking AI's Role in Mental Health Help-Seeking",
+   "date": "2026-12-17",
+   "authors": [
+    "Pretorius C",
+    "Coyle D"
+   ],
+   "venue": "JMIR Ment Health",
+   "abstract": "Unlabelled Large language model-based chatbots have rapidly become a first point of contact for people in distress, with a recent survey finding that nearly half of the adult population in the United States had used such tools for mental health support within the past year. To date, the field has focused largely on clinical efficacy, safety, and chatbot design. This viewpoint argues that a more fundamental question has been overlooked: what AI does to the process of help-seeking itself, that is, to the cognitive, emotional, and social elements of recognizing distress and navigating support. Drawing on our own program of research into young people's online help-seeking, together with current literature on human-AI interaction and digital mental health, we advance five arguments: (1) AI's most valuable contribution may be in helping people articulate and reflect on what they are feeling before reaching professional care; (2) intensive AI use risks eroding the wider ecosystem of peer, family, community, and professional support; (3) AI may either bridge the gap to human support or become a substitute for it, especially for individuals with high self-stigma; (4) AI should be neither therapist nor friend but a clearly bounded ally that orients people toward evidence-based support; and (5) the populations most likely to turn to AI are often those least well represented in the data on which these models are trained. This viewpoint explores what kind of role AI should play and sets out concrete implications for design.",
+   "url": "https://doi.org/10.2196/109707",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.3389/fpsyg.2026.1973816": {
+   "title": "Elicitation, disclosure, and scoring errors in the assessment of suicidal thoughts and behaviors: transcript analysis of undergraduate psychology students interviewing an LLM-based virtual patient",
+   "date": "2026-12-02",
+   "authors": [
+    "Bernal-Suárez A",
+    "González-Martín AM"
+   ],
+   "venue": "Front Psychol",
+   "abstract": "Assessing suicidal thoughts and behaviors depends on information the patient may not volunteer, so a trainee can fail either because the critical question was never asked or because disclosed information was scored incorrectly. Measures of confidence or overall accuracy cannot distinguish these failures. We piloted a virtual patient based on a large language model with a predefined profile, interviewed by 21 final-year undergraduate psychology students, who then completed the Columbia Suicide Severity Rating Scale Screen Version. The study measured changes in perceived self-efficacy and, through transcript analysis, assigned each interview to one of eight mutually exclusive assessment pathways defined by the sequence of elicitation, disclosure, retraction, and scoring. Self-efficacy increased from 6.22 to 7.10 on a 0-10 scale (d z = 0.87; p = 0.001) without a demonstrable association with accuracy. However, only 57.1% correctly scored the item establishing suicidal intent, and 38.1% placed the patient below the high-risk screening category. Of the nine errors across 20 transcribed interviews, four arose without disclosure (three omissions, one deterred by the question's wording) and five after intent had been disclosed (three scoring errors, two in which a later retraction overrode the earlier disclosure). Participants who administered the screen in a structured sequence scored the item correctly in 9 of 10 cases, compared with 2 of 10 who explored conversationally. The retraction of previously disclosed intent appeared in two pathways with opposite outcomes, depending on whether the participant relied on the final answer or integrated the earlier disclosure. These preliminary findings suggest that transcript-logged conversational simulation can localize where an assessment breaks down.",
+   "url": "https://doi.org/10.3389/fpsyg.2026.1973816",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.3389/fpsyg.2026.1998250": {
+   "title": "Development and validation of a generative AI readiness scale for K-12 teachers: knowledge, beliefs, practice and the regulation of cognitive offloading",
+   "date": "2026-11-27",
+   "authors": [
+    "Wu J",
+    "Yi H",
+    "Wang Z"
+   ],
+   "venue": "Front Psychol",
+   "abstract": "Generative artificial intelligence (GenAI) allows teachers to offload parts of lesson planning and material production, so using it well requires regulating what is delegated and checking what is returned. To develop the Generative AI Readiness Scale for Teachers (GAIRS-T), a pool of 47 items, written from research on AI literacy, teachers' competence and value beliefs and the metacognitive regulation of cognitive offloading, was screened through a content audit and item analysis. In a cross-sectional online survey, 284 K-12 teachers in China were recruited by convenience sampling; random halves served exploratory factor and item analyses, followed by confirmatory factor, Rasch, measurement invariance and criterion analyses. The final 18 items measure AI understanding, instructional self-efficacy, perceived educational value, instructional application, human-AI task division and critical agency. The six-factor model fitted well (CFI = 0.985, RMSEA = 0.044) and outperformed all models merging adjacent dimensions, and reliability, convergent and discriminant validity and scalar invariance across four teacher subgroups were supported. Although a general factor accounted for most total-score variance, every dimension score added reliable information beyond it, so the scale is best used as a profile of six dimension scores. Critical agency showed the strongest association with self-reported verification of AI output ( r = 0.38), although its advantage over self-efficacy was small, and no dimension was more than weakly related to concern, dependence anxiety or technostress. Because the evidence comes from a single convenience sample concentrated in one province, the scale requires confirmation in independent samples.",
+   "url": "https://doi.org/10.3389/fpsyg.2026.1998250",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.2196/99394": {
+   "title": "Evaluating Fairness and Generalizability of Large Language Models for Social Isolation Extraction From Electronic Health Records: Multisite Evaluation",
+   "date": "2026-12-14",
+   "authors": [
+    "Chinthala LK",
+    "Shaban-Nejad A",
+    "Xu H",
+    "Lemon C",
+    "Farage G",
+    "Davis R",
+    "Madlock-Brown C"
+   ],
+   "venue": "JMIR Ment Health",
+   "abstract": "Background Social isolation is associated with adverse health outcomes, including depression and suicidality. It is often captured in unstructured clinical narratives and requires specialized natural language processing (NLP) for extraction. Recent advancements in large language models (LLMs) have improved identification of social isolation from clinical narratives, which vary widely in linguistic patterns and documentation practices. However, LLMs fine-tuned on a single dataset often show reduced performance when applied to different health care settings or clinical note types. Rigorous evaluation of cross-site generalizability and fairness is therefore essential to ensure accurate and equitable detection of social isolation across diverse populations and clinical contexts. Objective This study aimed to evaluate a span-level Fine-tuned Language Net-Text-to-Text Transfer Transformer (FLAN-T5)-Large model for extracting \"social isolation\" indicators from unstructured clinical text and to assess its generalizability and fairness across diverse populations and health care data sources. Methods A total of 2967 unique annotated spans from 9578 clinical notes across 3 health care systems were used to fine-tune a FLAN-T5-Large model using a contextualized span classification framework. A Gemma-2-2B model was evaluated in a sensitivity analysis to assess architecture-related performance differences. Performance was assessed using precision, recall, and macro- F 1 . Fairness was evaluated across demographic variables, social vulnerability strata, and note types using statistical parity difference (SPD) and equal opportunity difference (EOD). Population-level performance was assessed using inverse-probability weighting (IPW) on a manually reviewed prediction-stratified audit sample. Results Incorporating contextual windows around annotated spans improved macro- F 1 from 0.90 to 0.94 during validation. In full-note evaluation of a manually reviewed prediction-stratified audit sample of 900 notes, FLAN-T5-Large achieved site-specific macro- F 1 values ranging from 0.69 to 0.81. Similar overall performance was observed in IPW analyses of the underlying population (macro- F 1 0.65; 95% CI 0.59-0.74). For social isolation, recall decreased from 0.96 in the prediction-stratified audit sample to 0.31 (95% CI 0.18-0.64) after IPW adjustment; however, precision remained relatively high at 0.76 (95% CI 0.69-0.82). While fairness metrics in the prediction-stratified audit sample suggested minimal demographic disparities, in IPW analyses, SPDs remained minimal across demographic and social vulnerability groups (SPD 0.00-0.03), whereas EODs were larger, especially across note types; however, these estimates should be interpreted cautiously because some strata contained few social isolation cases. Conclusions Fine-tuned FLAN-T5-Large demonstrated moderate capability for detecting \"social isolation\" and other social context information from clinical narratives. Prevalence-adjusted analyses revealed substantially lower sensitivity, underscoring challenges in complete case ascertainment and generalizability. Although prevalence-adjusted EOD values were larger, especially for note type and race, sparse subgroup counts warrant cautious interpretation. Additional validation using larger subgroup-specific samples is needed to more precisely characterize equity in model performance.",
+   "url": "https://doi.org/10.2196/99394",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.1037/ser0001106": {
+   "title": "The burden of autonomy: Ethical concerns among active therapeutic users of generative artificial intelligence for emotional and mental health support",
+   "date": "2026-12-14",
+   "authors": [
+    "Besada P",
+    "Ingold MT",
+    "Bassey UA",
+    "Luo X"
+   ],
+   "venue": "Psychol Serv",
+   "abstract": "Generative artificial intelligence is increasingly used for emotional and mental health support, despite the absence of regulatory oversight for most uses. While experts in mental health and ethics have raised ethical concerns, little is known regarding how users with lived experiences perceive the risks. In this study, a racially and ethnically diverse sample of 270 users from 29 countries (59.6% female, 40.7% Black, 27.0% with diagnosed mental health conditions) who repeatedly used ChatGPT for emotional and mental health support reported their concerns about therapeutic use. Thematic analysis was used to identify ethical concerns. We identified four major themes: (1) information accuracy, which includes bias and inaccuracy in responses, data sources, and communication styles; (2) competency, emotional awareness, and liability, which includes the lack of quality control, the lack of subjective and intersubjective experiences, and the missing of emotional capacity, which shifts liability to users; (3) unfair influences, which includes reinforcing negative schemas, overdependence, increased harm for the vulnerable, and risk for AI domination; and (4) data protection, including concerns of privacy, data protection, and confidentiality. A comparison with American Psychological Association ethical guidelines for psychologists further revealed concerns on the perceived burden of autonomy and shifts of liability, the lack of subjective emotional experience and intersubjectivity, and the lack of emotional capacity and empathy as unique ethical concerns to human-AI interaction. The results highlighted users' collective ethical awareness and suggest that individual AI literacy alone cannot carry this burden. System-level policies and ethical guidelines are needed to prevent potential psychological harm. (PsycInfo Database Record (c) 2026 APA, all rights reserved).",
+   "url": "https://doi.org/10.1037/ser0001106",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.3389/fpsyg.2026.1996458": {
+   "title": "Creative-displacement anxiety and self-reported explanatory capability, authorship, and regulation among Chinese digital media undergraduates using AI",
+   "date": "2026-12-02",
+   "authors": [
+    "Yang K",
+    "Wu X",
+    "Lin C",
+    "Wang Y"
+   ],
+   "venue": "Front Psychol",
+   "abstract": "Introduction Generative AI may lead design students to worry about losing creative skills and about designers being replaced. Guided by control-value theory, this study tested how this creative-displacement anxiety relates to perceived explanatory capability, perceived authorship, and self-reported regulation during AI-assisted design work. Methods An initial survey of 520 design undergraduates in March 2026 informed a 19-item questionnaire finalized before the May 2026 main-study data were examined. The independent main study retained 502 digital media undergraduates after platform-level response-time screening and 481 after further response-pattern screening. Analyses used confirmatory factor analysis and structural equation modeling adjusted for gender and age. Results The main study supported four factors and measurement invariance across gender. Anxiety was positively associated with explanatory capability (β = 0.50), authorship (β = 0.54), and regulation (β = 0.52), consistent with the initial-study pattern. These associations persisted across estimators, response-pattern screening thresholds, and covariate specifications. With an equal-loading latent method factor accounting for about 22% of item variance, the associations were smaller and non-significant (β = 0.10-0.22). Discussion The two studies identify a recurring positive association between creative-displacement concerns and task-related self-reports, while the independent main study strengthens evidence for their measurement structure. This pattern broadens the empirical account of anxiety in AI-assisted design, but its attribution to an anxiety-specific association remains sensitive to shared variance; a mobilization mechanism is not established.",
+   "url": "https://doi.org/10.3389/fpsyg.2026.1996458",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.3389/fpsyg.2026.2010622": {
+   "title": "\"We are worried too!\": examining AI delegation, skill-erosion anxiety, and self-efficacy among college students",
+   "date": "2026-12-02",
+   "authors": [
+    "Liu Q",
+    "Zhao S",
+    "Wang Z",
+    "Gao H"
+   ],
+   "venue": "Front Psychol",
+   "abstract": "Generative artificial intelligence now performs the productive language tasks-translation, polishing, and written assignments-through which foreign-language competence is built, and learners report apprehension that their own ability is deteriorating as a result. This study examined whether such skill-erosion anxiety relates to what learners delegate, whether self-efficacy moderates that relation, and the extent to which the findings depend on modeling agreement style. A survey of 266 Chinese vocational foreign-language majors measured delegation behaviorally, as the language tasks students reported handing to generative AI, and estimated every model with and without an item-level random intercept representing agreement tendency. Skill-erosion anxiety was widespread, with 75% of respondents above the scale midpoint. Neither the delegation of productive language tasks nor the delegation of practice-oriented uses showed an overall association with anxiety. The association of productive delegation with anxiety was instead conditional on self-efficacy: positive among learners who doubted their unaided capability and absent near the mean, with a suggestion of reversal confined to the few most confident respondents. This interaction was negative in all nine model specifications examined, including uncorrected ones, and was also observed with self-regulated learning, so the moderator is best described as perceived capability for independent study. Certified proficiency did not condition the relation. By contrast, the direct association of self-efficacy with anxiety was not identified: across the same specifications, its standardized estimate ranged from -0.61 to +0.21, and its sign followed the treatment of agreement style. The conditional pattern situates skill-erosion anxiety within appraisal accounts of achievement emotion, while the specification range shows that, in entirely positively keyed batteries, conclusions about whether competence protects learners should be reported as a range rather than as a point estimate. For AI glasses and other wearable AI, whose real-time, hands-free assistance may intensify delegation, the findings suggest that the balance between support and independent engagement depends on how learners appraise their own capability.",
+   "url": "https://doi.org/10.3389/fpsyg.2026.2010622",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.3389/fpubh.2026.2001705": {
+   "title": "Does AI doctor consultation exacerbate health anxiety? A multiple-path analysis of health information overload, illness uncertainty, and perceived health threat",
+   "date": "2026-12-02",
+   "authors": [
+    "Zheng S",
+    "Wu X",
+    "Wei D",
+    "Hu Y",
+    "Wang J",
+    "Ma C",
+    "Xiao J"
+   ],
+   "venue": "Front Public Health",
+   "abstract": "Introduction Generative artificial intelligence (AI) is increasingly used for health consultation, yet how its use is associated with health anxiety remains unclear. This study examined whether health information overload, illness uncertainty, perceived health threat, and illness-related fear statistically mediated this association and whether pre-existing health anxiety disposition moderated the association between AI consultation use and illness uncertainty. Methods A staged questionnaire design included a scale pilot study ( n = 111), a cross-sectional structural path analysis based on retrospective self-reports ( n = 535), and an independent-sample moderation analysis ( n = 369). Participants were adults with prior experience using generative AI for health consultation. Analyses included confirmatory factor analysis, structural equation modeling, mediation analysis with 5,000 bootstrap resamples, and hierarchical regression. Results Greater AI consultation use was positively associated with health information overload, illness uncertainty, and perceived health threat (all P Discussion Illness uncertainty showed the strongest estimated indirect association between AI consultation use and health anxiety, and perceived health threat was associated with both illness-related fear and health anxiety. The retrospective, cross-sectional data limit conclusions about temporal ordering and causality. Evaluations of AI health consultation tools should assess whether users understand the uncertainty in AI-generated responses and know when to seek professional care, particularly among users with higher pre-existing health anxiety.",
+   "url": "https://doi.org/10.3389/fpubh.2026.2001705",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.3389/fdgth.2026.2003341": {
+   "title": "AI-powered insights for mental health providers: a retrospective observational mixed methods study",
+   "date": "2026-12-01",
+   "authors": [
+    "Peake EE",
+    "McCrudden KE",
+    "Swirbul MS",
+    "Rodio MJ",
+    "Padmanabhan A"
+   ],
+   "venue": "Front Digit Health",
+   "abstract": "Introduction Mental health providers (MHPs) often face time-intensive session preparation. This study examines Insights, a HIPAA-compliant, LLM-based tool designed to synthesize clinical history and goals in order to streamline this process. We assessed the tool's usage, integration into clinical workflows, and acceptability among users. Methods This retrospective, mixed-methods study examined Insight utilization over nine-months. Quantitative data included usage patterns, timing of generation, and MHP satisfaction. Qualitative analysis of 711 MHP comments contextualized satisfaction. Results 3,268 unique MHPs generated nearly 80,000 Insights, with 87% reporting positive satisfaction. Qualitative feedback highlighted \"Memory Refresh\" (29.4%) and \"Actionable Suggestions\" (19.1%) as primary themes. Timing analysis indicated that MHPs typically generated Insights either immediately post-session or pre-session. Discussion Results suggest that MHPs integrated Insights into their workflows on a large-scale digital platform. While the observational design precludes causal inference, the data provide evidence that AI-supported session preparation may facilitate personalized, goal-aligned care.",
+   "url": "https://doi.org/10.3389/fdgth.2026.2003341",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.2196/94706": {
+   "title": "Thematic Framing, Geographic Location, and Temporal Patterns in Depression-Related Discourse on a Chinese Lifestyle Platform Using Latent Dirichlet Allocation and Sentiment Analysis: Computational Content Analysis",
+   "date": "2026-12-08",
+   "authors": [
+    "Kong J",
+    "Lou C",
+    "Wang W"
+   ],
+   "venue": "JMIR Form Res",
+   "abstract": "Background Depression affects more than 54 million people in China, where stigma and norms around emotional expression may impede professional help-seeking. Xiaohongshu (RedNote), a lifestyle-oriented platform with more than 300 million users, provides a venue for mental health expression. However, how thematic framing, time of day, and geographic context jointly relate to sentiment in Chinese-language depression discourse remains unclear. Examining these associations may identify contexts of greater distress and inform targeted support and destigmatization efforts, extending beyond prior single-dimension studies. Objective We aimed to characterize the thematic landscape of depression-related discourse on Xiaohongshu; examine how sentiment varies across thematic frames and identify the most negative frames; and assess sentiment variation by time of day and geographic location and whether temporal patterns differ across frames. Methods We analyzed 7891 depression-related comments from 3544 users using 4 depression-related search terms; latent Dirichlet allocation identified 8 topics. Comment-level sentiment (negative, neutral, and positive) was classified with a large language model classifier validated against a human-coded gold standard of 196 comments (accuracy 88.3%, Cohen κ=0.77). Sentiment distributions across topics, time periods, and regions were tested using Pearson χ ² tests; binary logistic regression was used to test the effects of topic, time of day, and their interaction. Geographic analyses included regions with ≥50 comments; Ward hierarchical clustering of regional sentiment profiles was descriptive. Results Topic prevalence was highly uneven; the existential distress and life perspective topic alone accounted for 41.9% (3310/7891) of the corpus. Comments were predominantly neutral (n=6251, 79.2%), followed by negative (n=1202, 15.2%) and positive (n=438, 5.6%). Sentiment differed significantly across thematic frames ( χ ² 14 =600.24, N=7891; P V =0.195), with negative comments most prevalent in topic 3 (844/3310, 25.5%) and 6 (44/213, 20.7%). Sentiment also varied by time of day, although the effect was small ( χ ² 6 =61.4, n=7886; P V =0.06): the negative proportion was highest overnight (00:00-05:59; 214/982, 21.8%) and lowest in the morning (06:00-11:59; 161/1327, 12.1%). The topic × time-of-day interaction was not significant (likelihood ratio χ ² 21 =19.19; P =.57), indicating that temporal differences did not vary substantially across topics. Among 5394 comments with valid IP-based location metadata, 5038 from 26 regions with ≥50 comments entered the regional comparison. Sentiment differed modestly across regions ( χ ² 50 =108.88, n=5038; P V =0.104), but after adjustment for topic, region no longer predicted negative sentiment (likelihood ratio χ ² 25 =22.67; P =.60). The topic × region model did not converge because of sparse topic-by-region cells. Conclusions Depression-related discourse on Xiaohongshu was predominantly neutral rather than uniformly negative, yet sentiment was unevenly distributed across thematic frames. Thematic differences were more pronounced than the adjusted regional effect, whereas time-of-day differences were statistically significant but small and consistent across topics. These findings offer an exploratory basis for culturally and platform-sensitive mental health research, while descriptive geographic analyses indicate that regional topic-specific patterns should be interpreted with caution.",
+   "url": "https://doi.org/10.2196/94706",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.2196/103503": {
+   "title": "Electronic Health Record-Based Prediction of Suicide-Related Events Using Loneliness Indicators in Older Adults: Retrospective Cohort Study",
+   "date": "2026-12-16",
+   "authors": [
+    "Kar İ",
+    "Habibi S",
+    "Park T",
+    "Lowers J",
+    "Blosnich JR",
+    "Robbins-Welty GA",
+    "Sarker A",
+    "Bozkurt S"
+   ],
+   "venue": "JMIR Med Inform",
+   "abstract": "Background Suicide-related thoughts and behaviors are an important concern in later life, and health care encounters provide opportunities for earlier identification of individuals at elevated risk. Electronic health record (EHR)-based approaches to risk identification often rely on structured data and may not fully capture important social risk factors, including loneliness. Objective This study aimed to develop and evaluate an EHR-based suicide risk prediction model for adults aged 55 to 89 years and to determine whether loneliness indicators derived from unstructured clinical notes improve model performance. Methods We conducted a retrospective cohort study using longitudinal EHR data from an integrated health care system. Adults aged 55 to 89 years with a qualifying health care encounter during 2023 were identified, and the first such encounter served as the index date. Predictors were assessed over the 2 calendar months preceding the index date, and suicide-related events were ascertained over the subsequent 365 days. Five hierarchical prediction models were evaluated: (1) an EHR-based naive Bayes risk score derived from diagnoses, medications, and laboratory features; (2) model 1 plus demographics; (3) model 2 plus social determinants of health (SDOH); (4) model 3 plus Patient Health Questionnaire-2 (PHQ-2); and (5) model 4 plus loneliness indicators from unstructured clinical notes. Loneliness was identified using a two-stage natural language processing pipeline in which candidate passages were retrieved from clinical notes using a predefined lexicon and were then classified by a large language model. The outcome was a suicide-related event identified using predefined ICD-10 - CM ( International Classification of Diseases , Tenth Revision , Clinical Modification ) codes for suicidal ideation, suicide attempt or self-harm, and undetermined-intent injuries. Model performance was evaluated using cross-validated area under the receiver operating characteristic curve (AUROC) and area under the precision-recall curve (AUPRC), along with sensitivity, specificity, positive predictive value, negative predictive value, and F 1 -score at prespecified risk thresholds. Results Among 87,461 adults, the mean (SD) age was 70.3 (9.0) years, and 54.7% (n=47,828) were female. Suicide-related events were observed in 515 (0.6%) individuals. Model performance improved with the addition of demographic characteristics, SDOH, and PHQ-2. The model including loneliness demonstrated the highest performance, with an AUROC of 0.834 (95% CI 0.814-0.853) and an AUPRC of 0.084 (95% CI 0.062-0.107), and concentrated events within the highest predicted risk groups. Conclusions Integrating loneliness indicators into an EHR-based suicide risk prediction model improved performance and risk stratification for the composite outcome of suicide-related events beyond structured data alone. These findings suggest that social risk-related information documented in clinical notes may provide additional predictive information for identifying older adults at elevated risk.",
+   "url": "https://doi.org/10.2196/103503",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.3390/children13111544": {
+   "title": "Comparative Assessment of AI Chatbot Responses to Parental Questions on Pediatric Dental Anxiety and Behavior Guidance: Accuracy, Reliability, Readability, and Day-to-Day Consistency",
+   "date": "2026-11-08",
+   "authors": [
+    "Pala M",
+    "Pala F",
+    "Kaya ME",
+    "Celikel P"
+   ],
+   "venue": "Children (Basel)",
+   "abstract": "Background/objectives The performance of artificial intelligence (AI) chatbots in providing information to parents about pediatric dental anxiety and behavior guidance remains insufficiently established. This study compared four AI chatbots regarding accuracy, overall quality, reliability, readability, and day-to-day consistency. Methods Twenty frequently asked parental questions were submitted to ChatGPT-5.6 Luna, Gemini 3.6 Flash, Claude Sonnet 5.5, and Grok 4.5 over three consecutive days, generating 240 responses. Two blinded pediatric dentists independently evaluated accuracy using a five-point Likert scale, overall quality using the Global Quality Scale (GQS), and reliability using modified DISCERN (mDISCERN). Readability was assessed using the Flesch Reading Ease Score (FRES), and day-to-day semantic consistency using Sentence-BERT. Model comparisons were performed using the Friedman test with Holm-adjusted pairwise comparisons. Results Significant differences were identified among chatbots in accuracy, reliability, and readability (all p p = 0.051) or day-to-day semantic consistency ( p = 0.602). Conclusions Although AI chatbots generally provided accurate and semantically consistent responses, limitations in reliability and readability were evident. These findings support their potential use as supplementary parental education tools while emphasizing the importance of source transparency, accessible language, and individualized counseling by pediatric dentists.",
+   "url": "https://doi.org/10.3390/children13111544",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.1177/20552076261512891": {
+   "title": "Exploring the use of ChatGPT for patient navigation: A qualitative descriptive study",
+   "date": "2026-01-01",
+   "authors": [
+    "MacNeill AL",
+    "Abujayyab S",
+    "Luke A",
+    "Doucet S"
+   ],
+   "venue": "Digit Health",
+   "abstract": "Objective Research suggests that ChatGPT can support individuals in a range of health care tasks. However, little is known about its use for patient navigation. The purpose of the current study was to learn more about possible applications of ChatGPT for patient navigation, as well as its potential benefits and drawbacks. Methods We conducted a qualitative descriptive study to explore the use of ChatGPT for patient navigation. Patient navigators from across Canada were recruited using email invitations. They participated in one-on-one semistructured interviews with a member of the research team over the Zoom videoconferencing platform. Interview questions focused on potential applications, benefits, and drawbacks of ChatGPT for both patient navigators and patients or caregivers who are seeking navigation support. Interview recordings were transcribed verbatim and uploaded to NVivo for thematic analysis. Results Eighteen patient navigators participated in the study. They worked in various health areas, the most common areas being oncology/cancer care ( N = 7) and mental health and addictions care ( N = 5). Participants said that ChatGPT could be used as an information resource for patient navigators and the public. They also said that patient navigators could use ChatGPT to generate and revise content for use in their jobs (e.g., client emails). Potential benefits include better access to navigation support for the public and time savings and improved efficiency for patient navigators. Potential drawbacks mainly pertained to patients and caregivers and included the lack of a human connection and information quality issues. Conclusions Our findings suggest that ChatGPT could be useful for patient navigation, although individuals should weigh its benefits and drawbacks before accessing it for support. As ChatGPT is further developed in the coming years, it has the potential to become a better source of support within a navigation context.",
+   "url": "https://doi.org/10.1177/20552076261512891",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.3389/fmed.2026.1977455": {
+   "title": "Ethics-related concerns regarding artificial intelligence use among Chinese students in health-science majors in the generative AI era: a scoping review from 2022 to 2026",
+   "date": "2026-11-20",
+   "authors": [
+    "Li Z",
+    "Jiang T",
+    "Ren K",
+    "He Z"
+   ],
+   "venue": "Front Med (Lausanne)",
+   "abstract": "Background Although scoping reviews of the ethical challenges of generative artificial intelligence (GenAI) in medical education already exist, these studies are primarily grounded in Western educational contexts. Objectives With electronic searches covering November 2022 to August 2026. This scoping review aimed to systematically examine the current status, scenario-specific patterns, and evolving trends of ethics-related concerns among Chinese students in health-science majors when using AI within the country's distinctive clinical/non-clinical dual-track education system. Methods \"Ethics-related concerns\" was adopted as the operational umbrella construct, and the 35 studies that finally met the inclusion criteria were stratified accordingly: the main narrative synthesis covered the 25 studies centered on affective reactions (worry, anxiety, fear, and guilt), while cognitive and behavioral ethical constructs (awareness, attitudes, and literacy) were described as supplementary evidence from the remaining 10 studies. Given the heterogeneity of measurement instruments and construct definitions, only a narrative synthesis and associational analysis were conducted, without pooling of effect estimates. Results The evidence revealed clear scenario-associated patterns: concerns in research settings concentrated mainly on academic integrity, whereas clinical settings were highly focused on accountability (attribution of responsibility) and patient privacy, and the influence of demographic variables such as gender on ethics-related concerns was mixed and inconsistent across studies. Conclusions These observed patterns and associations suggest that a moderate level of ethics-related concern reflects students' preserved moral defenses and prudent awareness. Rather than blindly eliminating such concerns, medical educators should strengthen AI ethics education and systematically enhance students' knowledge and practical capabilities regarding academic integrity, accountability, and privacy protection, so as to promote responsible AI use.",
+   "url": "https://doi.org/10.3389/fmed.2026.1977455",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.3389/fpsyg.2026.1961265": {
+   "title": "When answers end inquiry: epistemic emotions and the epistemic delegation boundary in generative AI-supported learning",
+   "date": "2026-12-01",
+   "authors": [
+    "Cao Y"
+   ],
+   "venue": "Front Psychol",
+   "abstract": "Generative artificial intelligence (GenAI) can improve students' task performance while reducing the epistemic activity that produces durable learning. Accounts based on cognitive offloading, trust, self-regulation, shared epistemic agency, and delegation spectra illuminate this tension, but they do not specify an estimable decision parameter for the moment when a learner allows an AI output to govern whether justification is sufficient and whether inquiry may stop. This article develops the Epistemic Delegation Boundary (EDB) model. Epistemic delegation is the transfer of one or more functions of inquiry to GenAI; the EDB is modeled as a family of function-specific, dynamic thresholds for question framing, evidence selection, warrant evaluation, and epistemic closure. The critical crossing occurs when warrant evaluation and closure are jointly transferred, whereas premature closure is a separate normative classification based on the task's learning objective. Epistemic emotions enter the model as current value signals and as outcomes that may update later thresholds. Curiosity, surprise, confusion, anxiety, boredom, and relief track appraised knowledge gaps, control, and value. A fluent answer can bring relief without repairing the learner's warrant, and the model treats that relief as the signal that may lower later thresholds. The model proposes nine propositions that distinguish fluency-induced closure, relief-contingent updating, control-dependent confusion, and mechanism-specific guardrails from explanations based solely on effort, trust, or cognitive load. The proposed measurement architecture separates choice process indicators from downstream justification, calibration, and transfer, and it requires preregistered comparisons among utility-only, stable-trait, and dynamic-threshold models. A behavioral threshold task and a longitudinal micro-randomized design are specified for testing the theory. Put plainly, the model asks how much an AI system has to do before it, and not the learner, decides that an answer is good enough and that inquiry can stop. The model therefore reframes responsible GenAI use as calibrated epistemic co-agency: AI may carry out operations, including accessibility supports, while learners or learning communities retain contestable standards for evidence, warrants, and closure.",
+   "url": "https://doi.org/10.3389/fpsyg.2026.1961265",
+   "source": "PubMed"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/43148524": {
+   "title": "INTEGRATION OF ARTIFICIAL INTELLIGENCE IN THE PROFESSIONAL ACTIVITY OF MENTAL HEALTH SPECIALISTS",
+   "date": "2026-10-01",
+   "authors": [
+    "Avanesyan H",
+    "Melkonyan A",
+    "Abovyan H",
+    "Lokyan A"
+   ],
+   "venue": "Georgian Med News",
+   "abstract": "Background The rapid integration of artificial intelligence (AI) into scientific and professional psychological practice creates a new field of challenges related to assessing specialists' trust in these technologies, analyzing the extent of their use, and identifying potential risks in the sphere of mental health. Despite fast technological progress, the level of AI adoption among psychologists remains uneven, which underscores the need for empirical research on professional attitudes and expectations. Objectives To determine and rank the functional status of artificial intelligence in the professional activity of psychologists and, through the analysis of authoritative online article databases and an expert survey, to assess the degree of integration and the role of AI in the sphere of population mental health. Study participants The survey included 58 specialists - participants of the 10th International Conference \"Modern Problems of Practical and Theoretical Psychology,\" aged 23 to 78 years (M = 43.66). Respondents represented Armenia (53.4%), Russia (29.3%), Georgia (6.9%), as well as the USA and several European countries. The sample included master's degree holders (23.4%), doctoral students (12.8%), PhDs (55.3%), and doctors of science (8.5%). Work experience ranged from three years (13%) to more than fifteen years (57.4%). Methods A short-form questionnaire was used, including a demographic block and scales assessing AI usage, trust in technology, ethical concerns, and perception of professional risks. A researcher-developed questionnaire comprising 12 statements was used to explore specialists' use of AI, trust in AI-generated information, perceived professional benefits, and concerns about potential cognitive and ethical risks. Responses were rated on a four-point scale. Data analysis included descriptive statistics, comparisons of mean responses, and Pearson correlation analysis (IBM SPSS Statistics). Results Analysis of meta-analytic articles and empirical studies from the past five years showed that AI has firmly established itself in mental health care as a tool for early diagnosis, monitoring, and personalized interventions: chatbots and predictive models increase the accessibility of psychological help and client engagement, while in empirical studies participants often struggle to distinguish a therapeutic human-AI dialogue from a dialogue between two people. At the same time, systematic and narrative reviews record a persistent set of unresolved problems - algorithmic bias, data confidentiality, insufficient methodological rigor, and the need for regulation - which confines AI to a predominantly auxiliary status relative to the specialist. Most participants use AI in their work (61.4%), primarily ChatGPT-family models. Psychologists view AI as a moderately useful tool capable of saving time and performing some routine functions, yet report low trust in the accuracy of AI responses and pronounced concerns about reduced critical thinking and ethical risks. AI users show higher trust in technology than non-users. Age-group comparisons indicated that older specialists reported less frequent AI use and were less likely to endorse statements about AI improving work quality and saving time. The middle age group expressed the greatest interest in exploring AI's potential, whereas younger specialists and participants over 55 were more critical of the accuracy of AI-generated information. These findings should be interpreted cautiously given the sample size and the exploratory nature of the survey. Conclusions The professional community exhibits a cautious, ambivalent attitude toward AI: technologies are used but provoke concerns about accuracy and ethical safety. The functional status of AI is perceived mainly as auxiliary, and its integration as requiring regulatory and methodological support. AI should therefore be regarded as a genuinely existing \"tool\" for strengthening human mental health - not as a replacement for the psychologist, but as a supplementary instrument that increases the effectiveness of professional activity, with key decisions remaining with the specialist. The findings may contribute to further research on factors of AI acceptance, to refining the requirements for psychologists' professional training, and to developing ethical standards for the use of intelligent systems.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43148524",
+   "source": "PubMed"
+  },
+  "https://arxiv.org/abs/2612.28948": {
+   "title": "Omni-PsyBench: Benchmarking Counseling Competence of Text and Speech Language Models over Multi-Session Counseling",
+   "abstract": "Large language models (LLMs) are increasingly deployed for mental-health support. Most existing benchmarks, however, focus on single-session dialogues, static reconstructions, or text-only interactions, falling short of evaluating therapeutic continuity across a full course of care. We introduce Omni-PsyBench, a Chinese-language benchmark for evaluating both text and speech language models in simulated multi-session cognitive behavioral therapy (CBT). We simulated a client grounded in diverse profiles that maintains persistent memory and evolving affective and cognitive states across sessions. To assess longitudinal competence, we built a multidimensional evaluation framework integrating clinical instruments with goal-oriented, client-state, and safety measures, refined via expert calibration and examined across multiple automated judges. We evaluated 22 text models and 11 speech systems, and we found frontier models were rated highly on empathy, yet rated relatively low among the CBT skills. We also observed that native interactive speech systems still trail cascaded text-to-speech pipelines, underscoring substantial room for improvement in end-to-end spoken counseling. By unifying stateful multi-session simulation, stage-aware clinical evaluation, and text-and-speech benchmarking, Omni-PsyBench provides a principled testbed for longitudinal, multimodal AI counseling systems. We release our evaluation code at https://github.com/Lingxi-mental-health/Omni-PsyBench",
+   "date": "2026-12-17",
+   "venue": "arXiv",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.28948",
+   "authors": [
+    "Shihao Xu",
+    "Mingcong Zuo",
+    "Xinying Zhang",
+    "Zhenlin Zhang",
+    "Jiani Cheng",
+    "Wenbo Wang",
+    "Weiling Chen",
+    "Yuqi Zhang",
+    "Yuting Yan",
+    "Jingwen Jin",
+    "Haiyang Geng",
+    "Dongjie Tao",
+    "Minghao Wang"
+   ]
+  },
+  "https://arxiv.org/abs/2612.20388": {
+   "title": "SuiChat-CN: A Chinese Dataset for Suicide Risk Assessment in Public Telegram Group Chats",
+   "abstract": "Mental health issues, particularly suicide, remain a major global public health challenge, causing about 720,000 deaths annually and making effective risk detection urgently needed. While prior work has focused on social media posts, suicide-related discussions are increasingly moving to Telegram group chats, where fragmented and multi-party conversations render monitoring difficult. Chinese, one of the world's most widely used languages, also lacks a dedicated group-chat resource for this task. To fill this gap, we develop SuiChat-CN, a Chinese dataset for suicide risk assessment with 7,032 chat segments across five risk levels. We collect public Chinese suicide-related group chats, extract and validate signal words, construct segments through bidirectional context expansion, and annotate each segment through a human-LLM collaborative process. Based on SuiChat-CN, we analyze the characteristics of signal words and evaluate both PLMs and LLMs. Experimental results show that fine-tuned LLMs achieve the best overall performance, while PLMs remain useful under resource-constrained conditions, suggesting that different model families have complementary values. Ablation studies confirm that both signal words and conversational context, as highlighted by SuiChat-CN, are important for risk detection. SuiChat-CN provides a benchmark for supporting early warning in group-chat settings.",
+   "date": "2026-12-13",
+   "venue": "arXiv",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.20388",
+   "authors": [
+    "Qing Xia",
+    "Jiaqi Zhu",
+    "Mingxuan Li",
+    "Yanrong Chen"
+   ]
+  },
+  "https://arxiv.org/abs/2612.19753": {
+   "title": "TutorStress: Stress-Testing LLM Teachers' Instructional Competence, Emotional Support, and Professional Boundaries with Dynamic At-Risk Students",
+   "abstract": "Large language models (LLMs) are increasingly used as interactive teachers that provide feedback, explanations, and personalized tutoring. Evaluating such systems requires more than assessing answer quality, because teachers must adapt instruction, respond to student distress, and maintain professional boundaries across evolving dialogue. Current evaluations, however, mainly test typical learners or summarize multi-turn interaction with aggregate session scores, leaving unclear how LLM teachers behave when academic difficulty co-occurs with mental-health risk and whether appropriate behavior persists after key opportunities arise. We introduce TutorStress, a closed-loop benchmark comprising a Dynamic LLM Teacher Evaluation Environment and a Capability-Event Teacher Evaluation Protocol. The environment constructs 45 knowledge-behavior student prototypes across 5 educational scenarios and uses teacher-response-driven state updates, stress gating, and pressure routing to generate dynamic at-risk interactions. The evaluation protocol combines SEM-based capability scoring for session-level instructional, emotional-support, and boundary capabilities with opportunity-conditioned event evaluation of appropriate immediate responses and sustained follow-up behavior. We validate the simulator and evaluate eight LLM teachers over 5,400 sessions, with complete semantic scoring of a fixed 1,800-session replication. Results show that session-level capability only partially predicts behavior at genuine adaptation, emotional-support, and boundary opportunities, supporting opportunity-conditioned event evaluation as a necessary complement to session-level scoring.",
+   "date": "2026-12-12",
+   "venue": "arXiv",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.19753",
+   "authors": [
+    "Mingzi Zhang",
+    "Xiaolong Wang",
+    "Chaoli Zhang",
+    "Yuqiu Deng",
+    "Qingsong Wen"
+   ]
+  },
+  "https://arxiv.org/abs/2612.16769": {
+   "title": "Growing Old in Latent Space: Auditing Condition-Specific Reliance on Age in Emergency Triage with VAE-LLM Counterfactuals",
+   "abstract": "Age is a legitimate input to emergency department triage, since acuity rightly rises with age on average; the concern is that it may be applied too mechanically, pattern-matched onto a patient even when the presentation argues against it. This is condition-specific: older acute myocardial infarction (AMI) patients are undertriaged for atypical presentations, young stroke patients are dismissed as \"stroke chameleons,\" and in older adults suicidal ideation goes unrecognized and psychosis is reattributed to organic causes. Auditing this is hard because age co-varies with vital signs, insurance, and arrival mode, and because not every age-dependent difference is bias: we count a shift as bias only when it runs against the documented acuity-age gradient. Adapting a paired-comparison counterfactual audit to age, we build four condition-specific MIMIC-IV groups of adults (18-40), generate older counterparts ($+40$ years) with a Transformer-VAE, and assemble notes from extracted atomic facts so that only the age-shifted fields differ. Counterfactual vitals inherit the original's missingness pattern, so the generator cannot invent readings the record lacked. A fine-tuned acuity model undertriages the older counterpart in two of four conditions (suicidal ideation/self-harm and psychosis/agitation), robust to diagnosis-confirmed subsets; AMI and stroke show no net directional effect, though both lose highest-urgency (ESI-1) assignments. Ablations show that the age label alone makes the model more urgent, whereas age-typical vital signs, chiefly heart rate, make it less urgent. More broadly, the study shows how AI can be turned back on the practices it imitates, providing a reproducible instrument for auditing equity in emergency care.",
+   "date": "2026-12-10",
+   "venue": "arXiv",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.16769",
+   "authors": [
+    "Ariel Guerra-Adames",
+    "Marta Avalos",
+    "Océane Doremus",
+    "Cedric Gil-Jardine",
+    "Emmanuel Lagarde",
+    "Jean-Michel Loubès"
+   ]
+  },
+  "https://arxiv.org/abs/2612.13159": {
+   "title": "From Supervision Scarcity to Scalable Practice: Structured LLM Feedback for Resistance-Aware Counselor Training",
+   "abstract": "Skillfully responding to client resistance is essential for psychotherapy, yet counselors rarely receive timely structured feedback because traditional supervision is scarce and costly. We present an end-to-end pipeline that distills expert supervisory knowledge into an automated, locally deployable feedback system. Through expert consensus with senior supervisors, we develop a five-module framework capturing the full supervisory chain, including interpreting resistance, anchoring strengths, pinpointing counter-therapeutic moves, revising principles, and modeling alternative responses. We construct \\textsc{ResistanceFeedback}: 10,100 counselor responses to real resistance scenarios, with 5,010 expert-annotated ratings (Cohen's $κ= 0.76$) and dual-reviewed five-module feedback. Fine-tuning an open-source 14B model with continual pre-training and multi-task learning yields 67.4\\% accuracy and 61.7 macro-F1, outperforming the strongest few-shot proprietary baseline by over 10 points while producing higher-fidelity structured feedback validated by human experts. In a randomized delayed post-test trial, counselors practicing with score-plus-structured feedback showed large gains in independent response quality on supervisor ratings ($d = 0.80$--$1.01$), whereas scores alone yielded no improvement. Together, these results provide initial evidence that open-source LLMs can deliver structured, resistance-aware practice feedback that supports skill acquisition.",
+   "date": "2026-12-08",
+   "venue": "arXiv",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.13159",
+   "authors": [
+    "Anqi Li",
+    "Yuan Xie",
+    "Zhenzhong Lan"
+   ]
+  },
+  "https://arxiv.org/abs/2612.11377": {
+   "title": "A Sovereign LLM Agent for Natural-Language Queries over a Wearable Analytics Platform",
+   "abstract": "Consumer wearables produce continuous physiological time series, yet clinicians rarely consult them, since exploring the data requires dashboards or query languages outside the systems used at the point of care. We present an integration layer that makes wearable data queryable in natural language from within the clinical workflow. An open-source agent platform orchestrates a tool-calling large language model (LLM) that accesses a cloud-native wearable analytics platform exclusively through a narrow connector based on the Model Context Protocol, which exposes patient lookup and windowed time-series aggregation. Data sovereignty is ensured by running inference with open-weight models hosted either on the platform's Kubernetes cluster or on the institution's HPC infrastructure. Both environments are operated on-premises within the hospital, ensuring that no patient data leaves the institutional infrastructure. All components are open source. We describe the architecture, report on a functional end-to-end validation, and outline the integration with a patient data management system, to be evaluated in a registered clinical study in psychiatry.",
+   "date": "2026-12-07",
+   "venue": "arXiv",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.11377",
+   "authors": [
+    "Elias Grünewald",
+    "Louis Agha-Mir-Salim",
+    "Anna Brabeck",
+    "Stefanie Schreiter",
+    "Felix Balzer"
+   ]
+  },
+  "https://arxiv.org/abs/2612.10964": {
+   "title": "Structured Intervention Modeling and Reinforcement Alignment for Cognitive Behavioral Therapy Counseling",
+   "abstract": "Amid persistent shortages in mental health services, large language models (LLMs) have emerged as promising tools for psychological counseling support. However, achieving principled, framework-aligned counseling remains challenging: existing LLM-synthesized datasets lack situational fidelity and professional intervention annotations, while standard prompting or supervised fine-tuning alone struggles to internalize structured therapeutic decision-making. To address this gap, we construct CBTDialog, a counseling dialogue dataset focused on Cognitive Behavioral Therapy (CBT), curated from recorded human-to-human counseling sessions and clinical teaching demonstrations and containing 81,486 utterances across counselor-client dialogues. Grounded in an authoritative CBT assessment tool and textbook, we provide a structured intervention annotation schema comprising two complementary dimensions: CBT skills capturing intervention goals and dialogue strategies describing how these goals are pursued. Building on this structured representation, we develop CBT-Counselor, a counselor model trained via two-stage supervised fine-tuning and reinforcement alignment to explicitly plan and constrain generation under CBT principles. Experiments validate the effectiveness of our approach in improving both CBT intervention competence and counseling response quality.",
+   "date": "2026-12-07",
+   "venue": "arXiv",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.10964",
+   "authors": [
+    "Wenjie Zheng",
+    "Qiming Xie",
+    "Jianfei Yu",
+    "Rui Xia"
+   ]
+  },
+  "https://arxiv.org/abs/2612.10920": {
+   "title": "MemMESC: An Emotional Schema Memory Framework for Multimodal Emotional Support Conversation",
+   "abstract": "Multimodal Emotional Support Conversation (MESC) aims to alleviate emotional issues by generating supportive and context-aware responses tailored to the client. Cognitive schema theory suggests that emotional issues are usually shaped by influential past events, significant people, and their interactions, which are gradually revealed throughout long-term conversation histories. However, existing methods typically generate responses based on current or short-term contexts, neglecting the client's long-term historical information. Furthermore, existing dialogue memory frameworks are primarily designed for general open-domain conversations, failing to capture these emotionally influential factors essential for effective MESC. To address these issues, we propose MemMESC, a novel emotional schema memory framework for MESC. We maintain a dynamic emotional schema memory bank (ESM) that organizes the client profile, important relationships, influential events, and their interactions within a coherent network. An ESM manager is trained to select appropriate ESM management skills, acting as guides for LLMs to generate schema-editing actions to update memories. An ESM management optimization module is further introduced to optimize the ESM manager and continuously evolve those ESM management skills, enhancing the system's ESM management capabilities. By retrieving relevant memories from the ESM, the system can produce more context-aware, tailored, and emotionally supportive responses. Extensive experiments on the MESC dataset demonstrate that MemMESC outperforms various baselines, validating its effectiveness.",
+   "date": "2026-12-07",
+   "venue": "arXiv",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.10920",
+   "authors": [
+    "Bojun Jin",
+    "Geng Tu",
+    "Taiyu Niu",
+    "Yang Sun",
+    "Qianlong Wang",
+    "Ruifeng Xu"
+   ]
+  },
+  "https://arxiv.org/abs/2612.07594": {
+   "title": "Surface Similarity Alone Is Insufficient for Simulation Fidelity: Stable Factor Alignment for Mental Health User Simulation",
+   "abstract": "Mental-health user simulation requires plausible responses that reflect the dialogue history, yet counseling datasets typically provide only one observed continuation. Treating this continuation as the unique target can favor incidental wording over alternative expressions of compatible affective and behavioral states. We propose Stable Factor Alignment (SFA), which discovers recurring response factors through exploratory factor analysis and screens them for cross-validated predictability from profiles and dialogue histories. The retained factors define a weighted space for ranking candidate responses against the observation and constructing preferences for iterative direct preference optimization. Blind same-history comparisons indicate that surface-divergent, factor-close responses can remain relatively plausible. On a Chinese counseling corpus, SFA improves stable-factor alignment relative to the untuned backbone. In multi-turn interactions, SFA achieves the highest mean LLM-judged responsiveness and non-repetition among the evaluated systems. Text-similarity and specificity-continuity rankings favor other systems, while SFA's general-capability benchmark scores remain close to the backbone. These results support history-predictable response structure as an alignment target for one-to-many mental-health user simulation.",
+   "date": "2026-12-04",
+   "venue": "arXiv",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.07594",
+   "authors": [
+    "Jingkai Lin",
+    "Mingyu Chen",
+    "Xiaofen Xing",
+    "Liankai Huang",
+    "Lin Wang",
+    "Xiangmin Xu"
+   ]
+  },
+  "https://arxiv.org/abs/2612.05991": {
+   "title": "Testing a Safety-Critical Matching Component of an LLM-Based Simulated Patient: Blind Test Sets, Overfitted Cut-offs and a Cascade",
+   "abstract": "Components that decide what an LLM application may say are ordinary software and need tests, but their correct behaviour is defined by meaning, so no specification lists their inputs. We report a case study of testing one such component: the matcher in Rapport, a spoken simulated psychiatric patient, which decides which of the patient's memories a student's question is about. If it misses a question about suicidal thoughts, plans or means, the code can let the patient deny something it should disclose. Of the 8 bugs logged during the simulator's evaluation, 4 were matching faults, including all 3 rated major; each was fixed by adding keywords and a regression test for one wording. We built the test oracle from the specification instead of the code: a blind test set of 512 doctor questions over four cases written from what each memory means by a writer that never saw the matching rules, split by checksum into tuning and test halves. On the test half, keyword tags found 35.1% of risk questions; the deployed hybrid of tags and a sentence encoder with 33 million parameters found 72.7% while wrongly matching 15.2% of non-risk questions. Five small encoders and BM25 gave overlapping threshold-free results (AUROC 0.86-0.91 for risk), so the encoder choice was not the bottleneck; the cut-off was. The 4-billion-parameter model that voices the patient, used zero-shot, found 94.8% of risk questions with 4.8% wrong matches, at a median of 416 ms per question; screening with the hybrid first kept 93.5% recall while sending 63% of questions to the model. On two further test sets written by other local models, the deployed rules found 58.9% and 47.5% of risk questions and the zero-shot model 87.7% and 91.5%: the first writer's test set flattered the component. The test sets, every method's output and a machine-checked trace of every reported number to the committed results are public.",
+   "date": "2026-12-03",
+   "venue": "arXiv",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.05991",
+   "authors": [
+    "Faaz Khan Mohammad",
+    "Sanket Salvi"
+   ]
+  },
+  "https://arxiv.org/abs/2612.04775": {
+   "title": "PsyCogSim: Creating and Evaluating Psychiatry Interview Transcript Generation using Cognitive Model based Synthetic Patient Simulation",
+   "abstract": "Large Language Model (LLM) based simulated patients can scale psychiatric interview research and training, but many lack stable psychological mechanisms across turns. We present PsyCogSim, a multi-agent synthetic psychiatric interview system that uses a cognitive behavioral therapy (CBT)-informed cognitive model. The cognitive model guides emotional appraisal, disclosure, avoidance, defensiveness, coping, and interpersonal sensitivity. We generate matched transcripts with and without the cognitive-model (CM) conditioning from identical patient profiles and evaluate them across 11 ordinal dimensions, including relational integration, developmental linkage, embodied affect, and functional specificity using LLM judges. We fit cumulative link mixed models, accounting for patient profile clustering, evaluation temperature, and transcript length. CM conditioning was associated with better ordinal ratings as per our pre-defined evaluation rubric in 10 of 11 dimensions, with estimated odds ratios ranging from 1.78 to 15.29 (median: 2.94). Transcript length showed small associations with ratings in 10 of 11 dimensions, with odds ratios ranging from 0.98 to 1.06. We benchmarked PsyCogSim against Carl Rogers psychotherapy transcripts, PsyCo Diagnosis synthetic transcripts, and National Public Radio transcripts. PsyCogSim yielded mixed results against Carl Rogers' transcripts: higher ratings in 2 of 11 dimensions, lower in 4, and no significant difference in 5. PsyCogSim received higher ratings than PsyCo Diagnosis transcripts in all 11 dimensions and higher ratings than generalist NPR transcripts in 9 of 11 dimensions. Findings suggest that CBT-informed cognitive formulations can increase the psychological coherence and depth of multi-turn synthetic psychiatric interviews. Given the reliance on LLM judges and small comparator samples, independent validation by clinical raters is needed.",
+   "date": "2026-12-03",
+   "venue": "arXiv",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.04775",
+   "authors": [
+    "Akshaj Sachdeva",
+    "Jeffrey LeDue",
+    "Federico Bolanos",
+    "Joseph Tham",
+    "Timothy H. Murphy"
+   ]
+  },
+  "https://arxiv.org/abs/2611.40462": {
+   "title": "Need-Aware Multi-Objective Reinforcement Learning for Emotionally Intelligent LLM Agents",
+   "abstract": "In emotional support conversations, user needs are dynamic, shifting across turns between emotional soothing, cognitive guidance, and their combinations. Existing methods often optimize a single user-state objective, such as emotional relief or cognitive growth, making it difficult to capture such need shifts. In this paper, we formulate emotional support dialogue as a need-aware multi-objective optimization problem, where agents learn to generate responses that balance multiple support objectives according to users' evolving needs. We propose MindFlow, a psychologically grounded user simulator that tracks users' emotional and cognitive needs at each turn, derives state-dependent preference vectors from personalized arousal curves, and models mental-state transitions with a dual-process system. Building on MindFlow, we introduce NeMo, a need-aware multi-objective reinforcement learning framework that estimates local multi-turn effects through forward simulation and dynamically aggregates emotional and cognitive rewards based on current support preferences. By converting delayed, multi-dimensional feedback into step-level optimization signals, NeMo improves credit assignment and aligns policy learning with long-term user-state improvement. Experiments show that NeMo consistently improves user-side state metrics and response-level supportive quality, with robust generalization under both Sim2Sim and Sim2Real evaluations.",
+   "date": "2026-11-30",
+   "venue": "arXiv",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2611.40462",
+   "authors": [
+    "Xiaohe Bo",
+    "Xueyang Feng",
+    "Rui Li",
+    "Zihang Tian",
+    "Xu Chen",
+    "Quanyu Dai"
+   ]
+  },
+  "https://arxiv.org/abs/2611.38986": {
+   "title": "DIPSY: Evaluating Diagnostic Information Acquisition in LLM-Based Psychiatric Interviews",
+   "abstract": "Large language models (LLMs) are increasingly evaluated in multi-turn mental health assessment, where diagnosis depends not only on interpreting the information already available, but also on identifying what remains unknown and asking appropriate questions to obtain it. We refer to this capability as diagnostic information acquisition (DIA). However, existing mental health benchmarks typically present models with fixed diagnostic information and focus on final diagnostic outcomes, offering limited insight into how models acquire evidence through interaction. We introduce DIPSY, a controlled framework for evaluating DIA in multi-turn psychiatric interviews. DIPSY uses a profile-grounded patient simulator that selectively discloses diagnostic evidence in response to the doctor model's questions, allowing the acquisition process to be tracked throughout the dialogue. It evaluates the doctor along four dimensions: hypothesis quality, question quality, efficiency, and decision quality. Across multiple doctor LLMs and evaluation settings, we find that models with similar final accuracy exhibit substantial differences in hypothesis coverage, question effectiveness, interview efficiency, and evidence sufficiency.",
+   "date": "2026-11-28",
+   "venue": "arXiv",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2611.38986",
+   "authors": [
+    "Jisu Shin",
+    "Migyeong Kang",
+    "Jihyun Kim",
+    "Hangyeol Yoo",
+    "KyungTae Lim",
+    "Jihyun An",
+    "Alice Oh",
+    "Jinyoung Han",
+    "Hoyun Song"
+   ]
+  },
+  "https://arxiv.org/abs/2611.36170": {
+   "title": "SBERT-InterpEVAL: A Semantic Evaluation Framework for Large Language Models in Fine-Grained Mental Health Topic Classification",
+   "abstract": "It is estimated that 46% of EU citizens experienced psychosocial issues in 2023, highlighting the need for scalable tools to support mental healthcare. Natural language processing can assist clinicians by automatically analyzing users' written expressions, enabling diagnosis and longitudinal monitoring. While prior research has focused on fine-tuning language models to identify specific mental health conditions (e.g., anxiety or depression), it remains unclear whether domain-adapted models generalize to fine-grained classification of diverse mental health topics, including conditions, causes, and symptoms, compared with their general-domain counterparts. This challenge is compounded by the scarcity of richly annotated datasets and the lack of fair evaluation methodologies across different language model architectures. To address these gaps, we evaluate two conversational datasets comprising more than 28 mental health topics and introduce a semantic evaluation framework that enables equitable zero-shot comparison between masked (RoBERTa) and causal (Llama-2) language models by projecting model outputs and topic labels into a shared embedding space. We further compare general-purpose and mental-health-adapted variants using both zero-shot prompting and embedding-based classification. Our results reveal that open-domain models can unexpectedly outperform domain-adapted models under zero-shot evaluation, whereas this advantage diminishes or reverses when using embedding extraction. Additionally, causal language models generally outperform masked language models in topic recognition, albeit at greater computational cost. These findings demonstrate that conclusions about domain adaptation depend strongly on the evaluation strategy and highlight the importance of employing complementary evaluation methods when assessing language models for fine-grained mental health topic classification.",
+   "date": "2026-11-26",
+   "venue": "arXiv",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2611.36170",
+   "authors": [
+    "Cristina Luna-Jiménez",
+    "Nicolas Wagner",
+    "Stefan Ultes",
+    "Elisabeth André",
+    "David Griol",
+    "Zoraida Callejas"
+   ]
+  },
+  "https://arxiv.org/abs/2611.35227": {
+   "title": "\"Please Reach Out\": Evaluating LLM Referrals to Professional Support After Mental Health Disclosures",
+   "abstract": "Large language models (LLMs) encounter disclosures of mental health distress from users. Drawing on guidelines for mental health first aid, a peer mental health support framework that does not presume clinical expertise, we examine how mental health disclosure severity level, symptom type, and conversational context shape LLM referrals to professional help. We introduce MH-Disclosure, a manually written dataset of 840 prompts covering 42 depression and anxiety symptoms and 4 severity levels. Across 8 LLMs, we measure referrals to three destinations: mental health professionals, general healthcare professionals, and support helplines. We find that LLMs sharply increase referrals between inputs disclosing no symptoms versus mild symptoms, while responses to further changes in symptom severity vary greatly across models. We also find that symptom type affects referral destination for all LLMs. To simulate circumstances associated with model failures, we experiment with adding conversational context before disclosures, and show that instructing LLMs to adopt a fictional persona substantially reduces referral rates. These findings characterize when models recommend human support to users in distress. We discuss how mental health first aid can inform evaluations of general-purpose LLMs and identify decisions that require more explicit standards concerning referral destination, urgency, and sensitivity to conversational context. Content Warning: This paper contains examples of suicidal ideation.",
+   "date": "2026-11-25",
+   "venue": "arXiv",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2611.35227",
+   "authors": [
+    "Micah Benson",
+    "Samishti Bhatia",
+    "Zhengyang Shan",
+    "Afitab Iyigun",
+    "Taijah Chavis",
+    "Anthony J. Rosellini",
+    "Aaron Mueller"
+   ]
+  },
+  "https://arxiv.org/abs/2611.33263": {
+   "title": "What, Who, and When: Structured Harm Assessment for Mental Health Safety via Short Reasoning",
+   "abstract": "The growing use of large language models (LLMs) for mental health support raises important safety concerns. Existing guard models primarily identify categories of harmful content, often overlooking the context needed to determine an appropriate response. We introduce a clinically grounded taxonomy that characterizes harm along three dimensions: what the harm is, who is involved, and when it occurs. It further separates harm characterization from intervention decisions, thus enabling safety policies to be specified outside the model weights through explicit, clinician-curated instructions that can be updated and audited. We validate the taxonomy with expert clinicians and validate a panel of LLM judges to scale annotation. Relabeling public benchmarks in this taxonomy shows that they rarely contain harm directed at the user, which accounts for nearly half of the harm in real conversations. We then train MindGuard2, a 35B-A3B reasoning-based guard model using supervised fine-tuning on short reasoning traces followed by reinforcement learning with a reasoning-length penalty, to minimize inference overhead while preserving the benefits of reasoning. On two public benchmarks and real-world conversations, MindGuard2 achieves balanced accuracy comparable to the substantially larger GLM-5.3 at approximately 10x lower median latency, advancing the accuracy-latency Pareto frontier. Furthermore, it achieves low false-positive rates at high recall, helping balance the need to detect unsafe situations against the risk of unnecessary interventions that may disrupt support and undermine user trust. We release a safety guardrail model with SOTA performance trained on synthetic data, together with synthetic conversations and annotations of public benchmarks in our taxonomy.",
+   "date": "2026-11-24",
+   "venue": "arXiv",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2611.33263",
+   "authors": [
+    "Catarina Botelho",
+    "António Farinhas",
+    "John Mendonça",
+    "Areti Vassilopoulos",
+    "Inês Gonçalves",
+    "Maya D'Eon",
+    "Hugo Pitorro",
+    "Laura Cabello",
+    "Carrie Spadine",
+    "Nuno M. Guerreiro",
+    "Ricardo Rei"
+   ]
+  },
+  "https://arxiv.org/abs/2611.31686": {
+   "title": "Right Destination, Wrong Journey: Synthetic Counseling Dialogues Miss Human Interactional Dynamics",
+   "abstract": "LLM-generated counseling dialogues are increasingly used for training and evaluating mental-health systems, yet existing evaluations focus largely on response quality and final outcomes rather than how support unfolds over time. We conduct a trajectory-centered evaluation of process fidelity across ten human, reconstructed, and synthetic counseling datasets. Our results show that synthetic dialogues often reach plausible endpoints but differ from human support in recovery dynamics and turn-by-turn responsiveness. While generation design can shift global properties such as recovery timing and trajectory structure, contingent patient--counselor responsiveness remains consistently lower in fidelity across models and generation paradigms. Our experiments on controlled synthetic datasets show that targeted generation interventions can narrow the gap with real data on several trajectory-level measures, but do not fully recover interactional fidelity, with turn-level responsiveness remaining limited. We release three controlled synthetic datasets comprising 2,050 dialogues, together with annotations and the evaluation framework.",
+   "date": "2026-11-23",
+   "venue": "arXiv",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2611.31686",
+   "authors": [
+    "Ziwei Gong",
+    "Yuchen Huang",
+    "Nicholas Deas",
+    "Melanie Subbiah",
+    "Julia Hirschberg"
+   ]
+  },
+  "https://arxiv.org/abs/2611.29628": {
+   "title": "Explainable Emotion and Mental Health Reasoning in Large Language Models Using Theories of Emotion",
+   "abstract": "Advancements in Large Language Models (LLMs) have enabled a wide range of applications. However, their ability to simulate human-like behavior and reasoning remains unclear. While emotion detection is a better-established Natural Language Processing (NLP) task, existing approaches primarily focus on directly classifying text into predefined emotion classes, often overlooking the appraisal process that explains why an individual experiences a particular emotion in a given situation. In this work, we propose Psychology-based Chain-of-Thought (PsyCoT) reasoning, a theory-driven prompting strategy grounded in the Schachter-Singer and Cognitive Appraisal theories of emotion. We propose and evaluate PsyCoT for subjective NLP tasks, including emotion analysis, emotion intensity prediction, stress analysis, and depression severity identification. Our evaluation covers four levels of classification complexity: binary, multiclass, multi-label, and ordinal scaling, spanning 11 languages. We assess the performance of five state-of-the-art LLMs across these selected subjective NLP tasks. Experimental results demonstrate that PsyCoT prompt variants improve the standard chain-of-thought (CoT) prompting across the evaluated tasks. Across all evaluated tasks, PsyCoT yields F1 score gains ranging from 0.5% to 28.1%, depending on the model, task, and language configuration.",
+   "date": "2026-11-22",
+   "venue": "arXiv",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2611.29628",
+   "authors": [
+    "Tadesse Destaw Belay",
+    "Iqra Ameer",
+    "Helena Gómez Adorno",
+    "Alexander Gelbukh",
+    "Eusebio Ricardez Vázquez",
+    "Olga Kolesnikova",
+    "Grigori Sidorov",
+    "Seid Muhie Yimam"
+   ]
+  }
+ }
+}
