@@ -1,0 +1,22 @@
+{
+  "name": "mindlit",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "sync": "python3 scripts/library.py --update",
+    "data": "python3 scripts/library.py",
+    "dev": "npm run data && vite",
+    "build": "npm run data && vite build",
+    "test": "python3 -m unittest discover -s scripts && node --test scripts/search.test.js"
+  },
+  "dependencies": {
+    "vue": "^3.5.13",
+    "lucide-vue-next": "^0.545.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.1",
+    "vite": "^7.1.6",
+    "vite-plugin-singlefile": "^2.3.0"
+  }
+}
