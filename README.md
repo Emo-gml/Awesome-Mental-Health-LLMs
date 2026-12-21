@@ -61,7 +61,7 @@ If you find missing work or have suggestions, feel free to open an issue or cont
 We would like to acknowledge the researchers, clinicians, and practitioners devoted to advancing mental health and mental-health-oriented AI. In a time when mental health challenges continue to rise worldwide, their steady efforts have driven meaningful progress and made new possibilities achievable.
 ## 🔄 Updates (2026, Ongoing)
 
-<details open>
+<details>
 <summary><strong>🆕 Update v1.11 · 61 papers</strong> — Multi-Session Counseling &amp; Mental Health LLMs</summary>
 
 - **Lyncia-o1: Learning Multi-Session Counseling through Interactive Reinforcement Learning**<br>
