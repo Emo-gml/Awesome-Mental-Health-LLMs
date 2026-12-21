@@ -12,6 +12,13 @@
 2. 如果使用已准备好 main 和 gh-pages 两个分支的本地仓库，在有写权限的 Git 环境运行 `git push --atomic origin main gh-pages`。命令不强制覆盖远端。若使用源码包，请保留 website 目录结构和隐藏目录 .github，工作流会在第一次运行时创建 gh-pages。受保护的 main 可通过拉取请求合并。
 3. 在 [Actions](https://github.com/Emo-gml/Awesome-Mental-Health-LLMs/actions) 检查 **MindLit daily library** 的 build 和 deploy。首次发布使用已有快照。手动点击 Run workflow 可立即检索新论文。上线后的默认地址为 https://emo-gml.github.io/Awesome-Mental-Health-LLMs/ 。
 
+## 投稿与审核
+
+- 网站的「提交论文」会预填公开 GitHub Issue。投稿人需登录 GitHub 并点击 Create 才算提交。只提供公开论文信息，不要填写私人联系方式或患者资料。
+- 在[待审核列表](https://github.com/Emo-gml/Awesome-Mental-Health-LLMs/issues?q=is%3Aissue+is%3Aopen+label%3Apaper-pending)打开申请，核实论文、作者、主题及链接。由有写权限的维护者在右侧 Labels 勾选 `paper-approved`。正文里的勾选无效。不收录则直接关闭 Issue。
+- 审核流程读取勾选时的申请并在提交前复核。通过后更新根目录 README 和 `website/data/approved.json`，构建网站，发布成功后标记 `paper-added` 并关闭。投稿说明只在 Issue 展示。重复论文标记 `paper-duplicate` 并关闭。格式错误标记 `paper-invalid`，保留待审状态。
+- 如申请内容有变、更正了格式或工作流失败，请检查 Actions 和最新申请。确认后取消再勾选 `paper-approved` 即可重试。已收录条目需通过仓库文件更正，取消勾选不会下架。定时检索 arXiv 和 PubMed 的通道与投稿审核独立运行。
+
 ## 数据和日常维护
 
 提交标题统一使用简短英文。网站用 `Update website`，论文清单用 `Update papers`，说明文档用 `Update README`。

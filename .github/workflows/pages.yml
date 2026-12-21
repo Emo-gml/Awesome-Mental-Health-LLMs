@@ -2,19 +2,44 @@ name: MindLit daily library
 on:
   push:
     branches: [main]
+  issues:
+    types: [opened, reopened, labeled]
   workflow_dispatch:
   schedule:
     - cron: '17 23 * * *' # 07:17 Singapore / Beijing
 
 concurrency:
   group: mindlit-pages
-  cancel-in-progress: false
+  queue: max
 
 permissions:
   contents: read
 
 jobs:
+  inbox:
+    if: >-
+      github.event_name == 'issues' && github.event.action != 'labeled' &&
+      startsWith(github.event.issue.title, '[Paper] ')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+          persist-credentials: false
+      - run: python3 website/scripts/review.py pending
+        env:
+          GH_TOKEN: ${{ github.token }}
   build:
+    if: >-
+      github.ref == 'refs/heads/main' &&
+      (github.event_name != 'issues' ||
+        (github.event.action == 'labeled' && github.event.label.name == 'paper-approved' &&
+         startsWith(github.event.issue.title, '[Paper] ')))
+    outputs:
+      approved: ${{ steps.review.outputs.approved }}
     runs-on: ubuntu-latest
     timeout-minutes: 20
     defaults:
@@ -22,9 +47,11 @@ jobs:
         working-directory: website
     permissions:
       contents: write
+      issues: write
     steps:
       - uses: actions/checkout@v7
         with:
+          ref: main
           fetch-depth: 0
       - uses: actions/setup-node@v7
         with:
@@ -34,6 +61,11 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
+      - name: Prepare review labels
+        if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
+        run: python3 scripts/review.py setup
+        env:
+          GH_TOKEN: ${{ github.token }}
       - run: npm ci
       - run: npm test
       - name: Load previous discovery results
@@ -44,9 +76,29 @@ jobs:
             cp data/seed.json feed.json
           fi
       - name: Fetch new papers
-        if: github.event_name != 'push'
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         run: npm run sync
+      - name: Validate the approved issue and check for duplicates
+        if: github.event_name == 'issues'
+        id: review
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          npm run data
+          python3 scripts/review.py stage
       - run: npm run build
+      - name: Save reviewed paper
+        if: steps.review.outputs.approved == 'true'
+        working-directory: .
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 website/scripts/review.py check
+          git add README.md website/data/approved.json
+          if ! git diff --cached --quiet; then
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Update papers"
+            git push origin HEAD:refs/heads/main
+          fi
       - name: Archive static site and metadata on gh-pages
         working-directory: .
         run: |
@@ -67,7 +119,7 @@ jobs:
             git -C "$GITHUB_WORKSPACE" push origin "$(git rev-parse HEAD):refs/heads/gh-pages"
           fi
       - name: Sync new discoveries to README
-        if: github.ref == 'refs/heads/main' && github.event_name != 'push'
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         working-directory: .
         run: |
           python3 website/scripts/sync_readme.py
@@ -81,6 +133,7 @@ jobs:
           path: website/dist
   deploy:
     needs: build
+    if: github.event_name != 'issues' || needs.build.outputs.approved == 'true'
     runs-on: ubuntu-latest
     permissions:
       pages: write
@@ -91,3 +144,18 @@ jobs:
     steps:
       - id: publish
         uses: actions/deploy-pages@v5
+  resolve:
+    needs: [build, deploy]
+    if: needs.build.outputs.approved == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+          persist-credentials: false
+      - run: python3 website/scripts/review.py complete
+        env:
+          GH_TOKEN: ${{ github.token }}

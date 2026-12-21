@@ -30,6 +30,7 @@ import {
 import { messages, topics } from './i18n.js'
 import artwork from './cover.svg'
 import Citations from './Citations.vue'
+import SubmitPaper from './SubmitPaper.vue'
 import { searchText, queryPapers } from './search.js'
 import { papers, sync } from './library.json'
 const repo = 'https://github.com/Emo-gml/Awesome-Mental-Health-LLMs'
@@ -441,6 +442,7 @@ onUnmounted(() => Object.entries(listeners).forEach(([e, fn]) => window.removeEv
             {{ f.bookmarks ? ui.saved : f.q || active.length ? ui.results : ui.all
             }}<small aria-live="polite">{{ results.length }}</small>
           </h2>
+          <SubmitPaper :repo="repo" :language="language" />
           <button ref="filterButton" class="filters" @click="mobile = true">
             <ListFilter />{{ ui.filter }}
           </button>
@@ -589,7 +591,7 @@ onUnmounted(() => Object.entries(listeners).forEach(([e, fn]) => window.removeEv
       }}
     </p>
     <a class="mobileRepo" :href="repo" target="_blank" rel="noopener">GitHub <ArrowUpRight /></a>
-    <a :href="repo + '/issues/new'" target="_blank" rel="noopener">{{ ui.feedback }} <ArrowUpRight /></a>
+    <a :href="repo + '/issues/new'" target="_blank" rel="noopener">{{ isZh ? '反馈问题' : 'Send feedback' }} <ArrowUpRight /></a>
   </footer>
   <button v-show="showTop && !mobile" class="back" @click="switchScroll()" :aria-label="ui.top">
     <ArrowUp />

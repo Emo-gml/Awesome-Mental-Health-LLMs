@@ -205,6 +205,18 @@ def main(refresh):
     rows = list(parse_readme(manual))
     if len(rows) != manual.count("Paper](") or not rows:
         raise ValueError("Check README formatting: not all Paper links parsed")
+    # The approved record preserves original spelling and author details.
+    if (ROOT / "data/approved.json").exists():
+        approved = {p["url"]: p for p in read("data/approved.json").values()}
+        for row in rows:
+            if row["url"] in approved:
+                p = approved[row["url"]]
+                row.update(
+                    title=p["title"],
+                    venue=p["venue"],
+                    authors=p["authors"],
+                    tags=list(p["tags"]),
+                )
     print(f"Imported {len(rows)} README references")
     rows.extend(
         r
