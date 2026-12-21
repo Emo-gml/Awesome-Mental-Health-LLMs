@@ -1,0 +1,78 @@
+name: MindLit daily library
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: '17 23 * * *' # 07:17 Singapore / Beijing
+
+concurrency:
+  group: mindlit-pages
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - run: npm ci
+      - run: npm test
+      - name: Load previous discovery results
+        run: |
+          if git show-ref --verify --quiet refs/remotes/origin/gh-pages; then
+            git show origin/gh-pages:feed.json > feed.json
+          else
+            cp data/seed.json feed.json
+          fi
+      - name: Fetch new papers
+        if: github.event_name != 'push'
+        run: npm run sync
+      - run: npm run build
+      - name: Archive static site and metadata on gh-pages
+        run: |
+          if git show-ref --verify --quiet refs/remotes/origin/gh-pages; then
+            git worktree add --detach ../site origin/gh-pages
+          else
+            git worktree add --detach ../site HEAD
+            git -C ../site switch --orphan gh-pages
+          fi
+          cp dist/index.html feed.json ../site/
+          touch ../site/.nojekyll
+          cd ../site
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add index.html feed.json .nojekyll
+          if ! git diff --cached --quiet; then
+            git commit -m "Publish MindLit $(date -u +%F)"
+            git -C "$GITHUB_WORKSPACE" push origin "$(git rev-parse HEAD):refs/heads/gh-pages"
+          fi
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - id: publish
+        uses: actions/deploy-pages@v5
