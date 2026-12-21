@@ -215,18 +215,34 @@ function submit() {
 
 <style scoped>
 .submitPaper {
-  color: var(--brand);
-  border: 1px solid #b4dcd5;
-  background: #eaf7f4;
-  padding: 0 14px;
-  height: 38px;
-  font-size: 14px;
-  font-weight: 600;
-  border-radius: 10px;
+  color: white;
+  background: linear-gradient(115deg, #078477, #08677e);
+  padding: 0 21px;
+  min-height: 44px;
+  gap: 9px;
+  margin-right: 5px;
+  font-size: 16px;
+  font-weight: 650;
+  border-radius: 11px;
   white-space: nowrap;
+  box-shadow: 0 3px 9px #076d7429, inset 0 0 0 1px #00636421;
+}
+.submitPaper svg {
+  width: 20px;
+  height: 20px;
+  stroke-width: 2.1;
 }
 .submitPaper:hover {
-  background: #d9f2ec;
+  color: white;
+  background: #075d69;
+  box-shadow: 0 4px 12px #065a6333;
+}
+.submitPaper:focus-visible {
+  outline: 3px solid #075d69;
+  outline-offset: 3px;
+}
+.submitPaper:active {
+  box-shadow: inset 0 2px 4px #073f4b45;
 }
 .suggest {
   width: min(94vw, 590px);
@@ -373,21 +389,44 @@ input::placeholder {
   background: #fff4e2;
   color: #804b14;
 }
-@media (max-width: 600px) {
+@media (min-width: 861px) and (max-width: 980px) {
+  .submitPaper {
+    margin-right: 0;
+    padding: 0 13px;
+    font-size: 14px;
+    gap: 6px;
+  }
+  :global(.results .bar) {
+    gap: 8px;
+  }
+  :global(.results .bar h2) {
+    white-space: nowrap;
+    font-size: 18px;
+  }
+  :global(.results .bar .sort select) {
+    padding-left: 12px;
+    padding-right: 29px;
+  }
+  :global(.results .bar .sort svg:first-child) {
+    display: none;
+  }
+}
+@media (max-width: 730px) {
   :global(.results .bar) {
     display: grid;
-    grid-template-columns: 1fr auto auto;
+    grid-template-columns: auto minmax(0, 1fr) auto auto;
     gap: 10px;
   }
   :global(.results .bar h2) {
     grid-column: 1/3;
   }
   .submitPaper {
-    grid-column: 3;
+    grid-column: 3 / -1;
     justify-self: end;
-    height: 33px;
-    padding: 0 10px;
-    font-size: 13px;
+    margin-right: 0;
+    padding: 0 15px;
+    font-size: 15px;
+    gap: 7px;
   }
   :global(.bar .filters) {
     justify-self: start;
@@ -396,6 +435,10 @@ input::placeholder {
     background: white;
     border-radius: 8px;
     height: 34px;
+  }
+  :global(.results .bar .sort) {
+    grid-column: 2 / 4;
+    justify-self: end;
   }
   :global(.bar .density) {
     justify-self: end;
