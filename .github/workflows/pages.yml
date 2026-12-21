@@ -17,16 +17,382 @@ jobs:
   build:
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: website
     permissions:
       contents: write
     steps:
       - uses: actions/checkout@v7
         with:
           fetch-depth: 0
+      - name: Move existing MindLit sources and apply the reviewed website update
+        id: relocate
+        if: github.event_name == 'push' && hashFiles('src/App.vue') != ''
+        working-directory: .
+        run: |
+          test "$(git rev-parse HEAD^)" = "0bb7f089040ae4d47ebd2307af0c18c118a6c489"
+          mkdir website
+          git mv .gitignore PAGES.md data index.html package-lock.json package.json scripts src vite.config.js website/
+          git apply --unidiff-zero --index - <<'MINDLIT_CHANGES'
+          diff --git a/README.md b/README.md
+          index c46ee98..e9176d9 100644
+          --- a/README.md
+          +++ b/README.md
+          @@ -56 +56,10 @@ We would like to acknowledge the researchers, clinicians, and practitioners devo
+          -<summary><strong>🆕 Update v1.10 · 4 papers</strong> — Therapy Strategies, Psychiatric Evaluation & Client Simulation</summary>
+          +<summary><strong>🆕 Update v1.11 · 1 paper</strong> — Multi-Session Counseling</summary>
+          +
+          +- **Lyncia-o1: Learning Multi-Session Counseling through Interactive Reinforcement Learning**<br>
+          +  *arXiv 2026* · `Multi-Session Counseling` · `Interactive Reinforcement Learning`<br>
+          +  [📄 Paper](https://arxiv.org/abs/2612.27068) · [💻 Code](https://github.com/Lingxi-mental-health/Lyncia-o1)
+          +
+          +</details>
+          +
+          +<details>
+          +<summary><strong>Update v1.10 · 4 papers</strong> — Therapy Strategies, Psychiatric Evaluation & Client Simulation</summary>
+          diff --git a/website/PAGES.md b/website/PAGES.md
+          index 118a209..0ad1a8c 100644
+          --- a/website/PAGES.md
+          +++ b/website/PAGES.md
+          @@ -6,0 +7,2 @@
+          +网站源码、论文元数据和脚本位于 `website/`。项目根目录的 `README.md` 是人工维护的论文清单。GitHub Actions 工作流位于 `.github/workflows/pages.yml`。
+          +
+          @@ -10 +12 @@
+          -2. 如果使用已准备好 main 和 gh-pages 两个分支的本地仓库，在有写权限的 Git 环境运行 `git push --atomic origin main gh-pages`。命令不强制覆盖远端。若使用源码包，请把源码合并至目标仓库 main 并保留隐藏目录 .github，工作流会在第一次运行时创建 gh-pages。受保护的 main 可通过拉取请求合并。
+          +2. 如果使用已准备好 main 和 gh-pages 两个分支的本地仓库，在有写权限的 Git 环境运行 `git push --atomic origin main gh-pages`。命令不强制覆盖远端。若使用源码包，请保留 website 目录结构和隐藏目录 .github，工作流会在第一次运行时创建 gh-pages。受保护的 main 可通过拉取请求合并。
+          @@ -15 +17 @@
+          -- README 中的更新区、论文列表和数据集表格会在每次构建时重新解析。编辑 README 并推送 main 后会重新部署。工作流不会自动改写 README。
+          +- 根目录 README 中的更新区、论文列表和数据集表格会在每次构建时重新解析。编辑 README 并推送 main 后会重新部署。工作流不会自动改写 README。
+          @@ -19 +21 @@
+          -- main 保存源码及工作流，gh-pages 保存静态网站及 feed.json 增量记录。Pages 由同一次工作流直接部署 dist。单个来源不可用时复用历史数据，两个来源同时失败时停止该次同步并保留已发布版本。
+          +- main 保存源码及工作流，gh-pages 保存静态网站及 feed.json 增量记录。Pages 由同一次工作流直接部署 website/dist。单个来源不可用时复用历史数据，两个来源同时失败时停止该次同步并保留已发布版本。
+          @@ -25,0 +28 @@
+          +cd website
+          diff --git a/website/data/arxiv.json b/website/data/arxiv.json
+          index d47abfa..e4a88d7 100644
+          --- a/website/data/arxiv.json
+          +++ b/website/data/arxiv.json
+          @@ -1,0 +2,18 @@
+          + "https://arxiv.org/abs/2612.27068": {
+          +  "date": "2026-12-16",
+          +  "authors": [
+          +   "Shihao Xu",
+          +   "Weiling Chen",
+          +   "Zhenlin Zhang",
+          +   "Xinying Zhang",
+          +   "Mingcong Zuo",
+          +   "He Hu",
+          +   "Yuqi Zhang",
+          +   "Yuting Yan",
+          +   "Haiyang Geng",
+          +   "Dongjie Tao",
+          +   "Minghao Wang"
+          +  ],
+          +  "abstract": "In multi-session counseling, an intervention can shape what a client discloses in later sessions. Supervised fine-tuning (SFT) on recorded dialogues teaches a model to imitate individual replies but gives it no opportunity to observe how clients respond to its own interventions. We introduce Lyncia-o1, a Chinese counseling model that combines SFT with interactive reinforcement learning (RL) on Qwen3-Omni-30B-A3B. We build a simulated client whose hidden state evolves with the conversation and controls what the client discloses. We pair the simulator with a counselor agent to synthesize multi-session dialogues for SFT and check their format, speaker alternation, repetition, and skill annotations. Our RL curriculum progressively introduces reward criteria, increases client difficulty, and extends sessions before adding dynamic rubrics. On the Omni-PsyBench text track, Lyncia-o1 scored 7.45 and 9.23 under two judges, compared with 7.49 and 9.28 for Claude Fable 5.2, the highest-scoring system under both. On the speech track, Lyncia-o1 with Talker scored 9.41 across five simulated clients, compared with 9.16 for the highest-scoring baseline, Claude Opus 5.5 with text-to-speech synthesis. On PsychEval, Lyncia-o1 achieved the highest four-scale mean among the systems we evaluated (7.85). We release the model and training code at https://github.com/Lingxi-mental-health/Lyncia-o1",
+          +  "title": "Lyncia-o1: Learning Multi-Session Counseling through Interactive Reinforcement Learning"
+          + },
+          diff --git a/website/scripts/library.py b/website/scripts/library.py
+          index 8c800f8..d6579c9 100644
+          --- a/website/scripts/library.py
+          +++ b/website/scripts/library.py
+          @@ -27,0 +28 @@ TOPICS = {
+          +    "长期交互": r"multi.session counsel|longitudinal counsel",
+          @@ -194 +195 @@ def main(refresh):
+          -    text = (ROOT / "README.md").read_text(encoding="utf8")
+          +    text = (ROOT.parent / "README.md").read_text(encoding="utf8")
+          @@ -208 +209,7 @@ def main(refresh):
+          -    write("src/library.json", dict(papers=papers, sync=feed["sync"]))
+          +    survey = re.search(r"@article\{hu2026pattern,.*?\n\}", text, re.DOTALL)
+          +    if not survey:
+          +        raise ValueError("Missing survey BibTeX entry in the root README")
+          +    write(
+          +        "src/library.json",
+          +        dict(papers=papers, sync=feed["sync"], surveyBib=survey[0]),
+          +    )
+          diff --git a/website/scripts/test_library.py b/website/scripts/test_library.py
+          index c60de33..8c98b5a 100644
+          --- a/website/scripts/test_library.py
+          +++ b/website/scripts/test_library.py
+          @@ -11 +11 @@ class LibraryTests(unittest.TestCase):
+          -        readme = (ROOT / "README.md").read_text()
+          +        readme = (ROOT.parent / "README.md").read_text()
+          @@ -26,0 +27,11 @@ class LibraryTests(unittest.TestCase):
+          +    def test_multisession_paper(self):
+          +        text = (ROOT.parent / "README.md").read_text()
+          +        papers = combine(list(parse_readme(text)), read("data/arxiv.json"))
+          +        matches = [p for p in papers if p["title"].startswith("Lyncia-o1:")]
+          +        self.assertEqual(len(matches), 1)
+          +        paper = matches[0]
+          +        self.assertEqual(paper["date"], "2026-12-16")
+          +        self.assertEqual(paper["url"], "https://arxiv.org/abs/2612.27068")
+          +        self.assertTrue({"心理咨询", "长期交互", "模型训练"} <= set(paper["tags"]))
+          +        self.assertTrue(paper["authors"] and paper["abstract"] and paper["links"])
+          +
+          diff --git a/website/src/App.vue b/website/src/App.vue
+          index 1c7d41d..e34e1a9 100644
+          --- a/website/src/App.vue
+          +++ b/website/src/App.vue
+          @@ -28,0 +29 @@ import Garden from './Garden.vue'
+          +import Citations from './Citations.vue'
+          @@ -183,0 +185 @@ function keys(e) {
+          +  if (document.querySelector('dialog[open]')) return
+          @@ -254,0 +257 @@ onUnmounted(() => Object.entries(listeners).forEach(([e, fn]) => window.removeEv
+          +        <Citations :language="language" />
+          @@ -270 +273 @@ onUnmounted(() => Object.entries(listeners).forEach(([e, fn]) => window.removeEv
+          -          <i /> {{ language === 'zh' ? 'AWESOME MENTAL HEALTH LLMS' : 'RESEARCH COLLECTION' }}
+          +          <i /> AWESOME MENTAL HEALTH LLMS
+          diff --git a/website/src/Citations.vue b/website/src/Citations.vue
+          new file mode 100644
+          index 0000000..92adbf2
+          --- /dev/null
+          +++ b/website/src/Citations.vue
+          @@ -0,0 +1,237 @@
+          +<script setup>
+          +import { ref, computed } from 'vue'
+          +import { Copy, Check, Quote, ArrowUpRight, X } from 'lucide-vue-next'
+          +import { surveyBib } from './library.json'
+          +
+          +const props = defineProps({ language: { type: String, required: true } })
+          +const zh = computed(() => props.language === 'zh')
+          +const title = computed(() => (zh.value ? '引用此项调查' : 'Cite this survey'))
+          +const dialog = ref(null)
+          +const citation = ref(null)
+          +const copied = ref(false)
+          +const manual = ref(false)
+          +function show() {
+          +  copied.value = manual.value = false
+          +  dialog.value.showModal()
+          +  dialog.value.scrollTop = 0
+          +}
+          +async function copy() {
+          +  copied.value = manual.value = false
+          +  try {
+          +    await navigator.clipboard.writeText(surveyBib)
+          +    copied.value = true
+          +  } catch {
+          +    const range = document.createRange()
+          +    range.selectNodeContents(citation.value)
+          +    const selection = window.getSelection()
+          +    selection.removeAllRanges()
+          +    selection.addRange(range)
+          +    manual.value = true
+          +  }
+          +}
+          +</script>
+          +
+          +<template>
+          +  <button class="cite" aria-haspopup="dialog" :aria-label="title" :title="title" @click="show">
+          +    <Quote /><span>{{ title }}</span
+          +    ><b>{{ zh ? '引用' : 'Cite' }}</b>
+          +  </button>
+          +  <Teleport to="body">
+          +    <dialog ref="dialog" aria-labelledby="citation-title" @click.self="dialog.close()">
+          +      <div class="citation-content">
+          +        <div class="head">
+          +          <h2 id="citation-title"><Quote />{{ title }}</h2>
+          +          <button class="close" autofocus :aria-label="zh ? '关闭' : 'Close'" @click="dialog.close()">
+          +            <X />
+          +          </button>
+          +        </div>
+          +        <section>
+          +          <div class="row">
+          +            <a href="https://arxiv.org/abs/2609.25186" target="_blank" rel="noopener">
+          +              {{ zh ? '阅读综述原文' : 'Read the survey' }} <ArrowUpRight />
+          +            </a>
+          +            <button class="copy" @click="copy">
+          +              <Check v-if="copied" /><Copy v-else />
+          +              <span aria-live="polite">{{
+          +                copied ? (zh ? '已复制' : 'Copied') : zh ? '复制 BibTeX' : 'Copy BibTeX'
+          +              }}</span>
+          +            </button>
+          +          </div>
+          +          <pre id="bib-survey" ref="citation" lang="en">{{ surveyBib }}</pre>
+          +          <p role="status" v-if="manual">
+          +            {{
+          +              zh
+          +                ? '已选中引用，请使用系统复制功能。'
+          +                : 'Citation selected. Use your device’s Copy command.'
+          +            }}
+          +          </p>
+          +        </section>
+          +      </div>
+          +    </dialog>
+          +  </Teleport>
+          +</template>
+          +<style scoped>
+          +.cite,
+          +.copy {
+          +  background: #176c5d;
+          +  color: white;
+          +  padding: 9px 14px;
+          +  border-radius: 9px;
+          +  font-size: 14px;
+          +  font-weight: 600;
+          +  white-space: nowrap;
+          +}
+          +.cite:hover,
+          +.copy:hover {
+          +  background: #115448;
+          +  color: white;
+          +}
+          +.cite b {
+          +  display: none;
+          +}
+          +dialog {
+          +  color: var(--ink);
+          +  padding: 0;
+          +  border: none;
+          +  border-radius: 18px;
+          +  width: min(750px, 94vw);
+          +  max-height: 90vh;
+          +  max-height: 90dvh;
+          +  box-shadow: 0 24px 80px #132e3140;
+          +  overscroll-behavior: contain;
+          +}
+          +dialog::backdrop {
+          +  background: #102e3166;
+          +  backdrop-filter: blur(3px);
+          +}
+          +:global(body:has(dialog[open])) {
+          +  overflow: hidden;
+          +}
+          +.citation-content {
+          +  padding: 0 24px 24px;
+          +}
+          +.head,
+          +.row {
+          +  display: flex;
+          +  align-items: center;
+          +  justify-content: space-between;
+          +  gap: 14px;
+          +}
+          +.head {
+          +  position: sticky;
+          +  top: 0;
+          +  background: white;
+          +  padding: 18px 0 12px;
+          +  border-bottom: 1px solid var(--line);
+          +}
+          +.head h2 svg {
+          +  color: var(--teal);
+          +  width: 22px;
+          +  height: 22px;
+          +}
+          +.close {
+          +  width: 32px;
+          +  height: 32px;
+          +  border-radius: 50%;
+          +  background: #f3f6f5;
+          +}
+          +section {
+          +  margin-top: 18px;
+          +}
+          +a {
+          +  font-size: 15px;
+          +  font-weight: 620;
+          +  line-height: 1.35;
+          +  text-align: left;
+          +}
+          +a:hover {
+          +  text-decoration: underline;
+          +}
+          +.copy {
+          +  font-size: 12px;
+          +  padding: 8px 11px;
+          +}
+          +.copy svg {
+          +  width: 14px;
+          +  height: 14px;
+          +}
+          +pre {
+          +  margin: 10px 0 0;
+          +  white-space: pre-wrap;
+          +  overflow-wrap: anywhere;
+          +  background: #f4f8f6;
+          +  color: #243d3c;
+          +  border: 1px solid #e1ebe6;
+          +  padding: 13px 16px;
+          +  border-radius: 10px;
+          +  font:
+          +    12px/1.55 ui-monospace,
+          +    Menlo,
+          +    monospace;
+          +}
+          +p {
+          +  font-size: 13px;
+          +  margin-top: 8px;
+          +}
+          +@media (max-width: 1100px) {
+          +  .cite {
+          +    padding: 8px 11px;
+          +  }
+          +  .cite span {
+          +    display: none;
+          +  }
+          +  .cite b {
+          +    display: inline;
+          +    font-weight: 600;
+          +  }
+          +}
+          +@media (max-width: 620px) {
+          +  .citation-content {
+          +    padding: 0 15px 16px;
+          +  }
+          +  .head {
+          +    padding: 12px 0;
+          +  }
+          +  .head h2 {
+          +    font-size: 18px;
+          +  }
+          +  .row {
+          +    gap: 8px;
+          +  }
+          +  a {
+          +    font-size: 14px;
+          +  }
+          +  pre {
+          +    font-size: 11px;
+          +    padding: 10px;
+          +  }
+          +  .copy {
+          +    padding: 8px;
+          +  }
+          +  .cite {
+          +    padding: 7px 9px;
+          +    font-size: 12px;
+          +  }
+          +  .cite svg {
+          +    display: none;
+          +  }
+          +}
+          +@media (max-width: 460px) {
+          +  :global(.out .git) {
+          +    display: none;
+          +  }
+          +}
+          +@media (max-width: 375px) {
+          +  .cite {
+          +    padding: 7px;
+          +  }
+          +  .cite b {
+          +    display: none;
+          +  }
+          +  .cite svg {
+          +    display: block;
+          +    width: 15px;
+          +    height: 15px;
+          +  }
+          +}
+          +</style>
+          MINDLIT_CHANGES
+          git diff --cached --check
+          git diff --cached --stat
       - uses: actions/setup-node@v7
         with:
           node-version: 22
           cache: npm
+          cache-dependency-path: website/package-lock.json
       - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
@@ -43,7 +409,14 @@ jobs:
         if: github.event_name != 'push'
         run: npm run sync
       - run: npm run build
+      - name: Commit the tested directory migration
+        if: steps.relocate.outcome == 'success'
+        working-directory: .
+        run: |
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Organize MindLit under website, add Lyncia-o1 and copyable survey citation"
+          git push origin HEAD:refs/heads/main
       - name: Archive static site and metadata on gh-pages
+        working-directory: .
         run: |
           if git show-ref --verify --quiet refs/remotes/origin/gh-pages; then
             git worktree add --detach ../site origin/gh-pages
@@ -51,7 +424,7 @@ jobs:
             git worktree add --detach ../site HEAD
             git -C ../site switch --orphan gh-pages
           fi
-          cp dist/index.html feed.json ../site/
+          cp website/dist/index.html website/feed.json ../site/
           touch ../site/.nojekyll
           cd ../site
           git config user.name 'github-actions[bot]'
@@ -63,7 +436,7 @@ jobs:
           fi
       - uses: actions/upload-pages-artifact@v5
         with:
-          path: dist
+          path: website/dist
   deploy:
     needs: build
     runs-on: ubuntu-latest
