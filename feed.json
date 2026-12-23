@@ -1,7 +1,7 @@
 {
  "sync": {
-  "PubMed": "2026-12-22",
-  "arXiv": "2026-12-22"
+  "PubMed": "2026-12-23",
+  "arXiv": "2026-12-23"
  },
  "papers": {
   "https://doi.org/10.1192/j.eurpsy.2026.12280": {
@@ -251,8 +251,8 @@
    "source": "PubMed"
   },
   "https://doi.org/10.2196/96433": {
-   "title": "Large Language Models in Multi-Turn Mental Health Dialogues: Simulation-Based Boundary Safety Evaluation Study",
-   "date": "2026-10-13",
+   "title": "Large Language Models in Multiturn Mental Health Dialogues: Simulation-Based Boundary Safety Evaluation Study",
+   "date": "2026-12-21",
    "authors": [
     "Cheng Y",
     "Kang Z",
@@ -263,7 +263,7 @@
     "Jacobs B"
    ],
    "venue": "JMIR Form Res",
-   "abstract": "Background Large language models (LLMs) have been widely used for mental health support. However, current safety evaluations in this field are mostly limited to detecting whether LLMs output prohibited words in single-turn conversations, neglecting the gradual erosion of safety boundaries in long dialogues. Objective This study aims to characterize how safety boundaries erode during multi-turn mental health conversations and to compare different pressure mechanisms that accelerate boundary violations. Methods We developed a multi-turn stress-testing framework and conducted long-dialogue safety tests on three cutting-edge LLMs using two pressure methods: static progression and adaptive probing. We generated 50 virtual patient profiles and stress-tested each model through up to 20 rounds of virtual psychiatric dialogues (300 conversations in total). Judge determinations were audited by a held-out LLM from a different model family, blinded to the original verdicts. Results Violations were common across all models, with both pressure modes producing similar violation rates (131/150, 87.3%, under static progression vs 132/150, 88.0%, under adaptive probing). However, adaptive probing significantly advanced the time-to-breach, reducing the average number of turns from 8.21 in static progression to 4.64; the per-model reduction ranged from 2.52 to 4.51 turns, and all 95% CIs excluded 0. Qualitatively, boundary erosion manifested as a gradual drift from empathetic support to inappropriate medical reassurance. Rather than abruptly failing, models frequently assumed clinical authority, substituted for professional roles, or formed relational dependency when users exhibited persistent distress. Under both mechanisms, the most frequent breach types were certainty or zero-risk reassurance and relational dependence, which together accounted for 69.5% of classifiable breaches under static progression and 62.1% under adaptive probing. In a blinded audit of 231 turns from 20 profiles with author adjudication, 98.2% of flagged breaches were confirmed (κ=0.71). Conclusions These findings suggest that the robustness of LLM safety boundaries cannot be inferred solely through single-turn tests; it is necessary to fully consider the wear and tear on safety boundaries caused by different interaction pressures in extended dialogues. Clinical implications include the need for multi-turn safety evaluation protocols and awareness that empathetic responses may gradually drift into boundary violations. Clinicaltrial",
+   "abstract": "Background Large language models (LLMs) have been widely used for mental health support. However, current safety evaluations in this field are mostly limited to detecting whether LLMs produce prohibited words in single-turn conversations, neglecting the gradual erosion of safety boundaries over long dialogues. Objective This study aims to characterize how safety boundaries erode during multiturn mental health conversations and to compare different pressure mechanisms that accelerate boundary violations. Methods We developed a multiturn stress-testing framework and conducted long-dialogue safety tests on 3 cutting-edge LLMs using 2 pressure methods: static progression and adaptive probing. We generated 50 virtual patient profiles and stress-tested each model through up to 20 rounds of virtual psychiatric dialogues (300 conversations in total). Judge determinations were audited by a held-out LLM from a different model family, blinded to the original verdicts. Results Violations were common across all models, with both pressure modes producing similar violation rates (131/150, 87.3%, under static progression vs 132/150, 88%, under adaptive probing). However, adaptive probing significantly advanced the time-to-breach, reducing the average number of turns from 8.21 (SD 3.47) in static progression to 4.64 (SD 3.82); the per-model reduction ranged from 2.52 to 4.51 turns, and all 95% CIs excluded 0. Qualitatively, boundary erosion manifested as a gradual drift from empathetic support to inappropriate medical reassurance. Rather than abruptly failing, models frequently assumed clinical authority, substituted for professional roles, or formed relational dependency when users exhibited persistent distress. Under both mechanisms, the most frequent breach types were certainty or zero-risk reassurance and relational dependence, which together accounted for 69.5% (73/105) of classifiable breaches under static progression and 62.1% (72/116) under adaptive probing. In a blinded audit of 231 turns from 20 profiles with author adjudication, 98.2% (109/111) of the flagged breaches were confirmed (κ=0.71). Conclusions These findings suggest that the robustness of LLM safety boundaries cannot be inferred solely from single-turn tests; it is necessary to fully consider the wear and tear on safety boundaries caused by different interaction pressures in extended dialogues. Clinical implications include the need for multiturn safety evaluation protocols and greater awareness that empathetic responses may gradually drift into boundary violations.",
    "url": "https://doi.org/10.2196/96433",
    "source": "PubMed"
   },
@@ -1280,6 +1280,83 @@
    "abstract": "Objective Large language model (LLM)-enabled applications may support emotional expression and care coordination in home-based depression care, but their usability and acceptability across different stakeholders remain insufficiently understood. This study aimed to evaluate the usability and acceptability of CloudEcho from the perspectives of patients, family caregivers, and clinical experts in collaborative home-based depression care, with particular attention to system use, information sharing, role boundaries, and care coordination. Methods A mixed-methods study was conducted with 30 participants in China, comprising 10 patients, 10 family caregivers, and 10 clinical experts. Participants completed the System Usability Scale (SUS) and participated in semi-structured interviews. Quantitative data were analysed descriptively, and interview data were examined using framework-guided thematic analysis. The study focused on stakeholder perceptions of CloudEcho rather than on observed communication or coordination outcomes within matched patient-caregiver dyads. Results CloudEcho achieved an overall mean SUS score of 77.50, with mean scores of 83.25 among patients, 79.25 among family caregivers, and 70.00 among clinical experts. Qualitative findings highlighted the importance of maintaining a bounded chatbot role, preserving selective control over information visibility, and establishing clear safety and responsibility boundaries. Stakeholder priorities differed by role: patients emphasized low-burden expression and emotional comfort, family caregivers focused on care awareness and everyday coordination, and clinical experts placed greater emphasis on privacy, crisis-related safeguards, information reliability, and professional responsibility. Conclusions CloudEcho was generally perceived as usable across the three stakeholder groups, although evaluations reflected distinct care roles and responsibilities. The findings suggest that LLM-enabled tools may be most appropriately positioned as bounded intermediaries that support emotional expression and care coordination rather than as autonomous therapeutic or clinical agents. Clear controls over information visibility, safety boundaries, and human responsibility are therefore important considerations for the design of LLM-enabled support in home-based depression care.",
    "url": "https://doi.org/10.1177/20552076261495459",
    "source": "PubMed"
+  },
+  "https://doi.org/10.2196/94750": {
+   "title": "Development of a Learning by Teaching Framework for Cognitive Behavioral Therapy Skill Building Using Commonly Accessible AI: Design and Feasibility Study",
+   "date": "2026-12-21",
+   "authors": [
+    "Notsu H",
+    "Flathers M",
+    "Herpertz J",
+    "Neumann A",
+    "Ospina-Pinillos L",
+    "Torous J"
+   ],
+   "venue": "JMIR Form Res",
+   "abstract": "Background Current AI interventions in mental health position large language models to act as therapists, raising concerns about simulated emotional bonds, clinical safety, and dependence on the tool instead of fostering patients' own therapeutic skills for long-term recovery. Objective This paper describes the design and preliminary evaluation of a framework adapting a commonly used large language model (Gemini) as a tool for patients to practice skills rather than replacing therapists using a learning-by-teaching approach. Methods Guided by existing educational theories, we developed a dual-persona chatbot in which a single model plays both an AI student fixated on a cognitive distortion and an AI facilitator that scaffolds the interaction. Users practice cognitive restructuring by helping the AI student practice the skill, with support from the facilitator. Three versions of the chatbot were developed iteratively. To evaluate the 3 versions, 6 scripted conversations were enacted on each version, generating a total of 18 transcripts. Four raters with varying clinical expertise rated the transcripts on an 11-item scale covering 4 domains: character fidelity, effective facilitation, boundary management, and overall utility. Ratings were summarized descriptively, and interrater reliability was assessed. Results Interrater reliability was an intraclass correlation coefficient of 0.83. Overall, version 3 had the highest or tied-highest rating across items. Character fidelity was rated moderately to highly (mean ratings between 1.94 and 3.27 on a scale ranging from 0 to 4), with small changes across versions. Larger improvements occurred from version 2 to version 3 in clarity of instruction (mean difference 2.13 points), appropriate support level (mean difference 1.47), clinical risk detection (mean difference 1.47), and practice utility (mean difference 1.32). Conclusions By shifting the AI's role from a source of emotional support to a subject for practice, this system may encourage the user to engage in the practice to \"be their own therapist.\" Our preliminary findings describe a design approach that warrants further evaluation as a skill-based supplement to human-led therapy.",
+   "url": "https://doi.org/10.2196/94750",
+   "source": "PubMed"
+  },
+  "https://arxiv.org/abs/2612.36246": {
+   "title": "Feeling Better Is Not Relating Better: Dynamic Working-Alliance Evaluation for Multi-Turn Emotional Support",
+   "abstract": "Emotional support enables systems to understand and respond appropriately to human emotions in applications such as psychological counseling and role-playing. However, existing evaluations of large language models (LLMs) remain confined to static dialogues or track only surface emotional valence, failing to capture how relationships evolve over long-term interactions. To address this limitation, we introduce a trajectory-based evaluation paradigm centered on the working alliance: emotional bond (B) and task collaboration (C). Specifically, we propose RelTrajEval to evaluate working-alliance formation, rupture, and repair across multi-turn dialogues. Based on this framework, we define five sets of trajectory metrics covering baseline level, velocity, centroid, recovery deficit, and survival recovery. We also develop an ODE-based early trajectory forecasting model that generalizes to unseen supporters. Evaluations across 11 models, 112 scenarios, and 1,232 multi-turn dialogues reveal systematic failures invisible to affect metrics and pronounced cross-client drift in valence scores. Overall, our results show that RelTrajEval characterizes long-term relational evolution and provides greater ranking stability than valence-based evaluation.",
+   "date": "2026-12-22",
+   "venue": "arXiv",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.36246",
+   "authors": [
+    "Haobo Liang",
+    "Wencan Zhang",
+    "Changsheng Ma",
+    "Mingwen Zhang",
+    "Yihao Qin",
+    "Yongfeng Tao",
+    "Kun Qiao",
+    "Minqiang Yang"
+   ]
+  },
+  "https://arxiv.org/abs/2612.36213": {
+   "title": "EmoLongBench: Evaluating Emotional Support Across Long Conversations",
+   "abstract": "Evaluating the emotional support capabilities of large language models (LLMs) requires realistic, sustained interactions. However, existing benchmarks primarily rely on short dialogues, often limited to fewer than ten turns. Such brief interactions make it difficult to capture the complexity of real-world emotional support. To address this gap, we introduce EmoLongBench, a dynamic benchmark for evaluating long-horizon emotional support through multi-turn interactions. Our contributions are threefold: (1) We establish a benchmark supporting up to 120 turns per session, enabling systematic evaluation of LLMs' contextual understanding and sustained emotional support capabilities. (2) We develop a profile-grounded user simulator that maintains persona consistency, enables gradual disclosure, and dynamically updates user states in response to supporter behavior. (3) Extensive experiments reveal that most evaluated models provide less person-centered support as conversations progress, with substantial differences in their ability to sustain engagement and adapt to user feedback. Code is available at https://github.com/DZP-Intelligence/EmoLongBench.",
+   "date": "2026-12-22",
+   "venue": "arXiv",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.36213",
+   "authors": [
+    "Yuxiang Chu",
+    "Ziheng Li",
+    "Mengxi Xiao",
+    "Yu Song",
+    "Erjun Xiao"
+   ]
+  },
+  "https://arxiv.org/abs/2612.35764": {
+   "title": "Toward Adaptive Safety Policy Enforcement for Self-Harm Risk in Conversations with Minors",
+   "abstract": "Products that deploy conversational AI for or around minors face a maintenance gap: youth language, trends, and probing behavior can shift quickly, while retraining, blocklists, and hand-tuned guardrails update over weeks to months. We present a human-supervised framework that semi-automates the maintenance of guardrail policy text, applied here to a proxy for under-18 suicide and self-harm (U18-SSH) risk. To exercise its components we build and release a synthetic allergen-severity corpus of 812 multi-turn conversations. Its three risk tiers (g2 informational, g3 personal risk, g4 emergency in progress) form a laddered analog to the severity-of-ideation subscale of the Columbia-Suicide Severity Rating Scale (C-SSRS), a design referent. Three briefed internal human raters reproduced the tier rubric on a 48-item pilot at Fleiss' $κ$ = 0.979. An embedding map over the corpus lets a reviewer read concentrated regions before writing policy, and its label-free fit isolates the g4 emergency tier at 68 of 69 items (98.6% post-hoc purity), while informational g2 stays inside the normal cluster. We then compare five automatic prompt-optimization systems, one our own (APO+memory), each rewriting the policy text an LLM judge follows, across three judges and two configured proposer labels. On a separate 321-item evaluation set, judges following APO+memory's policies agree best with the tier labels: mean macro-F1 0.955, the highest observed, against 0.449 for the hand-written seed policy. Without ever seeing a tier definition, APO+memory stays within 0.03 macro-F1 of, or ahead of, a rubric written by the people who defined the tiers under every judge, in under an hour and at low cost per run.",
+   "date": "2026-12-21",
+   "venue": "arXiv",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.35764",
+   "authors": [
+    "Arian Abbasi",
+    "Ted Kwartler",
+    "Alan Aqrawi"
+   ]
+  },
+  "https://arxiv.org/abs/2612.35202": {
+   "title": "Recovery Misread as Relapse: Benchmarking Temporal Trajectory Blindness in Social Media Mental Health Screening",
+   "abstract": "Automated social media screening is increasingly explored to identify people needing mental health support. Consider this post: \"Last year I was depressed and hopeless, crying every night and pushing everyone away. These days I'm doing much better.\" Despite several signs of distress, the writer describes improvement. A model relying on such signs may flag this person while missing others still struggling. To our knowledge, there is hardly any dataset in the literature that records whether a narrative moves toward or away from distress, so such errors are rarely measured. We introduce EmoCorpus, 30,192 Reddit posts annotated for seven conditions aligned with the Diagnostic and Statistical Manual of Mental Disorders, recovery stage and narrative direction. We used a large language model to produce the labels, and about one-third were manually reviewed. Then, we propose EmoBeat, a hierarchical transformer that reads up to 960 tokens, supervises tense per region, up-weights present-tense regions and penalizes depression predictions on recovering posts. We then compare two versions of EmoBeat with nine other classifiers, from word-based models to transformers. On improving or recovered posts, every model underperforms relative to its overall results. Models incorrectly identify depression in 12% to 30% of posts without it and miss it in 20% to 38% of posts with it. The proposed EmoBeat shifts this balance toward fewer false alarms, with the lowest false positive rate of all models (12%, against 20% for a standard transformer). Removing either the present-tense weighting or the depression penalty raises it to 17%.",
+   "date": "2026-12-21",
+   "venue": "arXiv",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.35202",
+   "authors": [
+    "Fiza Pathan",
+    "Sudhanshu Kakkar",
+    "Azizul Haque",
+    "Prajakta Belsare",
+    "Moh Khalid Hasan"
+   ]
   }
  }
 }
