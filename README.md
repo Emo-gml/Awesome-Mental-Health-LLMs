@@ -61,8 +61,37 @@ If you find missing work or have suggestions, feel free to open an issue or cont
 We would like to acknowledge the researchers, clinicians, and practitioners devoted to advancing mental health and mental-health-oriented AI. In a time when mental health challenges continue to rise worldwide, their steady efforts have driven meaningful progress and made new possibilities achievable.
 ## 🔄 Updates (2026, Ongoing)
 
+<details open>
+<summary><strong>🆕 Update v1.12 · 5 papers</strong> — Emotional Support, Evaluation, Counseling · 2026-12-23</summary>
+
+<!-- mindlit:papers -->
+
+- **Feeling Better Is Not Relating Better: Dynamic Working-Alliance Evaluation for Multi-Turn Emotional Support**<br>
+  *arXiv 2026* · `Emotional Support` · `Evaluation`<br>
+  [📄 Paper](https://arxiv.org/abs/2612.36246)
+
+- **EmoLongBench: Evaluating Emotional Support Across Long Conversations**<br>
+  *arXiv 2026* · `Emotional Support` · `Evaluation`<br>
+  [📄 Paper](https://arxiv.org/abs/2612.36213)
+
+- **Development of a Learning by Teaching Framework for Cognitive Behavioral Therapy Skill Building Using Commonly Accessible AI: Design and Feasibility Study**<br>
+  *JMIR Form Res 2026* · `Counseling` · `CBT`<br>
+  [📄 Paper](https://doi.org/10.2196/94750)
+
+- **Toward Adaptive Safety Policy Enforcement for Self-Harm Risk in Conversations with Minors**<br>
+  *arXiv 2026* · `Risk Detection` · `Safety & Ethics`<br>
+  [📄 Paper](https://arxiv.org/abs/2612.35764)
+
+- **Recovery Misread as Relapse: Benchmarking Temporal Trajectory Blindness in Social Media Mental Health Screening**<br>
+  *arXiv 2026* · `Evaluation` · `Clinical Assessment`<br>
+  [📄 Paper](https://arxiv.org/abs/2612.35202)
+
+<!-- /mindlit:papers -->
+
+</details>
+
 <details>
-<summary><strong>🆕 Update v1.11 · 61 papers</strong> — Multi-Session Counseling &amp; Mental Health LLMs</summary>
+<summary><strong>Update v1.11 · 61 papers</strong> — Multi-Session Counseling &amp; Mental Health LLMs</summary>
 
 - **Lyncia-o1: Learning Multi-Session Counseling through Interactive Reinforcement Learning**<br>
   *arXiv 2026* · `Multi-Session Counseling` · `Interactive Reinforcement Learning`<br>
