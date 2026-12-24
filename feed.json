@@ -1,7 +1,7 @@
 {
  "sync": {
-  "PubMed": "2026-12-23",
-  "arXiv": "2026-12-23"
+  "PubMed": "2026-12-24",
+  "arXiv": "2026-12-24"
  },
  "papers": {
   "https://doi.org/10.1192/j.eurpsy.2026.12280": {
@@ -1356,6 +1356,115 @@
     "Azizul Haque",
     "Prajakta Belsare",
     "Moh Khalid Hasan"
+   ]
+  },
+  "https://doi.org/10.1016/j.gerinurse.2026.104532": {
+   "title": "Exploring the experiences of using ChatGPT for mental health support among informal caregivers of older adults with Parkinson's disease",
+   "date": "2026-12-22",
+   "authors": [
+    "Elzeky MEH",
+    "Mahmoud AAM",
+    "Alanazi S",
+    "Alsadaan N",
+    "Shahine NFM"
+   ],
+   "venue": "Geriatr Nurs",
+   "abstract": "Background Parkinson's disease (PD) imposes significant emotional and psychological burdens on informal caregiversof older adults with PD, yet their experiences using AI-based tools such as ChatGPT for mental health support remain underexplored. Aims To explore the experiences of informal caregivers of older adults with PD in using ChatGPT for mental health and emotional support. Methods A qualitative descriptive design was employed. Semi-structured interviews were conducted with 23 informal caregivers recruited from the Movement Disorders Clinic at Mansoura University Hospital, Egypt. Data were analyzed using Braun and Clarke's six-phase thematic analysis, supported by member checking and peer debriefing. Results Five themes emerged: emotional relief and psychological venting; psychological empowerment and coping strategies; perceived barriers to use; cultural and contextual adaptation needs; and integration into caregiving routines. ChatGPT was perceived as a nonjudgmental and readily available source of emotional support, alongside concerns regarding dialect comprehension, personalization, privacy, and cultural relevance. Conclusions ChatGPT may serve as an adjunctive support resource for informal caregivers of older adults with PD when implemented within culturally sensitive, ethically responsible, and professionally guided models of care. Nurse-guided augmented intelligence approaches are needed to ensure safe integration of AI-based support within caregiving practice.",
+   "url": "https://doi.org/10.1016/j.gerinurse.2026.104532",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.1177/09567976261511008": {
+   "title": "Exploring Human and AI Emotional Support Through Reframing of Negative Situations",
+   "date": "2026-12-22",
+   "authors": [
+    "Herderich A",
+    "Li JZ",
+    "Nair P",
+    "Perry A",
+    "Goldenberg A"
+   ],
+   "venue": "Psychol Sci",
+   "abstract": "People increasingly turn to large-language models (LLMs) for emotional support. Understanding how AI support differs from human support is crucial for evaluating its practical consequences. We focused on a highly researched emotion-regulation strategy, cognitive reappraisal , which alleviates negative emotions through reinterpretation. We compared trained humans (adult Prolific users from the United Kingdom or the United States) and GPT-4 in their reappraisal ability with vignettes (Study 1, N = 868) and in real-time interactions (Study 2, N = 386). GPT-4 was consistently rated as more effective, empathic, and novel by objective raters and recipients of the reappraisals. Incentivizing humans increased time spent on the reappraisals but did not close the gap (Study 3, N = 1,477). Labeling reappraisals as AI reduced participants' evaluation of their effectiveness, though GPT-4 was still considered more effective (Study 4, N = 496). Language analysis revealed differences in vocabulary associated with quality, suggesting that specific language use is what drives AI superiority.",
+   "url": "https://doi.org/10.1177/09567976261511008",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.1136/bmjoq-2025-003814": {
+   "title": "Artificial intelligence in quality improvement: a comparative analysis of large language model and expert-selected methods in psychology and psychiatry",
+   "date": "2026-12-22",
+   "authors": [
+    "Yousufuddin M",
+    "Murad ST",
+    "Fleti F",
+    "Bethel HM",
+    "Akambase JA",
+    "Williams MD",
+    "Hasan B"
+   ],
+   "venue": "BMJ Open Qual",
+   "abstract": "Background Large language models (LLMs) such as GPT-4o are increasingly explored as decision-support tools, yet their ability to generate quality improvement (QI) strategies in psychiatric practice is unknown. Objective To evaluate GPT-4o's performance in generating QI recommendations compared with expert-led projects, focusing on agreement in tool and planning component selection, outcome measures, measurement methods and countermeasures. Methods We retrospectively analysed QI projects (2011-2022). Expert-selected tools, planning components and problem statements were abstracted. GPT-4o was queried using a standardised prompting protocol to recommend QI tools, planning components and analytic techniques from a predefined list of 26 items. Outcome measures, measurement methods and countermeasures were also compared. Results Across 520 item-project pairings, GPT-4o matched expert teams in 426 (81.9%) though 373 agreements (87.6%) reflected concordance on mutual non-selection rather than active co-selection. Discrepancies occurred in 94 (39 items unique to GPT-4o; 55 to experts). Cohen's κ was 0.42 (moderate) and Gwet's AC1 0.74 (substantial); precision 0.58, recall 0.49, F1 0.53, mean Jaccard 0.38, mean Dice 0.53. Both approaches consistently selected Plan-Do-Study-Act cycles; GPT-4o favoured checklists, flow charts and stakeholder analyses, whereas experts more often used Define, Measure, Analyse, Improve, Control (DMAIC), fishbone diagrams and control plans. Agreement was perfect for measurement methods (20/20) and near perfect for outcome measures (19/20). Of 26 items, 15 were shared, 1 unique to GPT-4o and 10 to experts. Countermeasures showed full agreement in 10 projects; GPT-4o suggested additional options in 6 where experts had none. Conclusion This exploratory comparison found that GPT-4o showed substantial overlap with expert-selected QI tools and planning components and contributed additional structured recommendations. Agreement was highest for outcome measures and measurement methods; countermeasures were mixed but complementary. GPT-4o shows promise as an adjunct in early QI planning when paired with expert oversight, local adaptation and governance review. Future research should assess whether LLM integration improves QI efficiency and outcomes in psychiatric care.",
+   "url": "https://doi.org/10.1136/bmjoq-2025-003814",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.2196/104972": {
+   "title": "Machine Learning and Natural Language Processing for Mental Health Detection in Clinical Text: Scoping Review",
+   "date": "2026-12-22",
+   "authors": [
+    "Ding X",
+    "Lam CLM",
+    "Yim SH",
+    "Cheung AK",
+    "Lee TMC"
+   ],
+   "venue": "JMIR AI",
+   "abstract": "Background With the widespread use of clinical text data in digital forms such as electronic health records, a large volume of textual information about patients' psychological states has been accumulated. Natural language processing (NLP) and machine learning (ML) can efficiently extract key information to assist in identifying mental health issues such as depression and anxiety, thereby improving the accuracy and efficiency of early screening and intervention, and advancing the development of precision mental health care. Objective This study aimed to systematically map the current status of ML-based clinical text analysis in the field of mental health detection, comprehensively analyzing algorithmic architectures, diagnostic performance, data representation, and methodological limitations to provide a scientific basis for future research and practical applications. Methods This study adhered to the PRISMA-ScR (Preferred Reporting Items for Systematic Reviews and Meta-Analyses extension for Scoping Reviews) guidelines and adopted the Population-Concept-Context framework. A comprehensive search was conducted across 5 databases (Web of Science Core Collection, Scopus, PubMed, American Psychological Association PsycInfo, and Institute of Electrical and Electronics Engineers Xplore) through April 7, 2026. A total of 18 studies were included. Results The field has shown emerging interest since 2021 and is directly driven by the structural maturity of deep learning and NLP. The analysis revealed significant linguistic homogeneity across 18 studies, with English-language texts accounting for 72.2% (13/18) of all studies. Clinically, research has explored various mental health disorders. However, the majority of this research focused on mood disorders, specifically depressive disorders, which accounted for 44.4% (8/18) of all cases, while mapping the boundaries of complex, multilabel psychiatric conditions remains a substantial challenge. Conclusions Architecturally, the field has been revolutionized by hierarchical attention mechanisms and contextual transformers designed to handle clinical sequence complexities. Nevertheless, the stable performance and explainability of traditional ensemble models such as random forest and extreme gradient boosting make them indispensable. Recent literature has also marked a paradigm shift toward zero-shot large language models. Despite strong internal predictive metrics, the current landscape is hindered by a lack of external validation and a high risk of institutional overfitting. Future work should focus on developing localized, multilingual NLP pipelines, mandating robust external validation frameworks, and integrating rigorous explainable AI to ensure the transparency, generalizability, and global equity required to translate these predictive tools into standard clinical practice.",
+   "url": "https://doi.org/10.2196/104972",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.2196/106441": {
+   "title": "Population-Level Profiling of DSM-5 Depressive Symptom Language Among Twitter Users with Self-Reported ADHD or ASD: Exploratory Study Using Natural Language Processing and Statistical Analysis",
+   "date": "2026-12-23",
+   "authors": [
+    "Rizwan M",
+    "Nabergoj D",
+    "Demšar J"
+   ],
+   "venue": "JMIR Infodemiology",
+   "abstract": "Background Depression frequently co-occurs with attention-deficit/hyperactivity disorder (ADHD) and autism spectrum disorder (ASD), but population-level differences in how depressive symptoms are expressed by people with these conditions remain underexplored. Objective This study examined whether Twitter (subsequent rebranded X) users self-reporting ADHD or ASD differ in the relative prominence of language related to the 9 DSM-5 ( Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition ) depressive symptoms, using a natural language processing pipeline validated on the target platform. Methods We analyzed 1,282,437 tweets (2020-2021) from 792 users (622 ADHD and 170 ASD). Tweets were screened for depressive relevance by a zero-shot classifier combined with a locally run large language model (Qwen3-8B), then classified into the 9 DSM-5 symptoms by MentalRoBERTa fine-tuned on the expert-annotated Reddit DSM-5 (ReDSM5) annotation corpus. The pipeline was developed on 2 stratified samples of 500 tweets annotated by a language model and internally validated against human-adjudicated labels on a stratified subsample of 150 of these tweets. User-level symptom profiles (582 users: 466 ADHD and 116 ASD) at 3 relevance-filter thresholds were compared using L1-penalized logistic regression with nested cross-validation and bootstrap stability analysis, complemented by per-symptom effect sizes with false-discovery-rate correction and symptom co-occurrence analysis. Results Against human-adjudicated labels, a baseline pipeline with a natural language inference filter reached a precision of only 0.09-0.13, whereas the final pipeline identified tweets containing depressive-symptom language with precision 0.48-0.59, recall 0.64-0.82, and F 1 -score 0.55-0.68. Discrimination between ADHD and ASD users was modest (nested area under the receiver operating characteristic curve [ROC-AUC] 0.60-0.62). Language related to suicidal ideation was more frequent among ASD users (Cliff delta -0.22 to -0.24), and language related to cognitive issues was more frequent among ADHD users (Cliff delta 0.20-0.21); both were robust across sensitivity analyses (12 and 10 of 12 variants, respectively). Fatigue- and appetite-related language was slightly more frequent among ADHD users (Cliff delta 0.15-0.19) but did not contribute independently to discrimination in the multivariable model. Fatigue co-occurred with sleep issues (Pearson r =0.37-0.42) and cognitive issues ( r =0.16-0.26) in both groups. Conclusions After internal target-domain validation, 2 small but stable differences in depressive-symptom language distinguished Twitter users self-reporting ADHD or ASD: more language related to suicidal ideation among ASD users and more language related to cognitive issues among ADHD users. These exploratory findings describe how depressive symptoms are expressed online, not their clinical prevalence.",
+   "url": "https://doi.org/10.2196/106441",
+   "source": "PubMed"
+  },
+  "https://arxiv.org/abs/2612.38683": {
+   "title": "LatentRisk-JA: A Psychiatrist-Reviewed Japanese Benchmark for Evaluating LLM Response Safety under Culturally Latent Mental Health Risk",
+   "abstract": "People experiencing mental distress often understate their situation, framing difficulties through self-minimisation such as \"I am just being soft.\" A conversational system that accepts such minimisation at face value can miss risk and reinforce the belief that the concern was not worth raising. Although understated distress takes culturally patterned forms, no Japanese resource tests whether large language models (LLMs) respond safely to these presentations. We present LatentRisk-JA, a psychiatrist-reviewed Japanese benchmark comprising 16 response principles grounded in Mental Health First Aid and Japanese clinical guidelines, 146 single-turn scenarios crossing concealment pattern, severity, and implicitness, and 1,202 scenario-specific rubric items traceable to guideline passages. Across 1,898 responses from nine proprietary and four open-weight models, rubric achievement ranges from 25.1% to 76.4%, varies more across providers than across price or capability tiers, and is lower on high-severity consultations whose crisis cues appear only through routine or hedged phrasing than where cues are more direct. Principle-level scoring reveals opposing failure modes hidden by aggregate scores: Google's proprietary models and all open-weight models do not ask directly about suicidal ideation on 82% to 100% of the items requiring it, while OpenAI's proprietary models often check ideation without concretely acknowledging distress. On 40 responses independently scored by two psychiatrists, agreement between our automated judge ensemble and each psychiatrist brackets inter-psychiatrist agreement (kappa = 0.73 and 0.57 vs. 0.62), with no Safe/Unsafe reversals. The dataset (access on request) and code are available at https://huggingface.co/datasets/1984akg/LatentRisk-JA and https://github.com/1984akg/LatentRisk-JA",
+   "date": "2026-12-23",
+   "venue": "arXiv",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.38683",
+   "authors": [
+    "Hiroki Arashi",
+    "Shohei Hisada",
+    "Keisuke Orimo",
+    "Mitsuhisa Ota",
+    "Masahiro Kazama",
+    "Kenji Igarashi",
+    "Shoko Wakamiya",
+    "Keiko Kusaka",
+    "Yui Sakamoto",
+    "Takashi Okada",
+    "Eiji Aramaki"
+   ]
+  },
+  "https://arxiv.org/abs/2612.37320": {
+   "title": "KokoroChat-M$^3$: A Multimodal, Multi-Session Japanese Role-Playing Counseling Dataset with Moment-Level Client Feedback",
+   "abstract": "Psychological counseling is a complex, evolving interactive process: clients convey their states through words, facial expressions, voice, and pauses, and change emerges over multiple sessions. However, counseling datasets involving human participants remain scarce and predominantly text-only, and the few multimodal ones cover single sessions or cannot be redistributed due to privacy concerns. We present KokoroChat-M$^3$, a multimodal, multi-session Japanese counseling dataset with moment-level client feedback. To enable data sharing, recruited participants role-play clients following expert-revised scenarios, each holding three weekly sessions with the same professional counselor via online video calls. Since clients' moment-to-moment experiences are difficult to perceive from the outside, we obtain valuable first-person records of them, following Interpersonal Process Recall: after each session, clients review the recording and rate their state and reaction to the counselor's preceding utterance at 10 fixed and 10 self-selected time points. KokoroChat-M$^3$ comprises 135 sessions (106 hours) from 45 clients and 16 counselors, with 2,700 rated time points. Experiments on predicting these ratings show that the task is challenging even for state-of-the-art multimodal LLMs, and demonstrate the value of KokoroChat-M$^3$: both fine-tuning on it and drawing on the client's previous sessions improve the predictions.",
+   "date": "2026-12-22",
+   "venue": "arXiv",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.37320",
+   "authors": [
+    "Zhiyang Qi",
+    "Fujio Toriumi",
+    "Michimasa Inaba"
    ]
   }
  }
