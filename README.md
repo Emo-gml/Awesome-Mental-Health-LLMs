@@ -62,7 +62,44 @@ We would like to acknowledge the researchers, clinicians, and practitioners devo
 ## 🔄 Updates (2026, Ongoing)
 
 <details open>
-<summary><strong>🆕 Update v1.12 · 5 papers</strong> — Emotional Support, Evaluation, Counseling · 2026-12-23</summary>
+<summary><strong>🆕 Update v1.13 · 7 papers</strong> — Depression &amp; Anxiety, Evaluation, Safety &amp; Ethics · 2026-12-24</summary>
+
+<!-- mindlit:papers -->
+
+- **Population-Level Profiling of DSM-5 Depressive Symptom Language Among Twitter Users with Self-Reported ADHD or ASD: Exploratory Study Using Natural Language Processing and Statistical Analysis**<br>
+  *JMIR Infodemiology 2026* · `Depression & Anxiety`<br>
+  [📄 Paper](https://doi.org/10.2196/106441)
+
+- **LatentRisk-JA: A Psychiatrist-Reviewed Japanese Benchmark for Evaluating LLM Response Safety under Culturally Latent Mental Health Risk**<br>
+  *arXiv 2026* · `Evaluation` · `Safety & Ethics`<br>
+  [📄 Paper](https://arxiv.org/abs/2612.38683)
+
+- **Exploring the experiences of using ChatGPT for mental health support among informal caregivers of older adults with Parkinson's disease**<br>
+  *Geriatr Nurs 2026* · `Emotional Support` · `Safety & Ethics`<br>
+  [📄 Paper](https://doi.org/10.1016/j.gerinurse.2026.104532)
+
+- **Exploring Human and AI Emotional Support Through Reframing of Negative Situations**<br>
+  *Psychol Sci 2026* · `Emotional Support`<br>
+  [📄 Paper](https://doi.org/10.1177/09567976261511008)
+
+- **Artificial intelligence in quality improvement: a comparative analysis of large language model and expert-selected methods in psychology and psychiatry**<br>
+  *BMJ Open Qual 2026* · `Clinical Assessment`<br>
+  [📄 Paper](https://doi.org/10.1136/bmjoq-2025-003814)
+
+- **Machine Learning and Natural Language Processing for Mental Health Detection in Clinical Text: Scoping Review**<br>
+  *JMIR AI 2026* · `Review`<br>
+  [📄 Paper](https://doi.org/10.2196/104972)
+
+- **KokoroChat-M$^3$: A Multimodal, Multi-Session Japanese Role-Playing Counseling Dataset with Moment-Level Client Feedback**<br>
+  *arXiv 2026* · `Counseling` · `Multimodal LLMs`<br>
+  [📄 Paper](https://arxiv.org/abs/2612.37320)
+
+<!-- /mindlit:papers -->
+
+</details>
+
+<details>
+<summary><strong>Update v1.12 · 5 papers</strong> — Emotional Support, Evaluation, Counseling · 2026-12-23</summary>
 
 <!-- mindlit:papers -->
 
