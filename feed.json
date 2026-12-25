@@ -1,7 +1,7 @@
 {
  "sync": {
-  "PubMed": "2026-12-24",
-  "arXiv": "2026-12-24"
+  "PubMed": "2026-12-25",
+  "arXiv": "2026-12-25"
  },
  "papers": {
   "https://doi.org/10.1192/j.eurpsy.2026.12280": {
@@ -1466,6 +1466,20 @@
     "Fujio Toriumi",
     "Michimasa Inaba"
    ]
+  },
+  "https://doi.org/10.1109/embc60369.2026.11836712": {
+   "title": "Multi-Task Learning for Comorbidity-Aware Prediction of Depression and Post-Traumatic Stress Disorder from Clinical Interviews",
+   "date": "2026-07-01",
+   "authors": [
+    "Nerella C",
+    "A AV",
+    "Cherian RK",
+    "Yarra C"
+   ],
+   "venue": "Annu Int Conf IEEE Eng Med Biol Soc",
+   "abstract": "Depression and PTSD often co-occur, and share substantial symptom overlap, making accurate assessment challenging when each disorder is modeled in isolation. However, most existing works treat them independently overlooking comorbidity and symptom-level dynamics. To address this gap, we propose a comorbidity-aware, mulit-tasking framework to jointly model depression and PTSD from clinical interviews. We use ASRdecoded text to generate symptom-dependent summaries with a large language model (LLM) guided by symptom-conditioned prompts aligned with Patient Health Questionnaire (PHQ-8) and PTSD Checklist - Civilian Version (PCL-C). These symptombased summaries are fed into a shared multi-task encoder that jointly predicts symptom-level and overall severity scores for both the disorders. Experiments on the EDAIC dataset show that explicitly modeling comorbidity improves both joint and individual disorder prediction, outperforming prior baselines. Furthermore, stronger depression-related cues provide complementary supervision that enhances PTSD prediction under joint learning highlighting the importance of comorbidity-aware modeling for reliable automated mental health assessment.",
+   "url": "https://doi.org/10.1109/embc60369.2026.11836712",
+   "source": "PubMed"
   }
  }
 }
