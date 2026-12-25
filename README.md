@@ -62,7 +62,20 @@ We would like to acknowledge the researchers, clinicians, and practitioners devo
 ## 🔄 Updates (2026, Ongoing)
 
 <details open>
-<summary><strong>🆕 Update v1.13 · 7 papers</strong> — Depression &amp; Anxiety, Evaluation, Safety &amp; Ethics · 2026-12-24</summary>
+<summary><strong>🆕 Update v1.14 · 1 paper</strong> — Depression &amp; Anxiety · 2026-12-25</summary>
+
+<!-- mindlit:papers -->
+
+- **Multi-Task Learning for Comorbidity-Aware Prediction of Depression and Post-Traumatic Stress Disorder from Clinical Interviews**<br>
+  *Annu Int Conf IEEE Eng Med Biol Soc 2026* · `Depression & Anxiety`<br>
+  [📄 Paper](https://doi.org/10.1109/embc60369.2026.11836712)
+
+<!-- /mindlit:papers -->
+
+</details>
+
+<details>
+<summary><strong>Update v1.13 · 7 papers</strong> — Depression &amp; Anxiety, Evaluation, Safety &amp; Ethics · 2026-12-24</summary>
 
 <!-- mindlit:papers -->
 
