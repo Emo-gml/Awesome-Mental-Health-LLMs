@@ -62,7 +62,24 @@ We would like to acknowledge the researchers, clinicians, and practitioners devo
 ## 🔄 Updates (2026, Ongoing)
 
 <details open>
-<summary><strong>🆕 Update v1.14 · 1 paper</strong> — Depression &amp; Anxiety · 2026-12-25</summary>
+<summary><strong>🆕 Update v1.15 · 2 papers</strong> — Evaluation, Review, Multimodal LLMs · 2026-12-26</summary>
+
+<!-- mindlit:papers -->
+
+- **Mental Health Benchmarks for Large Language Models: Systematic Scoping Review**<br>
+  *J Med Internet Res 2026* · `Evaluation` · `Review`<br>
+  [📄 Paper](https://doi.org/10.2196/108791)
+
+- **On-Device Large Language Models for Predicting Daily Mental Well-Being From Multimodal Smartphone Sensing and Social Media Data: Longitudinal Feasibility Study**<br>
+  *JMIR Form Res 2026* · `Multimodal LLMs`<br>
+  [📄 Paper](https://doi.org/10.2196/91692)
+
+<!-- /mindlit:papers -->
+
+</details>
+
+<details>
+<summary><strong>Update v1.14 · 1 paper</strong> — Depression &amp; Anxiety · 2026-12-25</summary>
 
 <!-- mindlit:papers -->
 
