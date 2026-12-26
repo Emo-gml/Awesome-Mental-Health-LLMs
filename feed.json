@@ -1,7 +1,7 @@
 {
  "sync": {
-  "PubMed": "2026-12-25",
-  "arXiv": "2026-12-25"
+  "PubMed": "2026-12-26",
+  "arXiv": "2026-12-26"
  },
  "papers": {
   "https://doi.org/10.1192/j.eurpsy.2026.12280": {
@@ -1479,6 +1479,43 @@
    "venue": "Annu Int Conf IEEE Eng Med Biol Soc",
    "abstract": "Depression and PTSD often co-occur, and share substantial symptom overlap, making accurate assessment challenging when each disorder is modeled in isolation. However, most existing works treat them independently overlooking comorbidity and symptom-level dynamics. To address this gap, we propose a comorbidity-aware, mulit-tasking framework to jointly model depression and PTSD from clinical interviews. We use ASRdecoded text to generate symptom-dependent summaries with a large language model (LLM) guided by symptom-conditioned prompts aligned with Patient Health Questionnaire (PHQ-8) and PTSD Checklist - Civilian Version (PCL-C). These symptombased summaries are fed into a shared multi-task encoder that jointly predicts symptom-level and overall severity scores for both the disorders. Experiments on the EDAIC dataset show that explicitly modeling comorbidity improves both joint and individual disorder prediction, outperforming prior baselines. Furthermore, stronger depression-related cues provide complementary supervision that enhances PTSD prediction under joint learning highlighting the importance of comorbidity-aware modeling for reliable automated mental health assessment.",
    "url": "https://doi.org/10.1109/embc60369.2026.11836712",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.2196/108791": {
+   "title": "Mental Health Benchmarks for Large Language Models: Systematic Scoping Review",
+   "date": "2026-12-24",
+   "authors": [
+    "Flathers M",
+    "Nguyen PA",
+    "Noorily J",
+    "Herpertz J",
+    "Cong S",
+    "Calvert E",
+    "Oh A",
+    "Li S",
+    "Lane E",
+    "Ledley KT",
+    "Bodner R",
+    "Torous J"
+   ],
+   "venue": "J Med Internet Res",
+   "abstract": "Background Large language models (LLMs) are increasingly used for mental health support, yet standards for evaluating their safety and competence remain unsettled. Benchmarks, standardized tests with predetermined scoring criteria, are the most widely shared and reusable form of evaluation, but this landscape has not been systematically mapped. Objective This study aimed to map publicly available mental health benchmarks for LLMs, characterizing what they measure, how they are constructed, and how model performance is evaluated. Methods Following the JBI (formerly known as the Joanna Briggs Institute) methodology and PRISMA-ScR (Preferred Reporting Items for Systematic Reviews and Meta-Analyses Extension for Scoping Reviews) reporting guidance, PubMed and MEDLINE, PsycInfo, Web of Science Core Collection, and the Web of Science Preprint Citation Index were searched from inception through February 19, 2026, supplemented by machine learning repositories, gray literature, and citation chaining. Records were screened by paired independent reviewers. For each included benchmark, 2 reviewers independently coded 48 fields covering content, construction, and evaluation. The 2 lead authors then reviewed independent codings and re-extracted every benchmark through consensus to produce the final dataset. The protocol was prospectively registered on the Open Science Framework. Results Of 1548 unique records screened, 173 publicly available mental health benchmarks for LLMs released between January 2012 and February 2026 were included; nearly 70% (120/173) appeared in 2024 or later. The most common content areas were risk and safety (69/173, 40%), therapeutic skills (52/173, 30%), diagnosis (52/173, 30%), and knowledge assessment (40/173, 23%), while bias and stigma appeared in only 8% (13/173). Social media (67/173, 39%) and LLM-simulated content (56/173, 32%) were the leading data sources; clinical interviews (20/173, 12%) and clinical records (11/173, 6%) were uncommon. Ethics review was documented for 30% (52/173) of benchmarks, human performance baselines were documented for 16% (28/173), dataset demographics were documented for 14% (24/173), and hidden test sets were documented for 2% (3/173). Overall, 47.4% (82/173) involved an LLM or other automated method in generating items, annotating labels, or judging outputs, a share that rose by year of release, from 40% (8/20) in 2023 to 59.4% (41/69) in 2025 and 90% (9/10) in the partial 2026 window (January 1 to February 19, 2026). An LLM was used as a judge in 27.2% (47/173) of benchmarks. Conclusions The distribution of data sources and task formats suggests a landscape shaped more by data availability and ease of scoring than by clinical relevance. Limited reporting on benchmark development and scoring methods makes it difficult to interpret scores as evidence of clinical safety or competence. Shared reporting standards, clinically grounded data, and stronger methodological safeguards are needed before benchmark performance can support clinical or regulatory claims about LLMs in mental health care.",
+   "url": "https://doi.org/10.2196/108791",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.2196/91692": {
+   "title": "On-Device Large Language Models for Predicting Daily Mental Well-Being From Multimodal Smartphone Sensing and Social Media Data: Longitudinal Feasibility Study",
+   "date": "2026-12-24",
+   "authors": [
+    "Martis G",
+    "Deoghare R",
+    "Ranjan S",
+    "Bernardi R",
+    "McConville R"
+   ],
+   "venue": "JMIR Form Res",
+   "abstract": "Background Conventional mental health assessment is episodic and misses day-to-day fluctuation. Smartphones and social media enable continuous passive monitoring of physical-world (activity and mobility) and virtual-world (online engagement) behavior. On-device large language models (LLMs) could enable privacy-aware processing of such multimodal data, but feasibility evidence is limited. Objective This study aimed to conduct a small-scale feasibility evaluation of a multimodal framework integrating smartphone passive sensing and social media engagement logs to predict daily mental well-being using lightweight LLMs, and to characterize trade-offs among accuracy, model size, and computational footprint. Methods We conducted a 1-month observational longitudinal study (spring 2025) at the University of Bristol, United Kingdom. A total of 10 adults (4 men, 6 women; aged ≥18 years) were recruited by convenience sampling. A custom Android app passively logged physical activity, audio context, location, and phone and app usage. Participants exported engagement archives from Instagram (Meta Platforms Inc; n=10), YouTube (Google LLC; n=9), and TikTok (ByteDance Ltd; n=4). Daily well-being was measured each evening via ecological momentary assessment (EMA) using the 14-item Warwick-Edinburgh Mental Well-Being Scale (WEMWBS; range 14-70). Logs were summarized by an LLM into daily natural-language summaries, then input to 4 open-source LLMs (Llama 3.2-1B/3B; Gemma 3-1B/4B) under 4 conditions: zero-shot prompting, few-shot prompting, retrieval-augmented generation (RAG), and parameter-efficient instruction fine-tuning with 4-bit quantization. Person-days were chronologically split into training, validation, and test sets (80%, 10%, and 10%, respectively). Outcomes were mean absolute error (MAE), token-level output accuracy, and graphics processing unit memory usage. Results Across 10 participants for 30 days, 248 person-days of EMA data were retained. Instruction fine-tuning yielded the lowest test-set MAEs and highest token accuracy. With combined inputs, fine-tuned MAEs ranged from approximately 2.7 to 3.3 on the 14 to 70 scale (token accuracy ≥95%); the fine-tuned Llama 3.2-1B achieved an MAE of 2.76 (token accuracy 95%). Combining physical-world and virtual-world inputs yielded an approximately 10% relative MAE reduction vs single-modality inputs, but the small sample size and chronological splitting limit the generalizability of these estimates. Memory footprint for fine-tuned 1B models was approximately 1.6 to 1.7 GB. Zero-shot performance performed was poor (MAE ≈12-28); few-shot prompting and RAG were intermediate. Conclusions In this small feasibility study, fine-tuned compact LLMs, with footprints compatible with on-device inference, predicted daily WEMWBS scores from multimodal smartphone behavioral data, and combining modalities produced modest gains over single modalities. These findings are preliminary feasibility evidence rather than evidence of generalizable predictive performance or clinical utility; larger, more diverse studies with participant-level held-out evaluation, prospective validation, and comparison with classical machine learning baselines are required before such systems can be considered for real-world mental health monitoring.",
+   "url": "https://doi.org/10.2196/91692",
    "source": "PubMed"
   }
  }
