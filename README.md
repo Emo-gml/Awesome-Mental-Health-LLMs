@@ -62,7 +62,32 @@ We would like to acknowledge the researchers, clinicians, and practitioners devo
 ## 🔄 Updates (2026, Ongoing)
 
 <details open>
-<summary><strong>🆕 Update v1.15 · 2 papers</strong> — Evaluation, Review, Multimodal LLMs · 2026-12-26</summary>
+<summary><strong>🆕 Update v1.16 · 4 papers</strong> — Counseling, Evaluation, Depression &amp; Anxiety · 2026-12-29</summary>
+
+<!-- mindlit:papers -->
+
+- **Professional Users' Perceptions of an AI-Based Psychotherapy Simulator for Early Training Contexts: Naturalistic Pilot Evaluation**<br>
+  *JMIR Form Res 2026* · `Counseling` · `Evaluation`<br>
+  [📄 Paper](https://doi.org/10.2196/105351)
+
+- **Generative AI acceptance and apprehension about using AI at work: a cross-level study of technology insecurity and organizational ambidexterity**<br>
+  *Front Psychiatry 2026* · `Evaluation` · `Depression & Anxiety`<br>
+  [📄 Paper](https://doi.org/10.3389/fpsyt.2026.1999176)
+
+- **The impact of cognitive outsourcing to generative AI on teachers' professional identity and teaching innovation behavior: evidence from technology anxiety and occupational self-efficacy**<br>
+  *Front Psychol 2026* · `Depression & Anxiety`<br>
+  [📄 Paper](https://doi.org/10.3389/fpsyg.2026.2029702)
+
+- **Institutional hedging: youth career choices and existential anxiety in the age of AI**<br>
+  *Front Psychol 2026* · `Depression & Anxiety`<br>
+  [📄 Paper](https://doi.org/10.3389/fpsyg.2026.1920922)
+
+<!-- /mindlit:papers -->
+
+</details>
+
+<details>
+<summary><strong>Update v1.15 · 2 papers</strong> — Evaluation, Review, Multimodal LLMs · 2026-12-26</summary>
 
 <!-- mindlit:papers -->
 
