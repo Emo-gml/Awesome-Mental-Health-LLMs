@@ -1,7 +1,7 @@
 {
  "sync": {
-  "PubMed": "2026-12-29",
-  "arXiv": "2026-12-29"
+  "PubMed": "2026-12-30",
+  "arXiv": "2026-12-30"
  },
  "papers": {
   "https://doi.org/10.1192/j.eurpsy.2026.12280": {
@@ -1527,7 +1527,7 @@
     "Xu Z"
    ],
    "venue": "Front Psychiatry",
-   "abstract": "Employees may evaluate generative AI (GenAI) favorably while still feeling apprehensive about using AI at work. Drawing on job demands-resources (JD-R) theory, we examine whether the association between favorable GenAI appraisals and technology insecurity varies with leader-reported organizational ambidexterity. Conservation of resources (COR) theory informs our prediction of an indirect association between favorable appraisals and apprehension through technology insecurity. Using matched survey data from 656 employees nested within 149 leader-linked work units, we tested a cross-level first-stage moderated mediation model. The outcome was self-reported apprehension about actual or anticipated use of AI in general, assessed with the AI use anxiety scale. GenAI acceptance was positively associated with technology insecurity in the observed-score models; insecurity was positively associated with AI use anxiety, and the statistical indirect association was positive. The adjusted within-unit association between GenAI acceptance and AI use anxiety remained positive after excluding uniform responders, but was smaller and the zero-order correlation was no longer statistically significant. After screening and company adjustment, the indirect association at mean ambidexterity was smaller and remained positive, whereas the reduced-model acceptance-apprehension interval included zero. For the interaction and moderated-mediation index, finite-company intervals included zero in the primary full-sample model but were entirely negative across the tested specifications in the screened sample. Latent correlations involving GenAI acceptance reversed sign under an equal-loading orthogonal-factor specification, including after excluding uniform responders. Moderation by leader-reported ambidexterity remains suggestive. The sensitivity to the measurement specification leaves the underlying appraisal-insecurity direction unresolved and its indirect explanation exploratory. Whether this apprehension is related to broader mental health outcomes remains to be tested.",
+   "abstract": "Introduction Employees may evaluate generative AI (GenAI) favorably while still feeling apprehensive about using AI at work. Drawing on job demands-resources (JD-R) theory, we examine whether the association between favorable GenAI appraisals and technology insecurity varies with leader-reported organizational ambidexterity. Conservation of resources (COR) theory informs our prediction of an indirect association between favorable appraisals and apprehension through technology insecurity. Methods Using matched survey data from 656 employees nested within 149 leader-linked work units, we tested a cross-level first-stage moderated mediation model. The outcome was self-reported apprehension about actual or anticipated use of AI in general, assessed with the AI use anxiety scale. Results GenAI acceptance was positively associated with technology insecurity in the observed-score models; insecurity was positively associated with AI use anxiety, and the statistical indirect association was positive. The adjusted within-unit association between GenAI acceptance and AI use anxiety remained positive after excluding uniform responders, but was smaller and the zero-order correlation was no longer statistically significant. After screening and company adjustment, the indirect association at mean ambidexterity was smaller and remained positive, whereas the reduced-model acceptance-apprehension interval included zero. For the interaction and moderated-mediation index, finite-company intervals included zero in the primary full-sample model but were entirely negative across the tested specifications in the screened sample. Latent correlations involving GenAI acceptance reversed sign under an equal-loading orthogonal-factor specification, including after excluding uniform responders. Discussion Moderation by leader-reported ambidexterity remains suggestive. The sensitivity to the measurement specification leaves the underlying appraisal-insecurity direction unresolved and its indirect explanation exploratory. Whether this apprehension is related to broader mental health outcomes remains to be tested.",
    "url": "https://doi.org/10.3389/fpsyt.2026.1999176",
    "source": "PubMed"
   },
@@ -1550,7 +1550,7 @@
     "Ma K"
    ],
    "venue": "Front Psychol",
-   "abstract": "Generative AI is reshaping how teachers allocate cognitive labor. When teachers delegate instructional design reasoning, student diagnosis, and instructional decision-making to AI, their relationships with teaching outcomes and their own thinking may be restructured. Prior research has focused largely on AI acceptance, leaving the depth and consequences of cognitive delegation underexamined. This study extends the AIDUA model from a technology acceptance framework to a cognitive delegation and professional restructuring framework. Cognitive outsourcing is specified as the core antecedent, perceived cognitive ownership and metacognitive laziness as cognitive appraisal variables, technology anxiety and occupational self-efficacy as parallel psychological states, and teacher professional identity and teaching innovation behavior as outcomes. Data from 452 Chinese university teachers were analyzed using structural equation modeling. Specific indirect effects were tested with 5,000 bias-corrected bootstrap resamples. Cognitive outsourcing was negatively associated with perceived cognitive ownership (β = -0.41) and positively associated with metacognitive laziness (β = 0.44). Perceived cognitive ownership was negatively associated with technology anxiety (β = -0.28) and positively associated with occupational self-efficacy (β = 0.39). Metacognitive laziness was positively associated with technology anxiety (β = 0.33) and negatively associated with occupational self-efficacy (β = -0.26). Technology anxiety was negatively associated with professional identity (β = -0.24) and innovation behavior (β = -0.21), whereas occupational self-efficacy was positively associated with both outcomes (β = 0.35 and β = 0.31, respectively). The model explained 32.7% and 29.4% of the variance in the two outcomes. Cognitive outsourcing was associated with both outcomes through the cognitive ownership pathway and the metacognitive pathway. Both pathways were significant and did not differ statistically in strength, indicating complementary channels of comparable strength rather than one dominant mechanism. This study introduces cognitive outsourcing into teacher-AI research, extends AIDUA into a cognitive delegation and professional restructuring framework, and identifies a dual-pathway mechanism linking cognitive delegation to teachers' professional outcomes. The findings highlight the importance of protecting perceived cognitive ownership, sustaining metacognitive monitoring, and strengthening occupational self-efficacy in teacher development and AI education policy.",
+   "abstract": "Introduction Generative AI is reshaping how teachers allocate cognitive labor. When teachers delegate instructional design reasoning, student diagnosis, and instructional decision-making to AI, their relationships with teaching outcomes and their own thinking may be restructured. Prior research has focused largely on AI acceptance, leaving the depth and consequences of cognitive delegation underexamined. This study extends the AIDUA model from a technology acceptance framework to a cognitive delegation and professional restructuring framework. Cognitive outsourcing is specified as the core antecedent, perceived cognitive ownership and metacognitive laziness as cognitive appraisal variables, technology anxiety and occupational self-efficacy as parallel psychological states, and teacher professional identity and teaching innovation behavior as outcomes. Methods Data from 452 Chinese university teachers were analyzed using structural equation modeling. Specific indirect effects were tested with 5,000 bias-corrected bootstrap resamples. Results Cognitive outsourcing was negatively associated with perceived cognitive ownership ( β = -0.41) and positively associated with metacognitive laziness ( β = 0.44). Perceived cognitive ownership was negatively associated with technology anxiety ( β = -0.28) and positively associated with occupational self-efficacy ( β = 0.39). Metacognitive laziness was positively associated with technology anxiety ( β = 0.33) and negatively associated with occupational self-efficacy ( β = -0.26). Technology anxiety was negatively associated with professional identity ( β = -0.24) and innovation behavior ( β = -0.21), whereas occupational self-efficacy was positively associated with both outcomes ( β = 0.35 and β = 0.31, respectively). The model explained 32.7% and 29.4% of the variance in the two outcomes. Cognitive outsourcing was associated with both outcomes through the cognitive ownership pathway and the metacognitive pathway. Both pathways were significant and did not differ statistically in strength, indicating complementary channels of comparable strength rather than one dominant mechanism. Discussion This study introduces cognitive outsourcing into teacher-AI research, extends AIDUA into a cognitive delegation and professional restructuring framework, and identifies a dual-pathway mechanism linking cognitive delegation to teachers' professional outcomes. The findings highlight the importance of protecting perceived cognitive ownership, sustaining metacognitive monitoring, and strengthening occupational self-efficacy in teacher development and AI education policy.",
    "url": "https://doi.org/10.3389/fpsyg.2026.2029702",
    "source": "PubMed"
   },
@@ -1566,6 +1566,67 @@
    "abstract": "The rapid advancement of generative AI is reshaping labor markets and intensifying the surge in public sector career pursuits among Chinese youth. Drawing on 40 narrative interviews (25 aspirants, 15 non-aspirants), this study examines how AI-related anxiety shapes career choices through a Social Cognitive Career Theory (SCCT) perspective. We identify how AI anxiety-as a novel career-specific stressor-interacts with self-efficacy and outcome expectations to shape the pursuit of public sector jobs. Our analysis reveals distinct narrative pathways: four types among aspirants and three among non-aspirants. Hypothetical narratives from the interviews reveal that 72% of aspirants (18 of 25) stated they would not have chosen this path without AI. We introduce \"institutional hedging\"-defined as a strategic behavior where individuals enter the public sector to restore \"existential security\" eroded by technological disruption-offering a micro-psychological mechanism linking macro-technological change to individual career decision-making.",
    "url": "https://doi.org/10.3389/fpsyg.2026.1920922",
    "source": "PubMed"
+  },
+  "https://doi.org/10.1080/17538157.2026.2767205": {
+   "title": "Association between ChatGPT-assisted symptom checking and health anxiety among adults in the West Bank, Palestine: an analytical cross-sectional study",
+   "date": "2026-12-29",
+   "authors": [
+    "Zahda A",
+    "Direya R",
+    "Asafrah I",
+    "Karaki T",
+    "Qubaja Y",
+    "Daghameen M",
+    "Amro R"
+   ],
+   "venue": "Inform Health Soc Care",
+   "abstract": "Background Generative artificial intelligence (AI) is increasingly used for health-information seeking, but its psychological correlates remain insufficiently understood. Objective To examine the association between ChatGPT-assisted symptom checking and health anxiety among adults in the West Bank, Palestine, and assess the independent associations of digital health literacy and trust in AI-generated health information. Methods This analytical cross-sectional study included 392 adults aged ≥18 years who reported ChatGPT-assisted symptom checking. Data were collected online (April-May 2026). Pearson correlations and multiple linear regression were performed. Results The mean age was 22.19 years (SD 6.73), and 58.9% were female. Health anxiety was positively correlated with symptom checking ( r = 0.334, P r = 0.220, P r = 0.116, P = 0.022). In multivariable analysis, symptom checking remained positively associated with health anxiety ( B = 0.280, 95% CI 0.175 to 0.385, β = 0.302, P R 2 = 0.108). Conclusions Greater ChatGPT-assisted symptom checking was associated with higher health anxiety. Causality cannot be inferred due to the cross-sectional design, convenience sampling, and adapted, unvalidated measures.",
+   "url": "https://doi.org/10.1080/17538157.2026.2767205",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.1016/j.ijmedinf.2026.106887": {
+   "title": "What written and transcribed language can and cannot tell us about mental health: a critical narrative review of textual markers, clinical readiness and the gap for Portuguese speakers",
+   "date": "2026-12-24",
+   "authors": [
+    "Pedro RE",
+    "Pais S",
+    "Cordeiro JP"
+   ],
+   "venue": "Int J Med Inform",
+   "abstract": "Background Text is increasingly used to screen for and monitor mental health conditions: patients' posts and messages, transcribed interviews and clinicians' notes. Models often report high accuracy, but it is rarely clear what they rely on or whether results hold in practice. Objective To answer three questions: (i) which properties of text are consistently associated with mental health conditions; (ii) why published accuracy overstates readiness for clinical use; (iii) what is missing for speakers of Portuguese. Methods Critical narrative review following SANRA. We searched PubMed/MEDLINE, Scopus, Web of Science, Google Scholar and the ACL Anthology, combining language, condition and data terms, plus citation tracking, focusing on 2013-2026. The evidence base has 104 sources, 51 of them empirical studies. We grouped evidence by linguistic level and appraised consistency, label quality, leakage and population. Results Seven marker families emerged: self-focus, affect, absolutist and distorted thinking, content, syntax and morphology, discourse coherence and cohesion, and temporal dynamics. Self-focus and negative affect are the best replicated, but their effects are small and transdiagnostic. Coherence measures are mature for psychosis, mostly in transcribed speech, and barely explored elsewhere. Performance depends heavily on how labels were obtained; few studies report calibration, external validation or prospective evaluation, and in clinical samples large language models have not consistently outperformed simpler methods. Most samples are young or middle-aged adults, and no study reported results for people over 80. Portuguese resources exist mainly for Brazil; we found few for Portugal and none for African varieties. Conclusions Textual markers behave as indicators of distress rather than diagnostic tests, and a missing signal does not rule a condition out. Clinical use requires clinically anchored labels, leakage- and prevalence-aware evaluation, markers adapted to each language and modality, and transparent reporting, for which we propose a ten-item checklist.",
+   "url": "https://doi.org/10.1016/j.ijmedinf.2026.106887",
+   "source": "PubMed"
+  },
+  "https://arxiv.org/abs/2612.45700": {
+   "title": "Evaluating Over-Cautiousness in LLM Health Responses for Users with OCD and Health Anxiety",
+   "abstract": "Large Language Models (LLMs) are widely used for everyday health questions, yet overly cautious responses can worsen distress for users with obsessive-compulsive disorder (OCD) and health anxiety. We evaluate seven widely used US and Chinese LLMs on a physician-annotated dataset of 205 OCD-triggered health-anxiety queries (149 consensus reassuring), paired with a 97-item real-emergency control set from HealthBench. We measure both objective over-cautiousness (risk elevation, category flips, and hedging) and subjective anxiety induction calibrated against mental health professionals. Across models, flip rates reach 7--26\\% and hedging reaches 49--67\\%, with alarming tones persisting even in low-risk answers, while showing no trade-off with emergency recognition ($r=-0.11, p=0.82$). Dataset and code will be released upon publication.",
+   "date": "2026-12-29",
+   "venue": "arXiv",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.45700",
+   "authors": [
+    "Wenqi Marshall Guo",
+    "Shiyu Zhou",
+    "Qingyun Qian",
+    "Mohamed S. Shehata",
+    "Shan Du"
+   ]
+  },
+  "https://arxiv.org/abs/2612.44147": {
+   "title": "IncluESD: Towards Inclusive Emotional Support Dialogue Systems",
+   "abstract": "Emotional support dialogue systems need to understand not only individuals' emotional experiences but also whether cultural factors shape their concerns and support needs. However, cultural relevance is not always evident from dialogue: overlooking relevant cultural factors may lead to inadequate support, while making unsupported cultural assumptions may result in inappropriate responses.To address this challenge, we propose a structured framework for culturally calibrated emotional support, which integrates cultural relevance assessment into dialogue reasoning and support strategy selection. The framework distinguishes three levels of cultural relevance: Not Evident, Unclear, and Relevant, guiding the model to avoid unsupported cultural attribution, seek clarification when necessary, and incorporate established cultural factors into subsequent support. We further introduce two culture-oriented inquiry strategies to facilitate the exploration of seekers' cultural backgrounds and local cultural norms. To support model training, we construct IncluESD, a dataset comprising multi-turn dialogues across culture-unrelated, intra-cultural, and cross-cultural situations, with structured annotations connecting emotional understanding, cultural context, and support reasoning. Experiments across three LLM backbones demonstrate improvements in emotional support quality and cultural inclusivity under both single-turn and multi-turn settings. Human evaluations and ablation studies further support the effectiveness of the proposed framework and the complementary contributions of emotional and cultural reasoning.",
+   "date": "2026-12-28",
+   "venue": "arXiv",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.44147",
+   "authors": [
+    "Li Zhou",
+    "Junling Wu",
+    "Lutong Yu",
+    "Siyu Chen",
+    "Wenqiang Lei",
+    "Haizhou Li"
+   ]
   }
  }
 }
