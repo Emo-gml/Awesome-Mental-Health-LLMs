@@ -62,7 +62,32 @@ We would like to acknowledge the researchers, clinicians, and practitioners devo
 ## 🔄 Updates (2026, Ongoing)
 
 <details open>
-<summary><strong>🆕 Update v1.16 · 4 papers</strong> — Counseling, Evaluation, Depression &amp; Anxiety · 2026-12-29</summary>
+<summary><strong>🆕 Update v1.17 · 4 papers</strong> — Depression &amp; Anxiety, Evaluation, Emotional Support · 2026-12-30</summary>
+
+<!-- mindlit:papers -->
+
+- **Association between ChatGPT-assisted symptom checking and health anxiety among adults in the West Bank, Palestine: an analytical cross-sectional study**<br>
+  *Inform Health Soc Care 2026* · `Depression & Anxiety`<br>
+  [📄 Paper](https://doi.org/10.1080/17538157.2026.2767205)
+
+- **Evaluating Over-Cautiousness in LLM Health Responses for Users with OCD and Health Anxiety**<br>
+  *arXiv 2026* · `Evaluation` · `Depression & Anxiety`<br>
+  [📄 Paper](https://arxiv.org/abs/2612.45700)
+
+- **IncluESD: Towards Inclusive Emotional Support Dialogue Systems**<br>
+  *arXiv 2026* · `Emotional Support`<br>
+  [📄 Paper](https://arxiv.org/abs/2612.44147)
+
+- **What written and transcribed language can and cannot tell us about mental health: a critical narrative review of textual markers, clinical readiness and the gap for Portuguese speakers**<br>
+  *Int J Med Inform 2026* · `Evaluation` · `Multimodal LLMs`<br>
+  [📄 Paper](https://doi.org/10.1016/j.ijmedinf.2026.106887)
+
+<!-- /mindlit:papers -->
+
+</details>
+
+<details>
+<summary><strong>Update v1.16 · 4 papers</strong> — Counseling, Evaluation, Depression &amp; Anxiety · 2026-12-29</summary>
 
 <!-- mindlit:papers -->
 
