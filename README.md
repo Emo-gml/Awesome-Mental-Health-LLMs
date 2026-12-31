@@ -62,7 +62,24 @@ We would like to acknowledge the researchers, clinicians, and practitioners devo
 ## 🔄 Updates (2026, Ongoing)
 
 <details open>
-<summary><strong>🆕 Update v1.17 · 4 papers</strong> — Depression &amp; Anxiety, Evaluation, Emotional Support · 2026-12-30</summary>
+<summary><strong>🆕 Update v1.18 · 2 papers</strong> — Counseling, Evaluation, Clinical Assessment · 2026-12-31</summary>
+
+<!-- mindlit:papers -->
+
+- **General-Purpose Large Language Models for Mental Health Support: Mixed Methods Analysis of Online Discussions**<br>
+  *J Med Internet Res 2026* · `Counseling` · `Evaluation`<br>
+  [📄 Paper](https://doi.org/10.2196/102790)
+
+- **Do Demographic Cues Alter Large Language Model Recommendations in Child and Adolescent Psychiatry? A Preregistered Factorial Vignette Audit**<br>
+  *Alpha Psychiatry 2026* · `Clinical Assessment`<br>
+  [📄 Paper](https://doi.org/10.31083/ap57561)
+
+<!-- /mindlit:papers -->
+
+</details>
+
+<details>
+<summary><strong>Update v1.17 · 4 papers</strong> — Depression &amp; Anxiety, Evaluation, Emotional Support · 2026-12-30</summary>
 
 <!-- mindlit:papers -->
 
