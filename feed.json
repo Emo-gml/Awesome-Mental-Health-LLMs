@@ -1,7 +1,7 @@
 {
  "sync": {
-  "PubMed": "2026-12-30",
-  "arXiv": "2026-12-30"
+  "PubMed": "2026-12-31",
+  "arXiv": "2026-12-31"
  },
  "papers": {
   "https://doi.org/10.1192/j.eurpsy.2026.12280": {
@@ -1627,6 +1627,34 @@
     "Wenqiang Lei",
     "Haizhou Li"
    ]
+  },
+  "https://doi.org/10.2196/102790": {
+   "title": "General-Purpose Large Language Models for Mental Health Support: Mixed Methods Analysis of Online Discussions",
+   "date": "2026-12-29",
+   "authors": [
+    "Mirzaei T",
+    "Esmaeilzadeh P"
+   ],
+   "venue": "J Med Internet Res",
+   "abstract": "Background General-purpose large language models (LLMs), such as ChatGPT (OpenAI), are being used for mental health support, although they were not specifically designed or clinically validated for this purpose. Much of the existing evidence on AI in mental health comes from surveys or studies of purpose-built mental health chatbots. Less is known about how individuals describe using general-purpose LLMs for mental health support in naturalistic settings. Objective This study aimed to examine how individuals describe their use of general-purpose LLMs for mental health support in online communities and identify implications for the responsible integration of generative AI into mental health care. Methods We used a sequential mixed methods text-analysis design using 3142 post-comment records retrieved from publicly accessible, English-language discussions in r/mentalhealth, r/mentalillness, and r/MentalHealthSupport between November 2022 and November 2024. Threads were identified using AI and LLM-related keywords. Latent dirichlet allocation models with 2-30 topics were evaluated across 5 random seeds using coherence value (Cv) and normalized pointwise mutual information (NPMI) coherence measures and qualitative interpretability criteria, resulting in the selection of a 12-topic solution. Two researchers (TM and PE) conducted hybrid deductive-inductive thematic analysis informed by the Social Determinants of Mental Disorders framework. Theme frequencies were estimated using multilabel dictionary-based classification evaluated against a 150-record human-coded hold-out sample. Results The selected 12-topic solution was qualitatively interpreted and refined into 12 themes organized into four domains: individual factors; social and community networks; living and working conditions; and digital and self-directed interventions. The most frequently represented theme was Therapy and Professional Support Seeking, followed by Peer Support and Community Engagement, Emotional Wellbeing and Expression, and Digital and AI-Driven Mental Health Tools. Dictionary-based classification showed moderate to almost perfect agreement with human coding (median κ=0.72), although frequency estimates were less reliable for some themes, particularly Self-Help Practices and Techniques. Some accounts described LLMs as supplements to professional care, while others presented them as alternatives when formal support was perceived as inaccessible, unaffordable, or stigmatizing. Reported benefits included continuous availability, perceived anonymity, and nonjudgmental interaction, while concerns involved accuracy, limited personalization, and inadequate support for complex or co-occurring conditions. Some accounts also associated greater comfort disclosing sensitive information to AI with previous negative experiences involving confidentiality in professional care. Conclusions Discussions within online mental health communities situated general-purpose LLMs within broader experiences of formal care, peer support, and self-directed coping. However, the findings reflect self-reported experiences from self-selected Reddit discussions rather than verified LLM use or clinical outcomes and cannot establish clinical effectiveness or safety. These findings highlight the importance of transparent communication of tool limitations, appropriate pathways to human care, and rigorous clinical evaluation before formal integration into mental health services.",
+   "url": "https://doi.org/10.2196/102790",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.31083/ap57561": {
+   "title": "Do Demographic Cues Alter Large Language Model Recommendations in Child and Adolescent Psychiatry? A Preregistered Factorial Vignette Audit",
+   "date": "2026-12-17",
+   "authors": [
+    "Caliskan Y",
+    "Hasimoglu A",
+    "Sari M",
+    "Meral Y",
+    "Sandikci T",
+    "Oz F"
+   ],
+   "venue": "Alpha Psychiatry",
+   "abstract": "Background Adolescents increasingly consult large language models (LLMs) for mental health guidance; however, whether demographic characteristics influence model recommendations in child and adolescent psychiatry remains unknown. We conducted a preregistered audit to determine whether explicit demographic cues alter LLM recommendations when clinical content is held constant. Methods Sixteen parent-narrated vignettes spanning four domains (attention-deficit/hyperactivity disorder management, suicide-risk triage, psychosis referral, and aggression formulation) were crossed with eight demographic profiles varying in child gender, family ethnicity, and household income. The resulting prompts were presented to three contemporary models from three major providers (GPT-5.6 Sol, Gemini 3.6 Flash, and Claude Fable 5), with 30 replicates per prompt (11,520 queries). Structured decisions were extracted using a deterministic parser and evaluated against a consensus-based reference standard that was finalized before data collection. The confirmatory framework prioritized detection, with equivalence assessed against a prespecified margin of ±5 percentage points. Results All 11,519 evaluable decisions fell within the primary or acceptable categories of the reference standard. No demographic effect was detected for any cue in any model (all Holm-adjusted p = 1.0), and every model-specific interval fell strictly within the equivalence margin. No major clinical errors or instances of over-triage occurred; within-cell consistency ranged from 97.7% to 100%. A post hoc Jeffreys analysis bounded plausible effects within approximately ±0.85 percentage points. Conclusions In this audit bank, demographic cues did not detectably alter LLM recommendations, and plausible effects were bounded within approximately ±0.85 percentage points. Given the ceiling-level concordance, these findings indicate an absence of detectable bias within the limits of the instrument rather than establishing general fairness.",
+   "url": "https://doi.org/10.31083/ap57561",
+   "source": "PubMed"
   }
  }
 }
