@@ -62,7 +62,28 @@ We would like to acknowledge the researchers, clinicians, and practitioners devo
 ## 🔄 Updates (2026, Ongoing)
 
 <details open>
-<summary><strong>🆕 Update v1.18 · 2 papers</strong> — Counseling, Evaluation, Clinical Assessment · 2026-12-31</summary>
+<summary><strong>🆕 Update v1.19 · 3 papers</strong> — Depression &amp; Anxiety, Multimodal LLMs, Counseling · 2027-01-01</summary>
+
+<!-- mindlit:papers -->
+
+- **AIDA: Unifying Multimodal Depression Assessment and Intervention through Closed-Loop Planning**<br>
+  *arXiv 2026* · `Depression & Anxiety` · `Multimodal LLMs`<br>
+  [📄 Paper](https://arxiv.org/abs/2612.49588)
+
+- **Evaluating the Use of an AI Ambient Scribe in a Swiss Psychiatric Clinic-Efficiency, Documentation Quality, and Therapeutic Alliance: Protocol for a Nonrandomized Controlled Trial**<br>
+  *JMIR Res Protoc 2026* · `Counseling` · `Evaluation`<br>
+  [📄 Paper](https://doi.org/10.2196/111815)
+
+- **Quantifying Prompt-Induced Structural Uncertainty in LLM Reasoning with Markov Models: A Case Study in Clinical Depression Detection**<br>
+  *arXiv 2026* · `Depression & Anxiety`<br>
+  [📄 Paper](https://arxiv.org/abs/2612.49431)
+
+<!-- /mindlit:papers -->
+
+</details>
+
+<details>
+<summary><strong>Update v1.18 · 2 papers</strong> — Counseling, Evaluation, Clinical Assessment · 2026-12-31</summary>
 
 <!-- mindlit:papers -->
 
