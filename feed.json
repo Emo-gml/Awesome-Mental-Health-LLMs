@@ -1,7 +1,7 @@
 {
  "sync": {
-  "PubMed": "2026-12-31",
-  "arXiv": "2026-12-31"
+  "PubMed": "2027-01-01",
+  "arXiv": "2027-01-01"
  },
  "papers": {
   "https://doi.org/10.1192/j.eurpsy.2026.12280": {
@@ -1655,6 +1655,48 @@
    "abstract": "Background Adolescents increasingly consult large language models (LLMs) for mental health guidance; however, whether demographic characteristics influence model recommendations in child and adolescent psychiatry remains unknown. We conducted a preregistered audit to determine whether explicit demographic cues alter LLM recommendations when clinical content is held constant. Methods Sixteen parent-narrated vignettes spanning four domains (attention-deficit/hyperactivity disorder management, suicide-risk triage, psychosis referral, and aggression formulation) were crossed with eight demographic profiles varying in child gender, family ethnicity, and household income. The resulting prompts were presented to three contemporary models from three major providers (GPT-5.6 Sol, Gemini 3.6 Flash, and Claude Fable 5), with 30 replicates per prompt (11,520 queries). Structured decisions were extracted using a deterministic parser and evaluated against a consensus-based reference standard that was finalized before data collection. The confirmatory framework prioritized detection, with equivalence assessed against a prespecified margin of ±5 percentage points. Results All 11,519 evaluable decisions fell within the primary or acceptable categories of the reference standard. No demographic effect was detected for any cue in any model (all Holm-adjusted p = 1.0), and every model-specific interval fell strictly within the equivalence margin. No major clinical errors or instances of over-triage occurred; within-cell consistency ranged from 97.7% to 100%. A post hoc Jeffreys analysis bounded plausible effects within approximately ±0.85 percentage points. Conclusions In this audit bank, demographic cues did not detectably alter LLM recommendations, and plausible effects were bounded within approximately ±0.85 percentage points. Given the ceiling-level concordance, these findings indicate an absence of detectable bias within the limits of the instrument rather than establishing general fairness.",
    "url": "https://doi.org/10.31083/ap57561",
    "source": "PubMed"
+  },
+  "https://doi.org/10.2196/111815": {
+   "title": "Evaluating the Use of an AI Ambient Scribe in a Swiss Psychiatric Clinic-Efficiency, Documentation Quality, and Therapeutic Alliance: Protocol for a Nonrandomized Controlled Trial",
+   "date": "2026-12-30",
+   "authors": [
+    "Dobelsek M"
+   ],
+   "venue": "JMIR Res Protoc",
+   "abstract": "Background Psychiatric documentation is lengthy and narrative, and mental health services face growing demand for care. AI ambient scribes-systems that transcribe consultations and draft clinical notes using large language models (LLMs)-have reduced documentation time and burnout in randomized trials in primary care and nonpsychiatric medical specialties, but psychiatric evidence is limited. Psychiatry differs in the length of assessments, in a mental status examination that is observed rather than narrated, and in the central role of the therapeutic relationship. No controlled study has evaluated an ambient scribe in routine psychiatric care. Objective This study evaluates whether an AI ambient scribe (AlpineAI Listener Tool) in routine psychiatric care (1) reduces clinician documentation time, (2) changes the quality of initial psychiatric assessment reports, and (3) affects patient-perceived therapeutic alliance and empathy, relative to usual documentation practice. Methods Nonrandomized, open-label controlled trial with a staggered difference-in-differences design at the level of mental health care providers at Psychiatrie St Gallen, a public psychiatric institution in Switzerland. The intervention group (n=24) uses the ambient scribe and an integrated general-purpose chatbot in 2 adoption cohorts, from August 17 (n=17) and November 9, 2026 (n=7); the control group (n=20) continues usual documentation. Primary outcomes are documentation time (electronic health record audit logs), quality of initial assessment reports (9-item Physician Documentation Quality Instrument [PDQI-9] with a psychiatry-adapted rating guide), and patient-rated working alliance (Working Alliance Inventory-Short Revised [WAI-SR]). Secondary outcomes are note creation-to-completion interval, patient-rated empathy (Consultation and Relational Empathy [CARE] measure), clinician ratings of raw AI drafts (8-item psychiatric adaptation of the Provider Documentation Summarization Quality Instrument [PDSQI-8]), LLM-scored documented content coverage, and clinician burnout (Burnout Assessment Tool). Linear mixed-effects models estimate the effect of clinician-level scribe access, with Callaway and Sant'Anna estimators as robustness analysis. The Ethics Committee of Eastern Switzerland confirmed nonapplicability of the Human Research Act (Business Administration System for Ethics Committees [BASEC] Req-2026-00885). Results Of 49 clinicians initially recruited, 2 dropped out; 44 participated actively across 8 sites. Baseline questionnaires from 38 (81%) providers showed the self-selected groups to be balanced on sociodemographic, professional, and burnout characteristics. The preintervention patient questionnaire wave (July 13 to August 14, 2026) yielded fewer questionnaires than planned (WAI-SR power 63%). Baseline collection was extended for 7 intervention providers, raising projected power to 83%. Nominal CARE power (>99%) is not robust given a pronounced ceiling effect. The intervention runs until November 30, 2026 (February 22, 2027, for late starters). Analysis is planned for March to May 2027. Conclusions This study will provide the first controlled evaluation of an AI ambient scribe in routine psychiatric care with real patients, jointly covering efficiency, documentation quality, and the therapeutic relationship, to inform implementation in mental health services. Trial registration ClinicalTrials.gov NCT07777224; https://clinicaltrials.gov/study/NCT07777224. International registered report identifier (irrid) DERR1-10.2196/111815.",
+   "url": "https://doi.org/10.2196/111815",
+   "source": "PubMed"
+  },
+  "https://arxiv.org/abs/2612.49588": {
+   "title": "AIDA: Unifying Multimodal Depression Assessment and Intervention through Closed-Loop Planning",
+   "abstract": "Multimodal interviews can be used to estimate depressive symptom severity, yet translating such an assessment into psychological intervention requires selecting an initial step that aligns with the individual's goals and revising it in response to reported difficulties. To address this challenge, we propose Assessment-Informed Dialogue Adaptation (AIDA), a closed-loop framework that links multimodal depression assessment to intervention through an explicit and revisable plan. AIDA estimates depressive symptom severity from facial, acoustic, and linguistic cues. A planner then uses this estimate, when available, together with the user's concern, goal, and readiness to act to select a cognitive behavioral therapy (CBT) technique and a concrete action, which a dialogue model proposes. When the user reports an obstacle, the planner revises the focus or adjusts the difficulty of the exercise within the same technique, and the revised plan guides the next reply. We also introduce DepGuide, a bilingual dataset and interactive benchmark of 1,292 decision trajectories that record plans and replies before and after user feedback, providing supervision for planning, execution, and revision. Paired comparisons on DepGuide test how access to a severity score influences the plan and how revising that plan changes the next action. On DAIC-WOZ, AIDA predicts eight-item Patient Health Questionnaire (PHQ-8) scores with a mean absolute error (MAE) of 3.37, the lowest among the compared methods. On 200 DepGuide test scenarios, it reaches an automated intervention quality score of 5.275, the highest among eight systems, including strong recent large language models, and above the 4.480 of its Qwen3.5-9B backbone. With dialogue history and user feedback held fixed, following the revised plan rather than the original one improves the combined score for feedback fit and action feasibility by 0.333.",
+   "date": "2026-12-31",
+   "venue": "arXiv",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.49588",
+   "authors": [
+    "Yibo Wang",
+    "Jisheng Dang",
+    "Bimei Wang",
+    "Jingwen Zhao",
+    "Wenjun Ma",
+    "Wei-Shi Zheng",
+    "Qi Tian",
+    "Bin Hu"
+   ]
+  },
+  "https://arxiv.org/abs/2612.49431": {
+   "title": "Quantifying Prompt-Induced Structural Uncertainty in LLM Reasoning with Markov Models: A Case Study in Clinical Depression Detection",
+   "abstract": "Large Language Models (LLMs) can generate different reasoning traces under repeated stochastic inference, while prompting strategies can reshape their structure. Yet prompting evaluations typically focus on output-level metrics such as accuracy or F1, revealing little about prompt-induced uncertainty in generated reasoning structure. We propose an empirical Markovian abstraction to characterize structural variation in observable, model-generated rationale traces through transitions between discrete semantic categories. This descriptive representation does not assume that the underlying autoregressive generation mechanism is Markovian over those categories. The framework characterizes prompt-conditioned transition diversity, trajectory length, recurrence, finite-sample structural variability, and inter-strategy divergence without interpreting these quantities as model confidence or latent epistemic uncertainty. On the DAIC-WOZ clinical interview dataset, we compare Direct Instruction (DI), Structured Reasoning (SR), and Chain-of-Thought (CoT) under in-sample and out-of-sample evaluation. The strategies exhibit distinct observed structural profiles: DI produces more concentrated transition dynamics and shorter trajectories, CoT exhibits greater transition diversity and longer trajectories, and SR occupies an intermediate regime. These patterns remain qualitatively consistent across evaluation regimes and controlled ablations. Results illustrate how complementary trace descriptors reveal prompt-conditioned structural variation not summarized by output-level performance alone; they do not establish reasoning faithfulness or a ranking of decision reliability. In sensitive domains such as depression-related clinical interview analysis, such structural observability offers a complementary basis for auditing prompt-dependent behavior without implying clinical validity or decision reliability.",
+   "date": "2026-12-30",
+   "venue": "arXiv",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.49431",
+   "authors": [
+    "Giuliano Lorenzoni",
+    "Paulo Alencar",
+    "Donald Cowan"
+   ]
   }
  }
 }
