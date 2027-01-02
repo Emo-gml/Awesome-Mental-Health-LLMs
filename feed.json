@@ -1,7 +1,7 @@
 {
  "sync": {
-  "PubMed": "2027-01-01",
-  "arXiv": "2027-01-01"
+  "PubMed": "2027-01-02",
+  "arXiv": "2027-01-02"
  },
  "papers": {
   "https://doi.org/10.1192/j.eurpsy.2026.12280": {
@@ -1697,6 +1697,43 @@
     "Paulo Alencar",
     "Donald Cowan"
    ]
+  },
+  "https://doi.org/10.1016/j.beth.2026.07.001": {
+   "title": "Performance Accuracy of ChatGPT for Data Extraction in Randomized Controlled Trials of Transdiagnostic Mental Health Apps: Proof of Concept Feasibility Study",
+   "date": "2026-10-12",
+   "authors": [
+    "McClure Z",
+    "Messer M",
+    "Jarman H",
+    "Linardon J"
+   ],
+   "venue": "Behav Ther",
+   "abstract": "Enthusiasm for digital mental health interventions is growing, with the number of trials evaluating their efficacy increasing rapidly each year. Synthesising this expanding evidence base will require significant time and resources. Large language models (LLMs) may streamline this process by automating key tasks such as data extraction. However, their accuracy in extracting data in digital mental health trials remains unclear. This study provides an evaluation of ChatGPT for data extraction from trials of digital mental health apps, examining accuracy, error patterns, and offering practical implications for use. Nineteen studies from a prior meta-analysis were included. Prompts instructing ChatGPT-4o and ChatGPT-5 to extract 15 data items from study PDFs were developed and tested on 3 studies before being applied to the remaining 16. Model outputs were compared with human extracted data to determine accuracy. ChatGPT-4o and 5 performed similarly, accurately extracting 83% and 85% of data, respectively. Several data items were extracted with 100% accuracy by both models (i.e., author, inclusion criteria, age, app name, CBT focus, outcome measurement tool). Analysed sample size yielded the lowest accuracy (56-62%). The most common error type was differences in interpretation of information between ChatGPT and human reviewers, particularly for items requiring expert judgment (e.g., provision of guidance). Findings indicate that ChatGPT may be useful for extracting straightforward information routinely reported in digital mental health trials, but careful human oversight remains necessary. Key challenges and directions for future work are discussed, including prompt optimisation, improved reporting standards, and the development of structured evaluation pipelines.",
+   "url": "https://doi.org/10.1016/j.beth.2026.07.001",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.1016/j.jagp.2026.12.005": {
+   "title": "The Use of AI Scribes in a Geriatric Psychiatry Practice-A Narrative Review",
+   "date": "2026-12-08",
+   "authors": [
+    "Jain N",
+    "Holinka C"
+   ],
+   "venue": "Am J Geriatr Psychiatry",
+   "abstract": "Artificial Intelligence (AI) scribe usage in clinical psychiatry has rapidly expanded over the last 5 years, and there are questions about how AI scribe usage impacts the patient-clinician relationship, the accuracy of clinical documentation and diagnostic planning, and clinical outcomes. We present a review of the rapidly growing literature on the use of generative AI in healthcare documentation in the field of psychiatry and compare it with our experience using an electronic health record-integrated generative AI scribe in an outpatient geriatric behavioral health practice. Gaps in existing research are discussed, and we provide recommendations for future research and current clinical practice with older adults based on both the review and our clinical experience.",
+   "url": "https://doi.org/10.1016/j.jagp.2026.12.005",
+   "source": "PubMed"
+  },
+  "https://doi.org/10.1016/j.beth.2026.10.003": {
+   "title": "State of the Science: Reducing the Disease Burden of Depression at the Population Level With Psychological Interventions",
+   "date": "2026-10-23",
+   "authors": [
+    "Cuijpers P"
+   ],
+   "venue": "Behav Ther",
+   "abstract": "Depression is a major global public health concern, affecting around 280 million people and contributing substantially to disability, mortality, and economic burden. Although psychotherapies are effective, their overall impact is limited. Many patients do not respond to treatment and access to care remains low worldwide, especially in low- and middle-income countries, but also in high-income countries. There are three basic strategies than can help with the reduction of the disease burden of depression at the population level: prevention, increasing treatment uptake, and improving treatment outcomes. (1) Prevention includes universal, selective, and indicated approaches, with the latter two showing potential to reduce incidence but are limited by targeting the right population and low uptake. Newer strategies like early-life interventions and indirect methods may enhance the overall impact of prevention on the disease burden at the population level. (2) Improving the uptake of evidence-based treatments can be realized with anti-stigma campaigns, mental health literacy programs, the development of scalable digital interventions, task-sharing interventions, and, for example, single-session interventions. (3) Much research is conducted on methods to increase the effects of treatment outcomes, including the development of innovative digital tools, such as just-in-time-adaptive interventions, chatbots based on large language models, personalized therapies, relapse prevention, and psychedelic-assisted treatments. While some, like relapse prevention, are well-supported, others remain experimental. Overall, no single innovation is likely to dramatically transform outcomes. The most realistic way to further reduce the burden of disease is through gradual, incremental improvements across prevention, access, and treatment.",
+   "url": "https://doi.org/10.1016/j.beth.2026.10.003",
+   "source": "PubMed"
   }
  }
 }
