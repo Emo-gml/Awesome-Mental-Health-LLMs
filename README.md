@@ -62,7 +62,28 @@ We would like to acknowledge the researchers, clinicians, and practitioners devo
 ## 🔄 Updates (2026, Ongoing)
 
 <details open>
-<summary><strong>🆕 Update v1.19 · 3 papers</strong> — Depression &amp; Anxiety, Multimodal LLMs, Counseling · 2027-01-01</summary>
+<summary><strong>🆕 Update v1.20 · 3 papers</strong> — Clinical Assessment, Depression &amp; Anxiety · 2027-01-02</summary>
+
+<!-- mindlit:papers -->
+
+- **The Use of AI Scribes in a Geriatric Psychiatry Practice-A Narrative Review**<br>
+  *Am J Geriatr Psychiatry 2026* · `Clinical Assessment`<br>
+  [📄 Paper](https://doi.org/10.1016/j.jagp.2026.12.005)
+
+- **State of the Science: Reducing the Disease Burden of Depression at the Population Level With Psychological Interventions**<br>
+  *Behav Ther 2026* · `Depression & Anxiety`<br>
+  [📄 Paper](https://doi.org/10.1016/j.beth.2026.10.003)
+
+- **Performance Accuracy of ChatGPT for Data Extraction in Randomized Controlled Trials of Transdiagnostic Mental Health Apps: Proof of Concept Feasibility Study**<br>
+  *Behav Ther 2026* · `Clinical Assessment`<br>
+  [📄 Paper](https://doi.org/10.1016/j.beth.2026.07.001)
+
+<!-- /mindlit:papers -->
+
+</details>
+
+<details>
+<summary><strong>Update v1.19 · 3 papers</strong> — Depression &amp; Anxiety, Multimodal LLMs, Counseling · 2027-01-01</summary>
 
 <!-- mindlit:papers -->
 
